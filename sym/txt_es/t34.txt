@@ -1,0 +1,119 @@
+34 • Guerra del Anillo — Segunda Edición
+
+CAP Í T U L O V II :
+
+LA P O L Í TICA
+D E LA TI E R R A
+M E D IA
+
+Enanos
+El Norte
+
+Elfos
+Rohan
+
+E
+
+l final de la Tercera Edad fue una época oscura para
+la Tierra Media. Mientras que las lealtades básicas
+de los Pueblos Libres estaban claramente definidas,
+sus opiniones individuales sobre la amenaza que suponía
+Sauron diferían ampliamente. En Guerra del anillo la
+postura política de las diferentes Naciones se representa
+mediante la posición de la Nación en el Marcador Político
+que se encuentra en el tablero de juego.
+
+Gondor
+
+Hombres
+del Sur y
+Hombres
+del Este
+
+Isengard
+
+EL MARCADOR POLÍTICO
+
+Sauron
+
+La posición inicial de salida de una Nación en el Marcador
+Político (indicada por el icono individual de la Nación en el
+mismo marcador) representa su actitud diplomática al principio
+de la guerra. Cuando más lejos esté la Ficha Política de la casilla
+«En Guerra» del marcador, menos inclinada a participar en el
+conflicto estará la Nación.
+Para que una Nación sea considerada como completamente
+movilizada y preparada para luchar, su Ficha Política debe estar
+en la última casilla del marcador, que indica «En Guerra».
+Para reflejar aún más su reticencia a entrar en guerra, todas las
+Naciones de los Pueblos Libres, excepto los Elfos, empiezan la
+partida en un estado pasivo (representado por el lado gris de la
+Ficha Política de la Nación boca arriba).
+Mientras una Nación permanezca pasiva, nunca se puede
+mover a la última casilla del marcador («En Guerra») y por
+tanto no puede ser completamente movilizada.
+
+ACTIVAR NACIONES DE LOS PUEBLOS LIBRES
+La Ficha Política de una Nación de los Pueblos Libres se gira
+a su lado activo (con el lado azul claro boca arriba) cuando se
+produce alguno de los siguientes eventos:
+—
+
+Un Ejército enemigo entra en una región de esa Nación.
+
+—
+
+Un Ejército que contenga unidades de esa Nación es
+atacado.
+
+—
+
+La Comunidad del Anillo se declara en una Ciudad o en
+un Baluarte de esa Nación.
+
+—
+
+Cuando un Compañero (capaz de activar esa Nación)
+finaliza su movimiento en una de sus Ciudades o
+Baluartes.
+
+Cada Carta de Compañero tiene un símbolo, en su esquina
+inferior derecha, que indica qué Nación de los Pueblos Libres
+es capaz de activar al finalizar su movimiento en una de las
+Ciudades o Baluartes de la Nación.
+
+Hay que tener en cuenta que Gandalf, Aragorn, Meriadoc
+Brandigamo y Peregrin Tuk todos ellos tienen el símbolo de
+«Los Pueblos Libres» en lugar de un símbolo específico de
+Nación. Estos Personajes son capaces de activar cualquier
+Nación de los Pueblos Libres acabando su movimiento en una
+de sus Ciudades o Baluartes.
+
+AVANZAR UNA POSICIÓN POLÍTICA
+
+La Ficha Política de una Nación se avanza (moviéndola una
+casilla en dirección a la casilla de «En Guerra») en el Marcador
+Político usando un resultado de Alistar del Dado de Acción o
+jugando ciertas Cartas de Evento.
+Adicionalmente, la ficha de una Nación avanza automáticamente
+una casilla cuando se produce alguno de los siguientes eventos:
+—
+
+Cada vez que un Ejército que contenga unidades de esa
+Nación sea atacado (cada batalla cuenta como un ataque
+independientemente de cuántas rondas dure). Además,
+hay que recordar que cuando la Nación es atacada, la
+Nación se vuelve activa.
+
+—
+
+Cada vez que un Asentamiento de la Nación (Villa,
+Ciudad o Baluarte) es capturado por el oponente.
+Ejemplo: El jugador de la Sombra está atacando un
+Ejército del Norte en la Ciudad de Valle. Después
+de la primera ronda de combate, el jugador de los
+Pueblos Libres decide retirar la única unidad regular
+del Norte superviviente. El Ejército de la Sombra
+avanza a la Ciudad que ahora está capturada y coloca
+
+

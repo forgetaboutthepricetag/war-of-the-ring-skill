@@ -1,0 +1,135 @@
+40 • Guerra del Anillo — Segunda Edición
+
+CAP Í T U L O I X :
+
+LA B Ú S Q U E D A
+D E L A N ILL O
+
+M
+
+ientras la Comunidad intenta llegar en secreto
+al Monte del Destino, Sauron está buscando
+incansablemente a los Portadores del Anillo y sus
+Compañeros. El Señor Oscuro escucha todos los rumores
+y envía a sus espías, con la esperanza de reclamar por fin
+su tesoro largamente perdido. En Guerra del anillo estos
+esfuerzos se representan mediante la Búsqueda del Anillo.
+
+LA RESERVA DE BÚSQUEDA
+La Reserva de Búsqueda es un conjunto de losetas de cartón
+que representan los efectos de una Búsqueda con éxito. Estas
+losetas se deberían colocar en un contenedor opaco al principio
+de la partida (como podría ser una taza o contenedor similar),
+porque cada vez que la Búsqueda tenga éxito se debe robar una
+loseta al azar.
+Si, en cualquier momento, se han usado todas las losetas de la
+Reserva de Búsqueda, se devuelven todas las Losetas Normales
+(marrón claro) a la reserva, pero no se devuelven a la reserva las
+losetas Especiales (azul/rojo) o cualquier loseta que haya sido
+«retirada permanentemente» del juego debido al efecto de una
+Carta de Evento.
+
+LOSETAS DE BÚSQUEDA NORMALES
+
+La mayoría de las Losetas de Búsqueda Normales (que tienen
+un fondo marrón claro) muestran un valor numérico, que va
+desde 0 (cero) hasta 3. Este valor representa la efectividad de la
+Búsqueda con éxito y recibe el nombre de Daño de Búsqueda.
+
+Lo s e ta s de b ú s qued a
+
+El color de fondo indica el tipo de la loseta:
+marrón claro=normal, azul=Comunidad, rojo=Sombra
+
+Icono de Descubrir (si está presente)
+
+2
+
+Daño de Búsqueda
+
+3
+
+Icono de Parada (si está presente)
+
+El icono del Ojo
+representa un valor numérico
+variable (véase Determinar el Daño de Búsqueda, página
+41).
+
+—
+
+El icono de Descubrir
+representa a la Comunidad
+siendo descubierta por Sauron.
+
+LOSETAS DE BÚSQUEDA ESPECIALES
+
+Las Losetas de Búsqueda Especiales (que tienen un fondo azul,
+para las Losetas de Búsqueda Especiales de la Comunidad, o
+un fondo rojo, para las Losetas de Búsqueda Especiales de la
+Sombra) se dejan a un lado al principio de la partida y sólo
+entran en juego mediante el uso de Cartas de Evento.
+Cuando estas Cartas de Evento se juegan, la Loseta de
+Búsqueda Especial en cuestión se deja a un lado hasta que la
+Comunidad entre en Mordor (véase página 43). Cuando la
+Comunidad entre en Mordor, todas estas Losetas de Búsqueda
+se añaden a la Reserva de Búsqueda.
+Si la Comunidad ya está en el Marcador de Mordor cuando
+una Loseta Especial entra en juego, simplemente añádela
+inmediatamente a la Reserva de Búsqueda.
+Algunas de las Losetas de Búsqueda Especiales muestran
+un valor negativo o un valor aleatorio, como se describe a
+continuación:
+—
+
+Un valor negativo (–2 ó –1) significa que no hay Daño
+de Búsqueda y que en su lugar el número indicado
+realmente se resta de la Corrupción actual de los
+Portadores del Anillo en el Marcador de Comunidad
+(hasta un mínimo de cero).
+
+—
+
+Un icono de Dado
+significa que el Daño de
+Búsqueda es igual a la tirada de un dado (se tira el dado
+después de que se haya revelado la loseta). Una Loseta
+de Búsqueda de este tipo se considera como una loseta
+numerada para todos los efectos de Cartas de Evento.
+
+—
+
+Todas las Losetas de Búsqueda Especiales de la Sombra
+muestran un pequeño icono de Parada
+en la esquina
+inferior derecha (véase más adelante).
+
+LA TIRADA DE BÚSQUEDA
+3
+
+1
+
+—
+
+BUSCAR A LA COMUNIDAD
+
+2
+1
+
+Algunas Losetas de Búsqueda tienen iconos especiales que se
+describen a continuación:
+
+Cada vez que el jugador de los Pueblos Libres mueve la
+Comunidad, el jugador de la Sombra hace una tirada de
+dados para determinar el efecto de la Búsqueda.
+El efecto de la Búsqueda se determina como sigue.
+En primer lugar, el jugador de la Sombra determina el Nivel de
+Búsqueda. El Nivel de Búsqueda es igual al número total de
+Dados de Acción de la Sombra en la Casilla de Búsqueda.
+Nota: Estos dados los colocó el jugador de la
+Sombra en la Casilla de Búsqueda durante la
+Fase de Asignación de Búsqueda, más cualquier
+dado con un resultado de Ojo que haya
+obtenido durante la fase de Tirada de Acciones.
+
+

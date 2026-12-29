@@ -1,0 +1,129 @@
+22 • Guerra del Anillo — Segunda Edición
+
+CAP Í T U L O V :
+
+LAS CA R TAS
+D E E V E N TO
+
+L
+
+as Cartas de Evento representan muchos de los
+afortunados (o desafortunados) episodios de El Señor
+de los Anillos, así como objetos especiales, sucesos
+inesperados y «acontecimientos alternativos».
+Además, cada Carta de Evento se puede usar alternativamente
+como un efecto de combate especial durante una batalla.
+Cuando una Carta de Evento se utiliza por su habilidad de
+combate, nos referimos a ella como una Carta de Combate.
+
+MAZOS DE EVENTO
+
+Ejemplo: Para que el jugador de los Pueblos Libres
+pueda jugar la Carta de Estrategia «Caminos de los
+Woses» debe usar un Dado de Acción cuyo resultado
+sea el símbolo de la Palantír (el resultado de Evento),
+o bien un Dado de Acción cuyo resultado sea el símbolo
+del Estandarte (un resultado de Ejército).
+En términos generales, las Cartas de Evento se descartan una
+vez se han resuelto sus efectos.
+Los efectos de una Carta de Evento se explican en su texto.
+A menudo hay que cumplir algún tipo de requisito para que
+se puedan aplicar los efectos de la carta; si un requisito no se
+cumple por completo, entonces la carta no se puede jugar.
+Normalmente una carta permite a un jugador hacer una acción
+que incumple las reglas habituales; esto es intencionado, pero
+cualquier otra regla que no sea expresamente sustituida por el
+texto de la carta se continúa aplicando normalmente.
+Algunas excepciones a las reglas generales usan la siguiente
+terminología:
+
+Las cartas del Mazo de Estrategia normalmente ofrecen al
+jugador opciones militares y políticas. Las cartas del Mazo de
+Personajes a menudo están relacionadas con la Comunidad y
+con las acciones de los Compañeros y Servidores sobre el mapa.
+
+Si una carta indica «Juégala sobre la mesa», significa que
+la carta no se descarta una vez jugada y que sus efectos
+se mantienen hasta que se cumpla alguna condición
+o requisito en concreto después de lo cual la carta se
+descartará. Si descartar una carta requiere el uso de un
+Dado de Acción, entonces descartar la carta cuenta como
+una acción. Hay que tener en cuenta que si la condición
+requerida para jugar la carta deja de cumplirse, entonces
+la carta se descarta inmediatamente.
+
+ROBAR CARTAS DE EVENTO
+
+Ejemplo: «La Locura de Denethor» se descarta si Minas
+Tirith ya no está bajo asedio.
+
+Cada jugador recibe dos mazos de Cartas de Evento:
+su Mazo de Estrategia (representado gráficamente por
+el estandarte de un ejército) y su Mazo de Personajes
+(representado gráficamente por una espada).
+
+Durante la primera fase de cada turno de juego (incluyendo
+el primer turno) ambos jugadores deben robar una carta de
+cada uno de sus mazos.
+Los jugadores también pueden robar cartas de los dos mazos
+usando un resultado de Dado de Acción durante la fase de
+Resolución de Acciones (véase página 21).
+Los jugadores pueden tener un máximo de seis cartas en su
+mano en cualquier momento y deben descartar inmediatamente
+las que tengan en exceso tan pronto como este máximo sea
+superado. Las cartas se descartan boca abajo.
+Si una baraja se agota durante la partida, las cartas descartas no
+se vuelven a mezclar. A partir de ese momento el jugador ya
+no podrá robar cartas de ese mazo (y, por tanto, sólo robará
+una carta del otro mazo durante la fase de Recuperar Dados de
+Acción y Robar Cartas de Evento).
+
+JUGAR CARTAS DE EVENTO
+
+Las cartas de Evento se pueden jugar durante la fase de
+Resolución de Acciones de dos formas:
+1)
+
+Usando un resultado de Evento en un Dado de Acción
+(el símbolo de la Palantír), o bien
+
+2)
+
+Usando un resultado en un Dado de Acción cuyo icono
+corresponda al símbolo de la esquina superior derecha de
+la carta.
+
+—
+
+—
+
+Si el texto de una carta te indica que «reclutes» unidades
+o Líderes, estas unidades o Líderes se toman de tus
+refuerzos disponibles. Véase también Usar una Carta
+de Evento para Reclutar Tropas, en la página 27, para el
+funcionamiento específico de las Cartas de Evento que
+permiten reclutamientos.
+
+Las acciones indicadas en una Carta de Evento son obligatorias.
+Sin embargo, puede suceder que los efectos de una Carta de
+Evento no se puedan aplicar por completo. En este caso, aún
+así se puede jugar la carta, y sus efectos se aplican con la mayor
+extensión posible.
+Ejemplo: La carta «Imrahil de Dol Amroth» permite
+al jugador de los Pueblos Libres reclutar un Líder y una
+unidad de Élite (o Regular) en Dol Amroth. Si no hay
+ningún Líder disponible en los refuerzos de los Pueblos
+Libres, sólo se reclutará la unidad de Élite o Regular.
+
+Cartas de Evento que Provocan Bajas
+
+Varias cartas describen efectos que pueden provocar que un
+jugador retire figuras del juego. Si todas las unidades de Ejército
+de un Ejército son eliminadas por el efecto de una carta de este
+tipo, todos los Líderes de los Pueblos Libres que estuvieran con
+el Ejército son también retirados inmediatamente, mientras que
+cualquier Nazgûl, Compañero o Servidor se mantienen en la
+región, a menos que el texto de la carta lo especifique de forma
+diferente.
+
+

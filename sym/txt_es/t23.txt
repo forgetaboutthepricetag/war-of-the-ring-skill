@@ -1,0 +1,315 @@
+Capítulo V: Las Cartas de Evento • 23
+
+De la misma forma que los efectos de las Cartas de Evento, los
+efectos de las Cartas de Combate modifican las reglas normales
+del juego, y el texto de la carta siempre tiene prioridad sobre
+las reglas normales. Las Cartas de Evento usadas como Cartas
+de Combate siempre se descartan inmediatamente después de
+usarlas.
+
+CARTAS DE COMBATE
+
+Además de su Texto de Evento normal, todas las Cartas de
+Evento contienen un texto adicional (localizado en la parte
+inferior de las cartas) que representa su uso como Cartas de
+Combate.
+A diferencia de jugar una Carta de Evento para su uso principal,
+jugarla como Carta de Combate no requiere hacer una acción.
+Las Cartas de Combate se juegan durante una batalla, véase
+Resolver una Batalla, en la página 29, para más detalles.
+
+LAS CA R TAS D E E V E N T O
+Carta de Evento de los Pueblos Libres
+Título del Evento
+
+1
+
+Tipo de Carta
+
+1
+
+2
+
+Requisito para el
+Evento
+(si está presente)
+
+3
+
+Texto del Evento
+
+4
+
+Carta de Evento de la sombra
+
+BASTÓN
+DEL MAGO
+
+1
+
+2
+
+3 Juégala sobre la mesa si Gandalf
+el Gris está con la Comunidad.
+4 Puedes descartar «Bastón del
+Mago» para evitar que el jugador
+de la Sombra robe una loseta de
+Búsqueda.
+
+6
+7
+
+5
+
+6
+
+SERVIDOR DEL
+FUEGO SECRETO
+
+7 HEDOR REPELENTE
+Juégala si el Liderazgo total de
+los Nazgûl es 1 o más.
+Si el Liderazgo de los Nazgûl
+iguala o supera el Liderazgo total de
+los Pueblos Libres, la Repetición de
+Tirada del Líder de los Pueblos Libres
+se anula.
+
+Juégala si Gandalf 8
+participa en la batalla.
+Añade 1 a todos los dados 9
+de tu tirada de Combate.
+
+10 3
+
+9
+
+11 22/24
+
+Tipos de Cartas de Evento de los Pueblos Libres
+
+Información para
+Partidas Multijugador
+(si está presente)
+
+7
+
+Título de Combate
+
+8
+
+Requisito para
+el Combate
+(si está presente)
+
+9
+
+Texto de Combate
+
+8
+
+10 3
+11 8/24
+
+6
+2
+
+3 Juégala sobre la mesa si Saruman
+está en juego.
+Cuando «Lengua de Serpiente»
+4
+está en juego, Rohan no se puede
+activar excepto mediante la habilidad
+especial de un Compañero, o por la
+Comunidad siendo declarada en Edoras
+o en el Abismo de Helm, o por un
+ataque a Edoras o el Abismo de Helm.
+Debes descartar esta carta de la mesa en
+5 el momento en que Rohan sea activada,
+o si Saruman es eliminado.
+
+5 Debes descartar inmediatamente esta
+carta de la mesa si Gandalf el Gris
+abandona la Comunidad.
+
+Condición de Descarte
+del Evento
+(si está presente)
+
+LENGUA DE
+SERPIENTE
+
+10 Número de Iniciativa
+11 Número de Carta
+
+Tipos de Carta de Evento de la Sombra
+
+CAPAS ÉLFICAS
+
+LA ÚLTIMA
+BATALLA
+
+LIBRO DE
+MAZARBUL
+
+EL ANTRO DE
+ELLA-LARAÑA
+
+RETORNO A
+VALINOR
+
+AMENAZAS Y
+PROMESAS
+
+La loseta especial de Búsqueda de
+«Capas Élficas» ahora está en juego.
+Añade la loseta a la Reserva de
+Búsqueda cuando la Comunidad
+esté en el Marcador de Mordor.
+
+Juégala sobre la mesa si Aragorn
+está con un Ejército de los
+Pueblos Libres en una región
+fuera de una Nación de los
+Pueblos Libres.
+Mientras esta carta esté en juego, los
+Dados de Acción usados para mover
+la Comunidad no se añaden a la
+Casilla de Búsqueda.
+Debes descartar esta carta de la mesa
+en el momento en que la Comunidad
+sea declarada o descubierta.
+
+Mueve algunos o todos los
+Compañeros que no estén con la
+Comunidad.
+A continuación, si algún
+Compañero está en Erebor o en
+Ered Luin, activa la Nación de los
+Enanos y muévela directamente a la
+casilla «En Guerra».
+
+La loseta especial de Búsqueda de
+«El Antro de Ella-Laraña» ahora
+está en juego.
+Añade la loseta a la Reserva de
+Búsqueda cuando la comunidad esté
+en el Marcador de Mordor.
+
+Juégala si controlas al menos un
+Baluarte Élfico.
+Por cada región con un Baluarte
+Élfico que no esté bajo asedio, tira
+tantos dados como la cantidad de
+unidades de Ejército Élfico de esa
+región (hasta un máximo de 5) y
+cada resultado de «6» se considera
+un impacto contra ese Ejército.
+
+Juégala sobre la mesa.
+Cuando «Amenazas y Promesas»
+está en juego, el jugador de los
+Pueblos Libres no puede avanzar
+una Nación pasiva en el Marcador
+Político usando un Dado de Acción
+de Alistar.
+Debes descartar esta carta de la mesa
+en el momento en que una Nación
+de los Pueblos Libres avance en el
+Marcador Político ya sea debido a un
+ataque o debido a la habilidad
+especial de un Compañero.
+
+Personaje
+
+Ejército
+
+Alistar
+
+Personaje
+
+Dorsos de Cartas de Evento de los Pueblos Libres
+ES UN REGALO
+Juégala si el Ejército
+defensor está en la misma
+región que la Comunidad.
+Añade 1 a todos los dados de tu
+tirada de Combate y Repetición de
+Tirada del Líder.
+3
+
+Personaje
+
+Dorsos de las Cartas de Evento de la Sombra
+
+Juégala si el Ejército
+defensor está dentro de las
+fronteras de una Nación de los
+Pueblos Libres.
+Resta 1 de todos los dados de la
+tirada de Combate del jugador de
+la Sombra (un «6» no modificado
+se sigue considerando un impacto
+para él).
+
+El jugador de la Sombra tira
+como máximo tres dados en su
+tirada de Combate.
+
+1/24
+
+Alistar
+
+POSICIÓN VENTAJOSA
+
+LUZ DEL DÍA
+
+3
+
+Ejército
+
+UNO PARA EL
+SEÑOR OSCURO
+Juégala si el Ejército defensor
+está en la misma región que la
+Comunidad.
+Añade 1 a todos los dados de tu
+tirada de Combate y Repetición de
+Tirada del Líder.
+
+3
+1/24
+
+3
+4/24
+
+Estrategia
+
+LUCHA ENCONADA
+Ambos Ejércitos añaden 2 a
+todos los dados de su tirada de
+Combate y Repetición de Tirada
+del Líder.
+
+BRUJERÍA DE
+ORTHANC
+Juégala si alguna unidad de
+Ejército de Isengard participa en
+la batalla y el Ejército defensor
+está en un Baluarte.
+Añade 1 a todos los dados de tu
+tirada de Combate.
+
+3
+1/24
+
+Personaje
+
+3
+1/24
+
+5/24
+
+Estrategia
+
+

@@ -1,0 +1,115 @@
+Capítulo VIII: La Comunidad del Anillo • 39
+
+La Comunidad en Baluartes de la Sombra
+
+Cuando se descubre la Comunidad y su camino se traza desde
+su última posición conocida, si la Comunidad se mueve a través,
+se mueve desde, se mueve a o permanece quieta en un Baluarte de
+la Sombra que aún sea controlado por el jugador de la Sombra,
+entonces se roba inmediatamente una Loseta de Búsqueda
+como si una Búsqueda hubiera tenido éxito.
+
+SEPARAR COMPAÑEROS DE LA
+COMUNIDAD
+Los Compañeros que están en la Casilla de Comunidad siempre
+se considera que están en la misma región en la que están
+localizados los Portadores del Anillo.
+
+Sólo se roba una Loseta de Búsqueda si la Comunidad ha sido
+descubierta por el jugador de la Sombra. Es más, esto se hace
+además de cualquier otro efecto de una Búsqueda con éxito. Las
+Losetas de Búsqueda se explican con más detalle en la página
+40.
+
+Sin embargo, durante la fase de Resolución de Acciones, el
+jugador de los Pueblos Libres puede separar un Compañero
+(o un grupo de Compañeros) de la Comunidad usando un
+resultado de Personaje de un Dado de Acción (a menos que
+la Comunidad esté en el Marcador de Mordor, en la que
+esto está prohibido, véase página 43).
+
+OCULTAR LA COMUNIDAD
+
+Cuando un Compañero se separa de la Comunidad, la figura del
+Compañero separado se mueve de la Casilla de Comunidad al
+mapa.
+
+El jugador de los Pueblos Libres puede usar un resultado de
+Personaje de un Dado de Acción durante la fase de Resolución
+de Acciones (o puede jugar una Carta de Evento adecuada),
+para girar la Ficha de Avance de la Comunidad que esté
+Descubierta a su lado Oculto.
+Hay que tener en cuenta que usar un resultado de Personaje
+de un Dado de Acción para ocultar la Comunidad no permite
+moverla también durante la misma acción (y que el dado usado
+no se añade a la Casilla de Búsqueda). Para volver a mover a la
+Comunidad Oculta, el jugador de los Pueblos Libres debe usar
+otro resultado de Personaje de un Dado de Acción.
+Recuerda que para que la Comunidad se pueda mover es
+necesario que esté Oculta.
+
+CURAR A LOS PORTADORES DEL ANILLO
+
+Los Portadores del Anillo pueden aliviar parte de la carga
+que supone cargar con el Anillo descansando en un santuario
+apropiado.
+Así pues, si durante la Fase de Comunidad la Comunidad se
+declara en una región que contenga una Ciudad o un Baluarte
+de los Pueblos Libres que no esté bajo control enemigo, se
+puede retirar inmediatamente un punto de Corrupción (hasta
+un mínimo de cero puntos de Corrupción). El jugador de los
+Pueblos Libres ajusta correspondientemente la posición de la
+Ficha de Corrupción en el Marcador de Comunidad.
+Si la Comunidad permanece en una Ciudad o Baluarte durante
+varios turnos, en la Fase de Comunidad de cada turno es posible
+declarar que está en esa región y curar un punto de Corrupción
+cada vez.
+
+ENTRAR EN MORDOR
+
+Mordor es el reino del Señor Oscuro. Sus montañas son casi
+imposibles de escalar y sus pasos están bien vigiliados. Por lo
+tanto, algunas de las reglas normales de la Comunidad no se
+aplican allí.
+Más pronto o más tarde, durante el transcurso de la mayoría
+de las partidas, la Comunidad debería llegar hasta la región de
+Morannon o Minas Morgul. Es obligatorio que la Comunidad
+esté en una de estas dos regiones durante la Fase de Comunidad
+para empezar la última parte del viaje hasta el Monte del
+Destino (véase La Comunidad en Mordor, página 43).
+
+El Compañero puede mover una cantidad de regiones igual al
+número de casilla del Marcador de Comunidad en la que esté la
+Ficha de Avance de la Comunidad más su Nivel de Compañero.
+Si el jugador de los Pueblos Libres separa un grupo de
+Compañeros, mueve sus figuras todas juntas a una región a la
+que pueda llegar mediante el Compañero con el Nivel más alto
+del grupo.
+El movimiento de los Compañeros separados sigue las mismas
+reglas que el movimiento de Personajes, según se detalla en
+la página 24. Hay que tener en cuenta que si la figura de los
+Portadores del Anillo está actualmente localizada en una región
+que contiene un Baluarte bajo asedio que es controlado por los
+Pueblos Libres, el Compañero (o Compañeros) se separarán
+dentro del Baluarte y no lo podrán abandonar.
+Cuando se separan Compañeros, el jugador de los Pueblos
+Libres también retira sus Cartas de Personaje del Mazo
+de Comunidad y sus fichas de Compañero de la Casilla de
+Comunidad.
+Ejemplo: La última posición conocida de la
+Comunidad es en Rivendel, y la Ficha de Avance de la
+Comunidad está actualmente en la quinta casilla del
+Marcador de Comunidad. El jugador de los Pueblos
+Libres decide separar a Legolas (Nivel 2) y Meriadoc
+(Nivel 1) como un grupo. Legolas y Meriadoc se
+pueden mover hasta 7 regiones (5+2) desde Rivendel.
+El jugador decide moverlos juntos hasta el Reino del
+Bosque.
+Si el Guía de la Comunidad se separa de la Comunidad, uno
+de los Compañeros de Nivel más alto que permanezcan con
+las Comunidad se convierte en el nuevo Guía (o Gollum se
+convierte en el Guía, si todos los Compañeros se han ido).
+Una vez un Compañero se separa de la Comunidad, nunca
+puede volver a unirse a ella.
+
+

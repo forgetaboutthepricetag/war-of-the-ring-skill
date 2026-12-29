@@ -1,0 +1,216 @@
+SUMARIO
+
+RECLUTAR TROPAS .  .  .  .  .  .  .  .  . 26
+
+EL MARCADOR DE COMUNIDAD .  . 37
+
+RECLUTAR NUEVAS UNIDADES Y LÍDERES  .  . 26
+RESTRICCIONES AL RECLUTAR .  .  .  .  .  .  .  . 26
+USAR UNA CARTA DE EVENTO PARA
+RECLUTAR TROPAS  .  .  .  .  .  .  .  .  .  .  .  .  . 27
+
+CAPÍTULO I:
+INTRODUCCIÓN .  .  .  .  .  . 3
+
+MOVIMIENTO DE EJÉRCITOS .  .  .  . 27
+
+MOVER LA COMUNIDAD .  .  .  .  .  .  .  .  .  . 37
+LOCALIZAR LA COMUNIDAD  .  .  .  .  .  .  .  . 38
+La Comunidad Declara su Propia Posición  .  . 38
+La Comunidad es Descubierta por
+una Búsqueda del Anillo  .  .  .  .  .  .  .  .  .  . 38
+La Comunidad en Baluartes de la Sombra . .  . 39
+OCULTAR LA COMUNIDAD .  .  .  .  .  .  .  .  . 39
+CURAR A LOS PORTADORES DEL ANILLO .  . 39
+ENTRAR EN MORDOR .  .  .  .  .  .  .  .  .  .  .  . 39
+
+NÚMERO DE JUGADORES  .  .  .  .  .  . 3
+NOTAS DE LA SEGUNDA EDICIÓN .  . 3
+
+CAPÍTULO II:
+COMPONENTES DEL JUEGO 4
+LISTADO DE COMPONENTES .  .  .  .  . 4
+PIEZAS DEL JUEGO .  .  .  .  .  .  .  .  .  . 8
+FIGURAS DE PLÁSTICO . .  .  .  .  .  .  .  .  .  .  .  .8
+Ejércitos .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .8
+Líderes de los Pueblos Libres . .  .  .  .  .  .  .  .  .8
+Nazgûl . .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .8
+Personajes  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .8
+
+EL TABLERO DE JUEGO .  .  .  .  .  .  .  . 9
+REGIONES .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 10
+Regiones Libres .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 10
+NACIONES . .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 10
+FORTIFICACIONES Y ASENTAMIENTOS .  .  .  . 10
+Fortificaciones .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 10
+Asentamientos .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 11
+MARCADORES Y CASILLAS . .  .  .  .  .  .  .  .  . 11
+
+CAPÍTULO III:
+PREPARATIVOS .  .  .  .  .  . 14
+CAPÍTULO IV:
+EL TURNO DE JUEGO . .  . 18
+RESUMEN DEL TURNO  .  .  .  .  .  .  . 18
+LOS DADOS DE ACCIÓN .  .  .  .  .  .  . 18
+RESERVA DE DADOS DE ACCIÓN .  .  .  .  .  .  . 18
+ASIGNACIÓN DE BÚSQUEDA Y TIRADA DE
+ACCIONES .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 19
+USAR LOS DADOS DE ACCIÓN . .  .  .  .  .  .  . 19
+LOS ANILLOS ÉLFICOS .  .  .  .  .  .  .  .  .  .  .  . 21
+
+CAPÍTULO V:
+LAS CARTAS DE EVENTO . 22
+MAZOS DE EVENTO .  .  .  .  .  .  .  .  .  .  .  .  . 22
+ROBAR CARTAS DE EVENTO .  .  .  .  .  .  .  .  . 22
+JUGAR CARTAS DE EVENTO .  .  .  .  .  .  .  .  . 22
+Cartas de Evento que Provocan Bajas .  .  .  .  . 22
+CARTAS DE COMBATE .  .  .  .  .  .  .  .  .  .  .  . 23
+
+MOVER UN EJÉRCITO  .  .  .  .  .  .  .  .  .  .  .  . 27
+Dividir un Ejército  .  .  .  .  .  .  .  .  .  .  .  .  . 27
+Restricciones al Movimiento .  .  .  .  .  .  .  .  . 27
+USAR UNA CARTA DE EVENTO
+PARA MOVER EJÉRCITOS  .  .  .  .  .  .  .  .  .  . 27
+
+RESOLUCIÓN DE BATALLAS . . . . . 28
+ATACAR CON EJÉRCITOS  .  .  .  .  .  .  .  .  .  . 28
+Dividir un Ejército Atacante .  .  .  .  .  .  .  .  . 28
+Fuerza de Combate y Liderazgo  .  .  .  .  .  .  . 28
+RESOLVER UNA BATALLA  .  .  .  .  .  .  .  .  .  . 29
+Jugar una Carta de Combate  .  .  .  .  .  .  .  . 29
+Tirar los Dados de la Tirada de Combate .  .  . 29
+Tirar los Dados de la Repetición de
+Tirada del Líder  .  .  .  .  .  .  .  .  .  .  .  .  .  . 30
+Modificadores a las Tiradas  .  .  .  .  .  .  .  .  . 30
+Retirar Bajas  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 30
+Elegir Cesar el Ataque, o Retirarse .  .  .  .  .  . 30
+Fin de Batalla . .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 30
+
+FORTIFICACIONES, CIUDADES,
+BALUARTES Y ASEDIOS .  .  .  .  .  .  . 31
+ATACAR UNA CIUDAD O
+UNA FORTIFICACIÓN  .  .  .  .  .  .  .  .  .  .  .  . 31
+ATACAR UN BALUARTE .  .  .  .  .  .  .  .  .  .  . 31
+Luchar una Batalla de Campo  .  .  .  .  .  .  .  . 31
+Retirarse a un Asedio .  .  .  .  .  .  .  .  .  .  .  . 31
+HACER UN ASEDIO  .  .  .  .  .  .  .  .  .  .  .  .  . 32
+Restricciones .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 32
+SALIDA  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 32
+SOCORRER UN ASEDIO  .  .  .  .  .  .  .  .  .  .  . 32
+REFORZAR UN ASEDIO  .  .  .  .  .  .  .  .  .  .  . 32
+
+CAPTURAR UN ASENTAMIENTO .  . 32
+
+CAPÍTULO VII:
+LA POLÍTICA DE
+LA TIERRA MEDIA .  .  .  .
+
+34
+
+EL MARCADOR POLÍTICO .  .  .  .  .
+
+34
+
+ACTIVAR NACIONES DE LOS PUEBLOS LIBRES 34
+AVANZAR UNA POSICIÓN POLÍTICA .  .  .  . 34
+CARTAS DE EVENTO QUE AFECTAN AL
+MARCADOR POLÍTICO  .  .  .  .  .  .  .  .  .  .  . 35
+ENTRAR EN GUERRA .  .  .  .  .  .  .  .  .  .  .  . 35
+PERSONAJES EN GUERRA .  .  .  .  .  .  .  .  .  . 35
+
+CAPÍTULO VIII:
+LA COMUNIDAD
+DEL ANILLO  .  .  .  .  .  .  .
+
+36
+
+CAPÍTULO VI:
+EJÉRCITOS Y BATALLAS .  . 24
+
+FIGURAS Y FICHAS DE
+LA COMUNIDAD .  .  .  .  .  .  .  .  .  . 36
+
+PERSONAJES  .  .  .  .  .  .  .  .  .  .  .  . 24
+
+CORRUPCIÓN  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 36
+
+JUGAR PERSONAJES DE LOS PUEBLOS LIBRES 24
+JUGAR PERSONAJES DE LA SOMBRA  .  .  .  . 24
+MOVER PERSONAJES  .  .  .  .  .  .  .  .  .  .  .  . 24
+Mover Compañeros .  .  .  .  .  .  .  .  .  .  .  .  . 24
+Mover Nazgûl y Servidores .  .  .  .  .  .  .  .  . 24
+
+EJÉRCITOS Y APILAMIENTO . .  .  .  . 26
+COMPOSICIÓN DE LOS EJÉRCITOS .  .  .  .  .  . 26
+LÍMITE DE APILAMIENTO  .  .  .  .  .  .  .  .  .  . 26
+CASILLAS DE EJÉRCITO . .  .  .  .  .  .  .  .  .  .  . 26
+
+LOS PORTADORES DEL ANILLOS  .  .  . 36
+CARTAS DE PERSONAJE DE
+COMPAÑERO . .  .  .  .  .  .  .  .  .  .  . 37
+EL GUÍA DE LA COMUNIDAD . .  .  . 37
+Gollum como el Guía .  .  .  .  .  .  .  .  .  .  .  . 37
+
+SEPARAR COMPAÑEROS DE LA
+COMUNIDAD . .  .  .  .  .  .  .  .  .  .  . 39
+
+CAPÍTULO IX:
+LA BÚSQUEDA
+DEL ANILLO  .  .  .  .  .  .  .
+
+40
+
+LA RESERVA DE BÚSQUEDA . . . . . 40
+LOSETAS DE BÚSQUEDA NORMALES .  .  .  .  . 40
+LOSETAS DE BÚSQUEDA ESPECIALES .  .  .  .  . 40
+
+BUSCAR A LA COMUNIDAD .  .  .  .
+
+40
+
+LA TIRADA DE BÚSQUEDA . .  .  .  .  .  .  .  .  . 40
+Modificadores a la Tirada de Búsqueda .  .  .  . 41
+Repeticiones de la Tirada de Búsqueda  .  .  .  . 41
+DETERMINAR EL DAÑO DE BÚSQUEDA  .  .  .  . 41
+EFECTOS EN LA BÚSQUEDA CUANDO SE
+DECLARA O DESCUBRE LA COMUNIDAD  .  .  . 41
+EFECTOS DE LA BÚSQUEDA .  .  .  .  .  .  .  .  .  . 41
+Sufrir una Baja .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 42
+Usar el Anillo  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 42
+
+EL ANILLO ÚNICO Y LA MISIÓN AL
+MONTE DEL DESTINO  .  .  .  .  .  .  . 42
+LA CARGA DEL ANILLO .  .  .  .  .  .  .  .  .  .  . 43
+LA COMUNIDAD EN MORDOR  .  .  .  .  .  .  . 43
+Reglas Especiales  .  .  .  .  .  .  .  .  .  .  .  .  .  . 43
+
+CAPÍTULO X:
+GANAR EL JUEGO  .  .  .  . 44
+CONDICIONES DE VICTORIA
+BASADAS EN EL ANILLO .  .  .  .  .  .  .  .  .  .  . 44
+CONDICIONES DE VICTORIA MILITARES  .  .  . 44
+
+CAPÍTULO XI:
+REGLAS MULTIJUGADOR . 45
+PARTIDA DE CUATRO JUGADORES . 45
+ROBAR EVENTOS .  .  .  .  .  .  .  .  .  .  .  .  .  . 45
+FASE DE COMUNIDAD  .  .  .  .  .  .  .  .  .  .  .  . 45
+ASIGNAR BÚSQUEDA Y TIRADA DE ACCIÓN . 45
+RESOLUCIÓN DE ACCIONES .  .  .  .  .  .  .  .  . 45
+LÍMITES A LAS ACCIONES  .  .  .  .  .  .  .  .  .  . 45
+RESUMEN .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 45
+Pueblos Libres  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 45
+Ejércitos de la Sombra  .  .  .  .  .  .  .  .  .  .  . 46
+EJÉRCITOS MIXTOS  .  .  .  .  .  .  .  .  .  .  .  .  . 46
+EVENTOS  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 46
+UNIDADES DE ÉLITE DE LOS HOMBRES
+DEL SUR Y HOMBRES DEL ESTE .  .  .  .  .  .  .  . 46
+
+PARTIDA DE TRES JUGADORES  .  .  . 46
+CONDICIONES DE VICTORIA .  .  .  . 46
+
+SUMARIO  .  .  .  .  .  .  .  .
+
+47
+
+

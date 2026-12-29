@@ -1,0 +1,92 @@
+Capítulo VI: Ejércitos y Batallas • 31
+
+Excepciones Especiales:
+—
+
+Un Ejército que defienda una región que contenga un
+Baluarte amistoso puede retirarse al Baluarte al principio
+de cualquier Ronda de Combate, a esto se le llama
+Retirarse a un Asedio (véase más adelante).
+
+—
+
+Un Ejército asediado no puede retirarse.
+
+—
+
+Si el Ejército en retirada contiene un Personaje de Nivel
+0 (cero), ese personaje se deja atrás en la región.
+
+Fin de Batalla
+
+Una batalla finaliza cuando el atacante cesa el ataque, el defensor
+se retira o cuando uno o ambos Ejércitos son eliminados
+completamente.
+Si el Ejército defensor es eliminado o se retira, el atacante
+puede mover inmediatamente todas o parte de sus unidades
+participantes en el ataque a la región en batalla.
+Si una región en batalla que haya sido invadida por un atacante
+que ha ganado contiene un Baluarte enemigo y ese Baluarte
+contiene unidades enemigas, entonces el Baluarte pasa a estar
+asediado (véase Atacar a un Baluarte, más adelante).
+
+FORTIFICACIONES, CIUDADES,
+BALUARTES Y ASEDIOS
+
+Muchas batallas de El Señor de los Anillos se libraron cuando los
+ejércitos trataban de defender o conquistar un baluarte, un vado,
+una ciudad o lugares similares. Las Fortificaciones, Ciudades
+y Baluartes son, por tanto, un elemento central en Guerra del
+anillo, y se detallan en las siguientes reglas.
+
+ATACAR UNA CIUDAD O UNA
+FORTIFICACIÓN
+
+Durante un ataque contra un enemigo que defiende una región
+que contenga una Ciudad o una Fortificación, sólo durante
+la primera ronda de combate el atacante impacta con un
+resultado de «6» o más (en lugar de con «5» o más).
+Después de que se haya resuelto la primera Ronda de Combate,
+se aplican las reglas normales.
+
+ATACAR UN BALUARTE
+
+Cuando se ataca un enemigo que defiende una región que
+contenga un Baluarte, antes de cada ronda de batalla, el
+defensor debe elegir entre Luchar una Batalla de Campo o
+Retirarse a un Asedio.
+
+Luchar una Batalla de Campo
+
+Una Batalla de Campo se resuelve normalmente según se ha
+descrito antes.
+
+Retirarse a un Asedio
+
+En el momento en que el defensor se Retire a un Asedio, la
+región alrededor del Baluarte queda abierta al enemigo, que
+puede avanzar inmediatamente dentro de la región.
+
+Si el Ejército atacante decide avanzar, el Baluarte ahora se
+considera asediado y la batalla finaliza.
+Ahora se considera que las unidades defensoras están dentro del
+Baluarte y se colocan en la correspondiente Casilla de Baluarte
+del tablero de juego (siempre que sea necesario según el espacio
+que ocupen).
+Un Baluarte bajo asedio puede contener como máximo cinco
+unidades de Ejército (y cualquier número de Líderes). Cualquier
+unidad en exceso de cinco se retira inmediatamente cuando el
+Baluarte pasa a estar asediado. Las unidades retiradas de esta
+formar pueden volver a entrar en juego más adelante como
+refuerzos.
+Un asedio finaliza si el Ejército atacante abandona la región,
+o si en cualquier momento el Ejército atacante o defensor es
+completamente eliminado.
+Durante el asedio, la región que rodea el Baluarte se considera
+libre para el jugador que asedia, mientras que el Baluarte
+permanece bajo control del jugador que está siendo asediado.
+Cuando un asedio finaliza, se vuelven a mover los defensores
+supervivientes desde la Casilla de Baluarte a su región en el
+mapa.
+
+

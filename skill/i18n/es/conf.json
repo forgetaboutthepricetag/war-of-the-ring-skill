@@ -1,0 +1,135 @@
+{
+ "strings": "es/strings.json",
+ "anchors": "es/anchors.json",
+ "kartenzeilen": "es/kartenzeilen.json",
+ "karten": "es/karten.json",
+ "txt": "/home/claude/sym/txt_es",
+ "card_src": [
+  "Carta de Evento",
+  "Carta de Servidor",
+  "Carta de Compañero",
+  "Carta de Combate"
+ ],
+ "faq_quote_only": false,
+ "faq_src": "FAQ oficial v1.2 (Ares Games, 09/09/2014, solo en inglés), pág. {n}: «{s}»",
+ "ex_repl": [
+  [
+   "Regelheft, Seite ",
+   "Reglamento, pág. "
+  ],
+  [
+   ", S. ",
+   ", pág. "
+  ],
+  [
+   "Zusatz: Almanach (Roy & Ivar), Abschnitt",
+   "Añadido: Almanaque de cartas (Roy & Ivar), sección"
+  ],
+  [
+   "Zusatz: Almanach (Roy &amp; Ivar), Abschnitt",
+   "Añadido: Almanaque de cartas (Roy &amp; Ivar), sección"
+  ]
+ ],
+ "ex_sect_re": "sección „(.*?)“",
+ "ex_sect_sub": "sección «\\1»",
+ "alm_ed": "Almanaque de cartas v98 (Roy & Ivar, en inglés), regla adicional, no incluida en el reglamento",
+ "alm_url": "War of the Ring Card Almanac v98 (archivo del proyecto)",
+ "alm_note": " (carta «Through a Day and a Night» A 12: un Ejército asediado no puede abandonar el Baluarte)",
+ "q_sub": "«\\1»",
+ "official_file": "es/official_de.json",
+ "reg": {
+  "Erebor": "Erebor",
+  "Ered Luin": "Ered Luin",
+  "Eisenberge": "Colinas de Hierro",
+  "Graue Anfurten": "Puertos Grises",
+  "Bruchtal": "Rivendel",
+  "Waldlandreich": "Reino del Bosque",
+  "Lórien": "Lórien",
+  "Minas Tirith": "Minas Tirith",
+  "Dol Amroth": "Dol Amroth",
+  "Osgiliath": "Osgiliath",
+  "Pelargir": "Pelargir",
+  "Bree": "Bree",
+  "Carrock": "La Carroca",
+  "Thal": "Valle",
+  "Nordhöhen": "Quebradas del Norte",
+  "Auenland": "La Comarca",
+  "Edoras": "Edoras",
+  "Furten des Isen": "Vados del Isen",
+  "Helms Klamm": "El Abismo de Helm",
+  "Orthanc": "Orthanc",
+  "Nördliches Dunland": "Tierras Brunas del Norte",
+  "Südliches Dunland": "Tierras Brunas del Sur",
+  "Barad-Dûr": "Barad-Dûr",
+  "Dol Guldur": "Dol Guldur",
+  "Gorgoroth": "Gorgoroth",
+  "Minas Morgul": "Minas Morgul",
+  "Moria": "Moria",
+  "Gundabadberg": "Monte Gundabad",
+  "Nurn": "Nurn",
+  "Morannon": "Morannon",
+  "Weit-Harad": "Lejano Harad",
+  "Nah-Harad": "Cercano Harad",
+  "Nördliches Rhûn": "Rhûn del Norte",
+  "Südliches Rhûn": "Rhûn del Sur",
+  "Umbar": "Umbar"
+ },
+ "hilfe": {
+  "typ": {
+   "Charakter": "Personaje",
+   "Armee": "Ejército",
+   "Rekrutierung": "Alistar"
+  },
+  "sp": {
+   "B": "ambos",
+   "G": "Gondor",
+   "R": "Rohan",
+   "H": "Rey Brujo",
+   "Sa": "Saruman"
+  },
+  "strat": "Cartas de Estrategia",
+  "char": "Cartas de Personaje",
+  "combat": "Combate: ",
+  "mark": " *",
+  "no": "N.º",
+  "title": "Título",
+  "type": "Tipo<br><small>Jugador 3/4</small>",
+  "names_src": "Nombres de cartas: oficiales donde aparecen en el reglamento español; * = nombre traducido del alemán, no oficial; tipos de carta: Reglamento pág. 23",
+  "none": "ninguno",
+  "fv": "Pueblos Libres",
+  "sh": "Sombra",
+  "eff": "Efecto",
+  "cond": "Requisito",
+  "cards": "Cartas",
+  "kampf_note": "<p><small>* = nombre traducido, no oficial. Requisitos oficiales donde aparecen en el reglamento español; los demás, traducidos de las cartas alemanas.</small></p>",
+  "kampf_src": "Efectos de combate de las Cartas de Evento; reglas: Reglamento pág. 29",
+  "nat": {
+   "Zwerge": "Enanos",
+   "Elben": "Elfos",
+   "Gondor": "Gondor",
+   "Der Norden": "El Norte",
+   "Rohan": "Rohan",
+   "Isengart": "Isengard",
+   "Sauron": "Sauron",
+   "Südländer & Ostlinge": "Hombres del Sur y Hombres del Este"
+  },
+  "regular": "Regulares",
+  "elite": "Élite",
+  "leader": "Líderes",
+  "reinf": "Refuerzos",
+  "fix_re": [
+   [
+    "\\b1 Reguläre",
+    "1 Regular"
+   ],
+   [
+    "\\b1 Anführer",
+    "1 Líder"
+   ]
+  ],
+  "setup_src": "Reglamento Capítulo III, Despliegue de Ejércitos pág. 16/17",
+  "source": "Fuente: ",
+  "rulebook": "Reglamento ",
+  "p": "pág. "
+ }
+}

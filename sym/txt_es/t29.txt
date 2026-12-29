@@ -1,0 +1,140 @@
+Capítulo VI: Ejércitos y Batallas • 29
+
+Ejemplo: Un Ejército que contenga tres unidades
+Regulares y una unidad de Élite tiene una Fuerza de
+Combate de 4. Alternativamente, un Ejército de seis
+unidades Regulares y dos unidades de Élite tiene una
+Fuerza de Combate de 8, pero aún así sólo tirará un
+máximo de cinco dados.
+—
+
+El Liderazgo de un Ejército es igual a la cantidad de
+Líderes (o Nazgûl), más los valores de Liderazgo de
+todos los Personajes participantes (tal y como se indica
+en cada Carta de Personaje). El Liderazgo determina
+la máxima cantidad de dados que se pueden tirar en la
+Repetición de Tirada del Líder, hasta un máximo de
+cinco dados.
+
+Tiempo de juego de las Cartas de Combate
+El texto de una Carta de Combate debería establecer con
+razonable claridad cuándo se deberían aplicar los efectos de la
+carta durante la batalla.
+En el caso de que haya alguna duda respecto al tiempo de juego,
+el número de iniciativa en la esquina inferior izquierda de la
+carta indica qué carta se debe aplicar primero: la carta con el
+número más bajo se aplica primero.
+Ejemplo: El jugador de la Sombra es el atacante
+y juega «El Daño de Durin», que le permite tirar
+un ataque especial antes de que empiece el combate
+normal (Iniciativa: 2). El jugador de los Pueblos
+Libres ha jugado «Exploradores», que le permite retirar
+su Ejército antes de que empiece el Combate normal
+(Iniciativa: 1). Como la carta de «Exploradores» tiene
+un número inferior, se resuelve antes y el Ejército de los
+Pueblos Libres se retira antes de que sea posible el ataque
+especial de «El Daño de Durin». A continuación ambas
+cartas se descartan.
+
+A menudo las Cartas de Combate y las habilidades especiales
+de los Personajes modifican la Fuerza de Combate y el valor
+de Liderazgo de un Ejército involucrado en una batalla. En
+los dos casos nunca se puede superar el límite de cinco dados,
+independientemente de los modificadores.
+
+RESOLVER UNA BATALLA
+
+Una batalla se resuelve en una serie de Rondas de Combate.
+Durante cada ronda, ambos jugadores siguen los pasos
+siguientes:
+1)
+Jugar una Carta de Combate (opcional).
+2)
+
+Tirar los dados de la Tirada de Combate.
+
+3)
+
+Tirar los dados de la Repetición de Tirada del Líder.
+
+4)
+
+Retirar Bajas.
+
+5)
+
+Elegir Cesar el Ataque o Retirarse.
+
+Si las dos cartas tienen la misma iniciativa, los efectos de la carta
+del defensor siempre se aplican primero.
+Requisitos de las Cartas de Combate
+—
+Algunas Cartas de Combate tienen requisitos específicos
+(indicados en negrita debajo del Título de Combate)
+que se deben cumplir para poder jugar la carta. Por
+ejemplo, algunas cartas sólo se pueden jugar si hay
+unidades de Élite amistosas involucradas en la batalla.
+—
+
+Los jugadores resuelven simultáneamente todos los pasos
+(ambos hacen el paso 1, ambos hacen el paso 2, etc.).
+
+Jugar una Carta de Combate
+
+Al principio de cada Ronda de Combate, cada jugador
+puede jugar una Carta de Evento de su mano como Carta
+de Combate.
+En primer lugar, el atacante anuncia si quiere usar una Carta de
+Combate y elige la carta.
+A continuación, el defensor anuncia si quiere usar una Carta de
+Combate y elige la carta. El defensor puede jugar una Carta de
+Combate incluso aunque el atacante decida no hacerlo.
+Las cartas se eligen en secreto y a continuación se revelan a la
+vez. Sin embargo, el oponente siempre puede ver el dorso de la
+carta elegida.
+Es importante que cada jugador lea cuidadosamente el texto de
+su Carta de Combate antes de elegirla, especialmente en lo que
+se refiere a sus requisitos, modificadores y aplicación.
+A menos que se especifique lo contrario, los efectos de una carta
+sólo se aplican a la Ronda de Combate actual.
+Las Cartas de Combate siempre se descartan una vez concluida
+la Ronda de Combate.
+
+Bastantes cartas requieren que el jugador «pierda»
+Liderazgo, lo que significa que la figura elegida (o
+figuras) cuyo Liderazgo se «pierda» no cuenta como
+Líder (para el propósito de determinar el valor de
+Liderazgo) para esa Ronda de Combate. No puedes
+«perder» el Liderazgo de una figura si ese Liderazgo ha
+sido cancelado por cualquier otra razón.
+
+Tiradas de Ataque de las Cartas de Combate
+Algunas Cartas de Combate permiten hacer un ataque adicional,
+ya sea antes de la Tirada de Combate (paso 2) o después de
+retirar la bajas (paso 4). A menos que se especifique otra cosa,
+estos ataques usan el mismo número base de impacto que la
+Tirada de Combate. Se llevan a cabo de la misma forma que la
+Tirada de Combate (véase más adelante), con tres excepciones:
+—
+
+No se puede hacer la Repetición de Tirada del Líder.
+
+—
+
+Cualquier modificador a la tirada de combate concedido
+por la Carta de Combate del jugador opuesto no se
+aplica.
+
+—
+
+Cualquier baja que se produzca se retira inmediatamente,
+y no son afectadas por ningún efecto de la Carta de
+Combate del oponente.
+
+Tirar los Dados de la Tirada de Combate
+
+Durante este paso cada jugador tira un número de Dados
+de Combate igual a la Fuerza de Combate de sus respectivos
+ejércitos (hasta un máximo de cinco dados).
+
+

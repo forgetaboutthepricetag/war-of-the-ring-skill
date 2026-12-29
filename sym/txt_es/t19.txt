@@ -1,0 +1,122 @@
+Capítulo IV: El Turno de Juego • 19
+
+IC O N O S D E D A D O S D E ACCI Ó N
+Pueblos Libres
+
+Voluntad del Oeste
+
+Acción de
+Personaje*
+
+Acción de
+Ejército*
+
+Acción de
+Alistar
+
+Acción de
+Evento
+
+Acción de
+Alistar/Ejército
+
+Acciones
+Especiales
+
+Sombra
+
+Ojo
+
+Acción de
+Personaje
+
+Acción de
+Ejército
+
+Acción de
+Alistar
+
+Acción de
+Evento
+
+Acción de
+Alistar/Ejército
+
+Acciones
+Especiales
+
+* Nota: los Dados de Acción de los Pueblos Libres tienen dos caras que muestran la Acción de Personaje. En estos
+dados, la acción de «Ejército» sólo aparece en una cara, combinada con la acción de Alistar.
+
+El jugador de los Pueblos Libres empieza con cuatro dados
+en su reserva. Como la Sombra, también puede ganar dados
+adicionales más adelante durante la partida. El jugador de los
+Pueblos Libres añade un dado a su reserva de dados cuando
+Aragorn – Heredero de Isildur entra en juego y otro dado
+cuando aparece Gandalf el Blanco.
+Tanto el jugador de la Sombra como el de los Pueblos Libres
+pierden los dados adicionales si el Personaje correspondiente es
+eliminado.
+Cuando un jugador gane o pierda un Dado de Acción, la
+pérdida o ganancia se hace efectiva en el siguiente turno: el dado
+es añadido a, o retirado de, la reserva de dados durante la fase
+de Recuperar Dados de Acción y Robar Cartas de Evento del
+siguiente turno.
+
+ASIGNACIÓN DE BÚSQUEDA Y TIRADA DE
+ACCIONES
+
+Durante la Fase de Asignación de Búsqueda, el jugador de la
+Sombra coloca la cantidad de Dados de Acción que quiera en la
+Casilla de Búsqueda para destinarlos a la Búsqueda del Anillo.
+Si había uno o más de los Dados de Acción de la
+Comunidad en la Casilla de Búsqueda al final del turno
+anterior, debe colocar como mínimo 1 dado en la Casilla de
+Búsqueda.
+La cantidad máxima de dados que puede colocar en la
+Casilla de Búsqueda es igual al número de Compañeros que
+haya actualmente en la Comunidad (hay que tener en cuenta
+que los Portadores del Anillo no son considerados como un
+Compañero y que no se tienen en cuenta para calcular este
+máximo).
+Sin embargo, el jugador de la Sombra siempre puede colocar al
+menos un dado en la Casilla de Búsqueda, incluso aunque todos
+los Compañeros hayan abandonado la Comunidad.
+
+Los dados colocados en la Casilla de Búsqueda no se tiran,
+sino que el jugador de la Sombra tira los dados restantes de su
+reserva de dados, y todos los dados que muestren un resultado
+de «Ojo» también se añaden inmediatamente a la Casilla de
+Búsqueda.
+El jugador de los Pueblos Libres simplemente tira toda su
+reserva de Dados de Acción
+
+USAR LOS DADOS DE ACCIÓN
+
+Empezando por los Pueblos Libres, los jugadores van
+alternando las acciones eligiendo uno de sus Dados
+de Acción y haciendo inmediatamente la acción que el
+resultado específico del dado hace posible.
+Cada Dado de Acción está marcado con un conjunto de iconos
+característicos, correspondientes a las diferentes acciones
+de juego. Cada acción está detallada más adelante en este
+reglamento y resumida en la Tabla de Referencia de Dados
+de Acción (véase página 20; la tabla también se incluye en las
+Ayudas de Juego).
+Cuando se completa una acción, el dado correspondiente se
+considera «usado» y se deja a un lado hasta que se vuelva a
+necesitar el próximo turno.
+La única excepción a esta regla es que cada vez que el jugador
+de los Pueblos Libres usa un Dado de Acción para mover
+la Comunidad, coloca ese dado en la Casilla de Búsqueda
+después de completar la acción en lugar de dejarlo a un lado
+(hay que tener en cuenta que ese dado se devuelve al jugador
+de los Pueblos Libres durante la fase de Recuperar Dados de
+Acción y Robar Cartas de Evento del siguiente turno).
+Si un jugador tiene menos Dados de Acción sin usar que su
+oponente (normalmente el jugador de los Pueblos Libres tendrá
+menos Dados de Acción que el jugador de la Sombra), puede
+pasar en vez de hacer una acción, permitiendo por tanto a su
+oponente hacer otra acción.
+
+

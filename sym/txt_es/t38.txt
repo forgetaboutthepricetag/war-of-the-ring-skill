@@ -1,0 +1,120 @@
+38 • Guerra del Anillo — Segunda Edición
+
+LOCALIZAR LA COMUNIDAD
+
+Las casillas numeradas del Marcador de Comunidad representan
+la distancia (medida en regiones) que ha viajado la Comunidad
+desde su última posición conocida (la región en la cual está
+localizada la figura de los Portadores del Anillo).
+La posición actual de la Comunidad se determina sólo si sucede
+una de dos cosas:
+1)
+
+El jugador de los Pueblos Libres decide declarar la
+posición de la Comunidad, o bien
+
+2)
+
+Una Búsqueda del Anillo tiene éxito y descubre a la
+Comunidad.
+
+Ambas circunstancias provocan que la figura de los Portadores
+del Anillo se mueva a una nueva posición en el tablero de juego
+y que la Ficha de Avance de la Comunidad «vuelva a cero».
+Cuando la figura de los Portadores del Anillo se mueve en el
+tablero de juego, no puede cruzar una frontera negra (que
+indica terreno impasable).
+Hay que tener en cuenta que si la Ficha de Avance de la
+Comunidad está en la casilla «0» (cero) del Marcador de
+Comunidad cuando es declarada o descubierta, la Comunidad
+debe permanecer en la misma región que antes (es decir, de
+hecho no se ha movido).
+Hay diferencias importantes entre «declarar» y «descubrir»
+la Comunidad que necesitan de más explicación (véase más
+adelante).
+
+La Comunidad Declara su Propia Posición
+
+Si la Comunidad está Oculta (la Ficha de Avance tiene la
+cara Oculta hacia arriba), el jugador de los Pueblos Libres
+puede declarar su posición durante la Fase de Comunidad.
+Esta declaración normalmente se produce porque el jugador
+de los Pueblos Libres quiere que los Portadores del Anillo
+se recuperen de la Corrupción en una Ciudad o Baluarte,
+quiere activar una Nación o quiere usar una Carta de Evento
+que requiere que los Portadores del Anillo estén en un lugar
+específico.
+Cuando se declara la Comunidad, el jugador de los Pueblos
+Libres puede mover inmediatamente la figura de los Portadores
+del Anillo una cantidad de regiones (desde su última posición
+conocida), igual o inferior al número indicado por la posición
+de la Ficha de Avance de la Comunidad en el Marcador de
+Comunidad. (El jugador de los Pueblos Libres puede decidir
+dejar la figura de los Portadores del Anillo en su posición actual,
+si así lo desea.)
+A continuación, el jugador de los Pueblos Libres coloca la
+Ficha de Avance de la Comunidad en la casilla «0» (cero) del
+Marcador de Comunidad. La Ficha de Avance de la Comunidad
+permanece con el lado Oculto hacia arriba.
+
+Ejemplo: Durante la Fase de Comunidad del cuarto
+turno de juego, el jugador de los Pueblos libres decide
+declarar la posición de la Comunidad. La última
+posición conocida de la Comunidad, y por tanto la
+localización de la figura de los Portadores del Anillo, es
+Rivendel y su Ficha de Avance de la Comunidad está
+en el «5».
+El jugador mueve a los Portadores del Anillo a través
+de Vados del Bruinen, Acebeda y Valle Sombrío hasta
+Lórien. La Ficha de Avance de la Comunidad se coloca
+en la casilla «0» (cero) del Marcador de Comunidad.
+La Comunidad aún está Oculta, en la seguridad del
+bosque dorado de Lórien. Si los Portadores del Anillo
+hubieron sufrido Corrupción, ahora se podrían curar
+un punto de Corrupción porque la Comunidad está en
+un Baluarte de los Pueblos Libres.
+Nota: La Comunidad puede entrar o salir
+libremente de un Baluarte asediado.
+
+La Comunidad es Descubierta por una Búsqueda
+del Anillo
+Si la Comunidad está Oculta, el jugador de la Sombra
+puede descubrir su posición como resultado de una
+Búsqueda con éxito, o si el jugador de la Sombra juega
+ciertas Cartas de Evento.
+
+Cuando se descubre la Comunidad, gira la Ficha de Avance
+de la Comunidad a su lado Descubierta, después de lo cual
+el jugador de los Pueblos Libres debe mover la figura de
+los Portadores del Anillo (como se ha descrito en la sección
+anterior), excepto que este movimiento no puede finalizar en
+una región que contenga una Ciudad o un Baluarte controlado
+por los Pueblos Libres.
+IMPORTANTE: Una vez la Comunidad ha
+sido descubierta, el jugador de los Pueblos
+Libres no la podrá mover usando un
+resultado de Personaje en el Dado de Acción
+hasta que vuelva a estar Oculta.
+Además, una Comunidad Descubierta es más vulnerable a
+ciertas Cartas de Evento de la Sombra destinadas a herir a los
+Portadores del Anillo o dificultar el avance de la Comunidad.
+Ejemplo: Durante el segundo turno de juego una
+Búsqueda con éxito descubre la posición de la
+Comunidad. La última posición conocida de la
+Comunidad era en Rivendel y la Ficha de Avance
+de la Comunidad está en el «3» en el Marcador de
+Comunidad.
+El jugador de los Pueblos Libres podría mover a los
+Portadores del Anillo a través de Vados del Bruinen y
+Acebedo hasta dentro de Moria, pero mover a la región
+de Moria (con su Baluarte de la Sombra) significaría
+robar una Loseta de Búsqueda adicional (véase página
+39). Así pues, en lugar de ello, el jugador de los Pueblos
+Libres decide mover a los Portadores del Anillo a través
+de Vados del Bruinen y Paso Alto hasta Puerta de los
+Trasgos. La Ficha de Avance de la Comunidad se coloca
+en la casilla «0» (cero) del Marcador de Comunidad,
+y se gira a su lado Descubierto. La Comunidad debe
+estar Oculta antes de que pueda volver a mover.
+
+

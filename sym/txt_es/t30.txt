@@ -1,0 +1,132 @@
+30 • Guerra del Anillo — Segunda Edición
+
+Cada dado cuyo resultado sea «5» ó «6» se considera un
+impacto. Los efectos de las Cartas de Combate, Baluartes,
+Ciudades y Fortificaciones, sin embargo, pueden aumentar o
+disminuir el número base requerido para impactar.
+
+Ejemplo: Un jugador ha recibido dos impactos. Puede
+retirar dos unidades Regulares, puede sustituir dos
+unidades de Élite por unidades Regulares o puede
+retirar una unidad de Élite.
+
+Tirar los Dados de la Repetición de Tirada del Líder
+
+Cuando se sustituye una unidad de Élite por una unidad
+Regular, la unidad Regular se puede tomar de las bajas
+anteriores (si las hubiera). En caso contrario, el jugador debe
+tomar la sustituta de los refuerzos disponibles, si puede.
+Cualesquiera unidades de Élite que sean sustituidas de esta
+forma por el jugador de los Pueblos Libres se colocan entre las
+bajas. Si no queda ninguna unidad Regular disponible en las
+bajas o en los refuerzos, entonces la unidad de Élite no se puede
+sustituir y es eliminada sin ningún efecto adicional.
+
+Después de la Tirada de Combate, ambos jugadores pueden
+volver a tirar tantos dados que hayan fallado como su
+Liderazgo (hasta un máximo de cinco dados).
+El resultado requerido para conseguir un impacto en la
+Repetición de Tirada del Líder es el mismo que el resultado
+requerido en la Tirada de Combate (a menos que haya sido
+modificado por el efecto específico de una Carta de Combate).
+Ejemplo: Un jugador tiene cinco unidades de Ejército
+y tres Líderes en una batalla. Por tanto, su Fuerza de
+Combate es 5 y su Liderazgo es 3. Hace una Tirada
+de Combate de cinco dados, y obtiene «1», «3», «5»,
+«5», «6» (tres impactos). Su Liderazgo es 3, pero hay
+sólo dos dados que no han impactado, así que los toma
+y vuelve a tirar esos dos dados. En esta ocasión uno de
+ellos impacta, lo que da un total definitivo de cuatro
+impactos.
+
+Modificadores a las Tiradas
+
+Las Tiradas de Combate y las Repeticiones de Tirada del Líder
+pueden ser modificadas por cartas o por habilidades especiales.
+Los modificadores a las tiradas se indican «añade uno», «añade
+dos», y así sucesivamente.
+El modificador se añade al resultado de cada dado tirado, y a
+continuación el resultado modificado se compara con el número
+necesario para impactar. Si hay varios modificadores a la vez, se
+acumulan, así que se deben sumar todos juntos para obtener el
+modificador total.
+Ejemplo: Si añades uno a los dados en la Tirada de
+Combate, entonces se conseguirá un impacto con un
+resultado de «4», «5» ó «6» en lugar de sólo con «5» ó
+«6».
+Normalmente los efectos de las Cartas de Combate indicarán
+al jugador que modifique sólo la Tirada de Combate, o la
+Repetición de Tirada del Líder o ambas.
+Nota: Una tirada de «1» es siempre un fallo,
+y una tirada de «6» es siempre un impacto,
+independientemente de cualquier modificador.
+
+Retirar Bajas
+
+Después de que ambos jugadores hayan completado sus
+Tiradas de Combate y sus Repeticiones de Tirada del Líder,
+retiran sus pérdidas.
+El número de impactos conseguidos por el oponente determina
+la cantidad de bajas que debe sufrir el Ejército de un jugador.
+El atacante decide en primer lugar cómo retirar sus unidades, y
+las bajas se determinan según se indica a continuación:
+Por cada impacto conseguido por el oponente:
+—
+
+retirar una unidad Regular, o bien
+
+—
+
+sustituir una unidad de Élite por una unidad Regular.
+
+Por cada dos impactos, el jugador puede retirar bajas dos veces
+según se ha indicado o, simplemente, retirar una unidad de
+Élite.
+
+Bajas de los Pueblos Libres y de la Sombra
+Como se ha descrito antes, las bajas sufridas tomadas de
+las unidades de los Pueblos Libres se colocan a un lado y
+se consideran fuera del juego. Es por tanto importante que
+las bajas no se coloquen en la misma área que los refuerzos
+disponibles de los Pueblos Libres.
+El jugador de la Sombra, por otro lado, no tiene este problema
+y sus unidades nunca van fuera del juego. Las bajas de la Sombra
+se pueden volver a colocar con los refuerzos disponibles.
+Eliminación de Líderes y Personajes
+Si todas las unidades de Ejército involucradas en una batalla
+son eliminadas, entonces todos los Líderes (incluyendo
+Personajes) que formaban parte de ese Ejército son también
+inmediatamente retirados del juego.
+De la misma forma que con las bajas de Ejército, los Líderes
+de los Pueblos Libres quedan permanentemente fuera del
+juego. Los Nazgûl, sin embargo, pueden volver a entrar como
+refuerzos.
+Los personajes (incluyendo todos los Servidores de la Sombra:
+Saruman, Boca de Sauron y el Rey Brujo) que sean eliminados
+son siempre retirados permanentemente del juego a no ser que
+su Carta de Personaje especifique otra cosa.
+Hay que tener en cuenta que los Personajes que estén en una
+región sin un Ejército amistoso nunca se ven envueltos en
+una batalla, porque pueden estar en una región que contenga
+unidades de un Ejército enemigo. Excepto como resultado de
+ciertos efectos de Cartas de Evento, los Personajes (Servidores
+y Compañeros) sólo son vulnerables cuando acompañan a
+un Ejército amistoso en batalla, y, por tanto, pueden ser muy
+difíciles de eliminar.
+
+Elegir Cesar el Ataque, o Retirarse
+
+Al final de cada Ronda de Combate, el jugador atacante tiene la
+opción de cesar el ataque.
+Si el atacante decide continuar la batalla, sin embargo, entonces
+el defensor tiene la opción de retirarse. Si el defensor decide no
+retirarse, entonces se inicia otra Ronda de Combate.
+Si el Ejército atacante cesa el ataque, entonces sus unidades
+supervivientes simplemente permanecen donde estaban al
+principio de la batalla.
+Si el jugador defensor decide retirarse, sin embargo, su Ejército
+debe retirarse inmediatamente a una región libre adyacente. Si
+no hay disponible ninguna región libre y adyacente, entonces el
+defensor no puede decidir retirarse.
+
+

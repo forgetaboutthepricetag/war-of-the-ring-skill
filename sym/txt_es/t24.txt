@@ -1,0 +1,144 @@
+24 • Guerra del Anillo — Segunda Edición
+
+CAP Í T U L O V I :
+
+E J É R C I TO S Y
+BATALLAS
+
+L
+
+as vastas hordas del Señor Oscuro y los resueltos
+defensores del Oeste juegan un papel principal en
+Guerra del anillo y su alistamiento y uso es crucial.
+Desde sus posiciones iniciales de salida (como se describe
+en Preparativos), los Ejércitos de ambos jugadores irán
+aumentando gracias a los refuerzos y se dirigirán a la batalla
+de acuerdo a las reglas siguientes.
+
+Mover Compañeros
+
+Cuando el jugador de los Pueblos Libres usa un resultado
+de Personaje del Dado de Acción para mover sus Personajes,
+puede mover todos los Compañeros que estén sobre el mapa
+un número de regiones igual o inferior a su Nivel (véase más
+adelante).
+Sin embargo, un grupo de Compañeros que estén en una misma
+región se pueden mover a un destino común a una distancia
+igual o inferior que el Nivel más alto del grupo.
+El jugador de los Pueblos Libres puede crear más de un grupo
+con los Compañeros que estén en una misma región, y entonces
+podrá moverlos por separado a destinos diferentes.
+Cuando se mueven los Compañeros, están sujetos a las reglas
+siguientes:
+—
+
+No se ven afectados por ningún Ejército enemigo.
+Cuando se mueven en solitario o con otros Compañeros,
+pueden entrar o abandonar una región que contenga
+unidades de la Sombra, pero deben detenerse al entrar en
+una región que contenga un Baluarte controlado por el
+jugador de la Sombra.
+
+—
+
+Nunca pueden abandonar o entrar en una región que
+contenga un Baluarte amistoso asediado por un Ejército
+enemigo (excepto como resultado de ciertos efectos de
+Cartas de Evento).
+
+—
+
+Nunca pueden cruzar terreno impasable (fronteras negras).
+
+PERSONAJES
+JUGAR PERSONAJES DE LOS PUEBLOS LIBRES
+
+Los Personajes de los Pueblos Libres se ponen en juego de dos
+formas:
+—
+
+—
+
+Los Compañeros entran en juego cuando se separan
+de la Comunidad (véase Separar Compañeros de la
+comunidad, página 39);
+Gandalf el Blanco y Aragorn – Heredero de Isildur,
+se ponen en juego usando un dado de Voluntad del
+Oeste. Usa las reglas específicas indicadas en su Carta de
+Personaje.
+
+JUGAR PERSONAJES DE LA SOMBRA
+
+Los Personajes de la Sombra (Servidores) se ponen en juego
+usando un dado de Alistar. Este uso del dado de Alistar no sigue
+las reglas normales de reclutamiento, sino que en su lugar se
+usan las reglas especificadas en la Carta de Personaje.
+
+MOVER PERSONAJES
+
+Mover Nazgûl y Servidores
+
+Cuando el jugador de la Sombra usa un resultado de Personaje
+del Dado de Acción para mover sus Personajes, cada Nazgûl
+(incluyendo el Rey Brujo) pueden mover a cualquier región
+del tablero con un solo movimiento. Uno, alguno o todos
+los Nazgûl se pueden mover de esta forma utilizando un solo
+resultado de Personaje del Dado de Acción.
+La única restricción es que los Nazgûl nunca pueden mover de
+esta forma a una región que contenga un Baluarte controlado
+por el jugador de los Pueblos Libres, a menos que el Baluarte
+esté siendo asediado por un Ejército de la Sombra.
+
+Los Personajes se mueven por el tablero de juego durante
+la fase de Resolución de Acciones usando un resultado de
+Personaje en el Dado de Acción (el icono de Espada), o
+jugando una Carta de Evento que permita el movimiento de
+Personajes.
+
+Hay que tener en cuenta que en Guerra del anillo, con
+el propósito de que las reglas sean claras, el Rey Brujo es
+considerado como un Nazgûl (incluyendo a este respecto todas
+las referencias a «Nazgûl» en las Cartas de Evento, a menos que
+se diferencie en el texto de la carta al usar su nombre o el título
+de «Servidor»).
+
+También se puede usar un resultado de Personaje en el Dado de
+Acción:
+
+Boca de Sauron y Saruman no tienen la habilidad de
+movimiento ilimitado de los Nazgûl; están sujetos a las reglas
+siguientes:
+
+—
+
+Para mover todos los Compañeros que no estén en la
+Comunidad (sólo el jugador de los Pueblos Libres).
+
+—
+
+Para mover todos los Nazgûl y Servidores (sólo el
+jugador de la Sombra).
+Nota: Si el Nivel de un Personaje es 0 (cero),
+no puede mover, incluso cuando esté unido a un
+Ejército.
+
+—
+
+Saruman nunca puede abandonar la región de Orthanc.
+
+—
+
+Boca de Sauron puede mover hasta tres regiones si
+mueve en solitario. Como los Compañeros, no puede
+cruzar terreno impasable, ignora cualquier Ejército
+enemigo cuando mueve en solitario y no puede
+abandonar o entrar en una región que contenga un
+Baluarte amistoso que esté siendo asediado por un
+Ejército enemigo.
+
+Como los Nazgûl, cualquier Servidor que mueva sin ejército
+no se puede mover a un Baluarte controlado por el jugador de
+los Pueblos Libres a menos que esté siendo asediado por un
+Ejército de la Sombra.
+
+

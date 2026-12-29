@@ -1,0 +1,128 @@
+Capítulo VIII: La Comunidad del Anillo • 37
+
+CARTAS DE PERSONAJE DE
+COMPAÑERO
+Cada Compañero y sus habilidades se describen en su Carta de
+Personaje (véase página 25).
+Al principio de la partida, todos los Compañeros están en la
+Comunidad y sus cartas están apiladas todas juntas formando
+el Mazo de Comunidad (deja a un lado las cartas de Gollum,
+Aragorn – Heredero de Isildur y Gandalf el Blanco).
+El mazo se coloca en la Casilla de Guía de la Comunidad
+en el tablero de juego. Mientras un Compañero esté en la
+Comunidad, su carta correspondiente se mantiene en el Mazo
+de Comunidad.
+Cuando un Compañero abandona la Comunidad, su carta se
+retira del mazo y se coloca sobre la mesa delante del jugador de
+los Pueblos Libres.
+Cada Carta de Personaje contiene la siguiente información sobre
+el Compañero que representa:
+—
+
+Su Nivel, un valor que se usa durante la Búsqueda del
+Anillo (véase Efectos de la Búsqueda, página 41) y cuando
+se mueve el Compañero.
+
+—
+
+Su icono de Nación, que indica qué Naciones es capaz
+de activar el Compañero.
+
+—
+
+Su Habilidad Especial, que sólo tiene efecto cuando él
+es el Guía de la Comunidad (véase más adelante).
+
+—
+
+Su Habilidad Especial, que entra en efecto después de
+que haya abandonado la Comunidad.
+
+—
+
+Su Valor de Liderazgo, que se usa en batalla.
+
+EL GUÍA DE LA COMUNIDAD
+Uno de los Compañeros de la Comunidad se considera que es el
+Guía del grupo durante su misión.
+Al principio de carta partida de Guerra del anillo ese
+Compañero es Gandalf el Gris.
+El Guía siempre debe ser el Compañero de Nivel más alto de
+los que aún estén con la Comunidad. En caso de empate de
+Niveles, el jugador de los Pueblos Libres puede elegir el Guía
+entre los Compañeros empatados.
+Ejemplo: Durante el primer turno de la partida, el
+jugador de la Comunidad puede sustituir como Guía
+a Gandalf por Trancos, porque ambos son Compañeros
+de Nivel 3.
+El jugador de los Pueblos Libres puede nombrar a un nuevo
+Guía al final de cada Fase de Comunidad, o cuando, durante
+el transcurso de un turno, la composición de la Comunidad
+cambie (debido a que un Personaje se ha separado o eliminado
+de la Comunidad).
+Incluso cuando se cambia de guía durante la Fase de
+Comunidad, sin embargo, sólo un Personaje que tenga o
+comparta el Nivel más alto puede ser designado como el Guía.
+
+La Carta de Personaje del Compañero que actúa como Guía
+siempre se mantiene en lo alto del Mazo de Comunidad, para
+que sus habilidades especiales estén a la vista.
+Cuando un Compañero actúa como el Guía, sólo se puede
+utilizar su habilidad especial que esté marcada como «Guía»
+(si tiene alguna). Cualesquiera otras habilidades especiales de
+la carta no están disponibles, porque sólo se pueden aplicar
+después de que el Compañero haya abandonado la Comunidad.
+
+Gollum como el Guía
+
+Si todos los Compañeros han abandonado la Comunidad,
+los Portadores del Anillo están solos y Gollum se convierte
+en el Guía de la Comunidad. Cuando esto suceda, la Carta
+de Personaje de Gollum se coloca en la Casilla de Guía de la
+Comunidad.
+
+EL MARCADOR DE COMUNIDAD
+Para llevar el control de los movimientos secretos de los
+Portadores del Anillo, los jugadores utilizan el Marcador de
+Comunidad.
+La figura de los Portadores del Anillo se utiliza sobre el
+tablero de juego para indicar la última posición conocida de la
+Comunidad, pero cada vez que la Comunidad mueve lo único
+que se avanza es la Ficha de Avance de la Comunidad en el
+Marcador de Comunidad.
+Cuando más alto sea el número al que se haya llegado en el
+Marcador de Comunidad, más lejos de su última posición
+conocida estará la Comunidad.
+
+MOVER LA COMUNIDAD
+
+Durante la fase de Resolución de Acciones, el jugador de
+los Pueblos Libres puede avanzar la Ficha de Avance de la
+Comunidad usando un resultado de Personaje en el Dado
+de Acción o usando ciertas Cartas de Evento.
+Cada vez que la Comunidad mueva, la Ficha de Avance
+de la Comunidad se avanza una casilla en el Marcador de
+Comunidad (manteniendo la Ficha de Avance con el lado
+Oculto hacia arriba).
+Después de cada vez que haya avanzado la Ficha de Avance de
+la Comunidad, el jugador de la Sombra tiene una oportunidad
+para Buscar la Comunidad en movimiento (véase más adelante).
+El Señor Oscuro de Mordor espera recuperar su precioso
+Anillo corrompiendo a los Portadores del Anillo, matando a los
+Compañeros o, como última alternativa, localizando el paradero
+de la Comunidad.
+Si la Comunidad se mueve más de una vez por turno, la
+Búsqueda se hace cada vez más peligrosa: cada vez que se
+use un Dado de Acción para mover la Comunidad, ese dado
+se añade la Casilla de Búsqueda después de que la Búsqueda
+haya sido completada (cada dado añadido proporcionará una
+bonificación a la Tirada de Búsqueda, como se explica en la
+página 41).
+Excepción: Cuando el jugador de los Pueblos Libres mueva la
+Comunidad usando una Carta de Evento, el Dado de Acción
+usado para jugar la carta no se añade a la Casilla de Búsqueda.
+Cualquier Dado de Acción que el jugador de los Pueblos Libres
+coloque en la Casilla de Búsqueda se le devuelve al principio del
+siguiente turno.
+
+

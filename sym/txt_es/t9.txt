@@ -1,0 +1,42 @@
+Capítulo II: Componentes del juego • 9
+
+EL TABLERO DE JUEGO
+El tablero de juego representa la parte occidental de la Tierra
+Media a finales de la Tercera Edad. Además del área de juego
+en sí misma, el tablero de juego también incluye varias casillas
+y marcadores que se usan para ayudar a los jugadores a llevar el
+control de los diferentes elementos y componentes del juego.
+
+El diagrama del tablero de juego (véanse páginas 12-13)
+identifica las diferentes partes y muestra las casillas en las cuales
+se colocan muchos de los componentes necesarios al principio
+de la partida durante los preparativos.
+
+N ACI O N eS
+
+Enanos
+(marrón)
+
+Rohan
+(verde oscuro)
+
+Elfos
+(verde claro)
+
+Isengard
+(amarillo)
+
+Gondor
+(azul oscuro)
+
+Sauron
+(rojo)
+
+El Norte
+(azul claro)
+
+Hombres del Sur y Hombres del Este
+
+(naranja)
+
+

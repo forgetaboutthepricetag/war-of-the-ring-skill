@@ -15,4 +15,4 @@ node test_stepper.js start.html Spielhilfe "Ereigniskarten Schatten" | tail -1 &
 node test_stepper.js start.html Regelfragen | tail -1 && \
 node test_stepper.js menu_S.html "Aktionswürfel einsetzen" Auge | tail -1 && \
 node test_stepper.js menu_F.html "Aktionswürfel einsetzen" Charakter | tail -1
-cd /home/claude/skill && python3 gen_web.py && python3 gen_i18n.py en && python3 gen_i18n.py it && python3 web/test_web.py 100 de 2>&1 | grep -E '^Web-Test|^   ' && python3 web/test_web.py 100 en 2>&1 | grep -E '^Web-Test|^   ' && python3 web/test_web.py 100 it 2>&1 | grep -E '^Web-Test|^   '
+cd /home/claude/skill && python3 gen_web.py && python3 gen_i18n.py en && python3 gen_i18n.py it && python3 gen_i18n.py es && python3 web/test_web.py 100 de 2>&1 | grep -E '^Web-Test|^   ' && python3 web/test_web.py 100 en 2>&1 | grep -E '^Web-Test|^   ' && python3 web/test_web.py 100 it 2>&1 | grep -E '^Web-Test|^   ' && python3 web/test_web.py 100 es 2>&1 | grep -E '^Web-Test|^   '

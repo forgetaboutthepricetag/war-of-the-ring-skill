@@ -1,0 +1,826 @@
+{
+"8|Anführer können nicht alleine bewegt werden": {
+"p": 8,
+"a": "Los líderes no se pueden mover por su cuenta y siempre deben formar parte de un Ejército amistoso."
+},
+"8|wird seine Figur sofort vom Brett genommen": {
+"p": 8,
+"a": "Si en cualquier momento un Líder está sobre el mapa sin ningún Ejército, entonces es retirado inmediatamente."
+},
+"10|Eine Region gilt für einen Spieler als": {
+"p": 10,
+"a": "Una región es libre para un jugador cuando no contiene ningún ejército enemigo y/o Asentamiento controlado por"
+},
+"10|Seen und Meere sind keine Regionen und können nicht betreten oder passiert werden.": {
+"p": 10,
+"a": "Estas áreas son mares o lagos."
+},
+"10|ist eine unpassierbare Grenze, die nicht überschritten werden kann": {
+"p": 10,
+"a": "Una línea negra gruesa representa una frontera de montaña, que no se puede cruzar nunca."
+},
+"18|Dann legt der Schatten-Spieler sofort alle": {
+"p": 18,
+"a": "A continuación, el jugador de la Sombra inmediatamente toma todos los dados que se hayan tirado que muestren e"
+},
+"18|Der Schatten-Spieler beginnt das Spiel mit 7 Würfeln": {
+"p": 18,
+"a": "El jugador de la Sombra empieza la partida con siete dados en su reserva, pero puede ganar dados adicionales m"
+},
+"18|Der Schatten-Spieler kann jetzt Aktionswürfel auf das": {
+"p": 18,
+"a": "El jugador de la Sombra ahora puede colocar una cantidad de Dados de Acción en la Casilla de Búsqueda situada "
+},
+"18|Der Spieler der Freien Völker führt die erste Aktion aus": {
+"p": 18,
+"a": "Empezando por el jugador de los Pueblos Libres, los dos jugadores van alternando acciones, cada uno haciendo u"
+},
+"18|Er muss mindestens 1 Aktionswürfel": {
+"p": 18,
+"a": "El jugador de la Sombra debe colocar al menos un Dado de Acción si el jugador de los Pueblos Libres recuperó a"
+},
+"18|Hier prüfen die Spieler, ob einer der beiden einen": {
+"p": 18,
+"a": "Ahora los jugadores comprueban si algún jugador ha cumplido las Condiciones de Victoria Militar."
+},
+"18|Jeder Spieler legt die Würfel bereit": {
+"p": 18,
+"a": "Cada jugador recupera los Dados de Acción que usó en el turno anterior, añadiendo cualquier dado que se haya a"
+},
+"18|Jeder Spieler wirft seine Aktionswürfel": {
+"p": 18,
+"a": "Los jugadores tiran sus Dados de Acción (excepto los dados que ya estén en la Casilla de Búsqueda)."
+},
+"18|auch den Ratgeber der Gemeinschaft austauschen": {
+"p": 18,
+"a": "También, durante esta fase, el jugador de los Pueblos Libres puede cambiar el Guía de la Comunidad."
+},
+"18|taucht nur in Kombination mit dem": {
+"p": 18,
+"a": "Los Dados de Acción de los Pueblos Libres tienen dos caras que muestran la acción de «Personaje» y es por esto"
+},
+"19|Die Aktionswürfel der Freien Völker haben auf zwei Seiten": {
+"p": 19,
+"a": "los Dados de Acción de los Pueblos Libres tienen dos caras que muestran la Acción de Personaje."
+},
+"19|Ein Spieler, der weniger unbenutzte Aktionswürfel hat als": {
+"p": 19,
+"a": "Si un jugador tiene menos Dados de Acción sin usar que su oponente (normalmente el jugador de los Pueblos Libr"
+},
+"19|Ein Spieler, der weniger unbenutzte Aktionswürfel hat als sein Gegner": {
+"p": 19,
+"a": "Si un jugador tiene menos Dados de Acción sin usar que su oponente (normalmente el jugador de los Pueblos Libr"
+},
+"19|Er kann höchstens so viele Aktionswürfel der": {
+"p": 19,
+"a": "La cantidad máxima de dados que puede colocar en la Casilla de Búsqueda es igual al número de Compañeros que h"
+},
+"19|Er kann höchstens so viele Aktionswürfel der Jagd": {
+"p": 19,
+"a": "La cantidad máxima de dados que puede colocar en la Casilla de Búsqueda es igual al número de Compañeros que h"
+},
+"19|darf passen anstatt eine Aktion auszuführen": {
+"p": 19,
+"a": "Si un jugador tiene menos Dados de Acción sin usar que su oponente (normalmente el jugador de los Pueblos Libr"
+},
+"19|legt er den entsprechenden Aktionswürfel für die nächste Runde": {
+"p": 19,
+"a": "Cuando se completa una acción, el dado correspondiente se considera «usado» y se deja a un lado hasta que se v"
+},
+"20|Den Gemeinschaftsmarker ein Feld auf der": {
+"p": 20,
+"a": "Avanza la Ficha de Avance de la Comunidad una casilla hacia adelante en el Marcador de Comunidad."
+},
+"20|Saurons Mund (sofern im": {
+"p": 20,
+"a": "Mueve a Boca de Sauron (si está en juego) hasta tres regiones."
+},
+"20|eigenen Siedlung einer freien Region": {
+"p": 20,
+"a": "1 unidad de Élite en cualquier Asentamiento amistoso y libre o bien"
+},
+"21|Alle Würfel, die nach dem Wurf das Symbol": {
+"p": 21,
+"a": "OJO DE Sauron Todos los dados que muestren el Ojo se deben colocar en la Casilla de Búsqueda."
+},
+"21|Danach führt er ganz normal eine Aktion aus": {
+"p": 21,
+"a": "Un jugador que acabe de usar un Anillo Élfico para cambiar el resultado de un dado, a continuación procede a hacer una acción normal"
+},
+"21|Der Schatten-Spieler darf einen Würfel auch auf das": {
+"p": 21,
+"a": "El jugador de la Sombra puede usar un Anillo Élfico para cambiar el resultado de un dado a un resultado de «Oj"
+},
+"21|Der Spieler der Freien Völker darf einen Würfel nicht auf das Symbol „Wille des Westens“ drehen.": {
+"p": 21,
+"a": "El jugador de los Pueblos Libres no puede usar un Anillo Élfico para cambiar un dado de acción al resultado de"
+},
+"21|Die Marker liegen so lange (mit der „Ring“-Seite nach oben)": {
+"p": 21,
+"a": "Cuando el jugador de los Pueblos Libres usa un Anillo Élfico le da la vuelta a la ficha para mostrar su lado c"
+},
+"21|Dies gilt nicht als Aktion": {
+"p": 21,
+"a": "Esto no cuenta como una acción, así que a continuación puede hacer una acción normalmente."
+},
+"21|Eine Ereigniskarte von": {
+"p": 21,
+"a": "Roba una Carta de Evento de un Mazo de Evento a tu elección."
+},
+"21|Eine beliebige Aktion ausführen, die unter": {
+"p": 21,
+"a": "ALISTAR/EJÉRCITO Elige una acción cualquiera de las indicadas en «Alistar» o «Ejército»."
+},
+"21|Er darf jedoch nicht einen Aktionswürfel, der bereits ein „Auge“ zeigt": {
+"p": 21,
+"a": "Sin embargo, no puede hacer lo contrario y usar un Anillo Élfico para cambiar el resultado de un Dado de Acció"
+},
+"21|Man darf auch eine Aktion verfallen lassen": {
+"p": 21,
+"a": "Un jugador también puede elegir saltar una acción y descartar uno de sus Dados de Acción sin efecto, en lugar "
+},
+"21|Pro Runde darf jeder Spieler höchstens einen Elbenring": {
+"p": 21,
+"a": "En un mismo turno un jugador sólo puede usar un Anillo Élfico."
+},
+"21|Pro Runde darf jeder Spieler höchstens einen Elbenring einsetzen.": {
+"p": 21,
+"a": "En un mismo turno un jugador sólo puede usar un Anillo Élfico."
+},
+"21|darf der Gegner seine verbleibenden unbenutzten Aktions": {
+"p": 21,
+"a": "Si un jugador se queda sin acciones antes de que su oponente haga lo mismo, el oponente hace sus acciones rest"
+},
+"21|dreht er einen der Marker": {
+"p": 21,
+"a": "Cuando el jugador de los Pueblos Libres usa un Anillo Élfico le da la vuelta a la ficha para mostrar su lado c"
+},
+"21|gemäß den Regeln auf": {
+"p": 21,
+"a": "El resultado de Voluntad del Oeste también se puede usar para poner en juego a Gandalf el Blanco o a Aragorn –"
+},
+"21|kann er einen Elbenring einsetzen, um einen": {
+"p": 21,
+"a": "Cuando un jugador vaya a hacer una acción durante la fase de Resolución de Acciones, puede usar un Anillo Élfi"
+},
+"21|können sobald sie eingesetzt werden auf eine": {
+"p": 21,
+"a": "Antes de hacer una acción, un resultado de Voluntad del Oeste se puede cambiar a cualquier otro resultado del "
+},
+"22|Aller Text einer Aktionskarte muss ausgeführt werden": {
+"p": 22,
+"a": "Las acciones indicadas en una Carta de Evento son obligatorias."
+},
+"22|Der Spieler kann einfach keine weiteren Karten von diesem Stapel ziehen": {
+"p": 22,
+"a": "A partir de ese momento el jugador ya no podrá robar cartas de ese mazo (y, por tanto, sólo robará una carta d"
+},
+"22|Die meisten Karten erlauben einem Spieler Dinge": {
+"p": 22,
+"a": "Normalmente una carta permite a un jugador hacer una acción que incumple las reglas habituales;"
+},
+"22|Wenn die Bedingung nicht vollständig erfüllt ist, kann die Karte nicht gespielt werden.": {
+"p": 22,
+"a": "si un requisito no se cumple por completo, entonces la carta no se puede jugar."
+},
+"22|muss sofort überzählige Karten abwerfen": {
+"p": 22,
+"a": "Los jugadores pueden tener un máximo de seis cartas en su mano en cualquier momento y deben descartar inmediat"
+},
+"22|müssen beide Spieler je eine Karte von jedem": {
+"p": 22,
+"a": "Durante la primera fase de cada turno de juego (incluyendo el primer turno) ambos jugadores deben robar una ca"
+},
+"22|werden die abgeworfenen Karten nicht neu gemischt": {
+"p": 22,
+"a": "Si una baraja se agota durante la partida, las cartas descartas no se vuelven a mezclar."
+},
+"22|über ein gewürfeltes Symbol, das mit dem Symbol in": {
+"p": 22,
+"a": "Usando un resultado en un Dado de Acción cuyo icono corresponda al símbolo de la esquina superior derecha de l"
+},
+"22|über ein gewürfeltes Symbol, das mit dem Symbol in der oberen rechten Kartenecke übereinstimmt": {
+"p": 22,
+"a": "Usando un resultado en un Dado de Acción cuyo icono corresponda al símbolo de la esquina superior derecha de l"
+},
+"24|Alle Gefährten bewegen, die nicht Teil der Gemeinschaft sind.": {
+"p": 24,
+"a": "Para mover todos los Compañeros que no estén en la Comunidad (sólo el jugador de los Pueblos Libres)."
+},
+"24|Die einzige Einschränkung ist, dass Nazg": {
+"p": 24,
+"a": "La única restricción es que los Nazgûl nunca pueden mover de esta forma a una región que contenga un Baluarte "
+},
+"24|Die einzige Einschränkung ist, dass Nazgül auf diese Weise nie in eine Region mit Festung bewegt werden dürfen": {
+"p": 24,
+"a": "La única restricción es que los Nazgûl nunca pueden mover de esta forma a una región que contenga un Baluarte "
+},
+"24|Ein Charakter mit Stufe 0 kann nicht bewegt werden": {
+"p": 24,
+"a": "Si el Nivel de un Personaje es 0 (cero), no puede mover, incluso cuando esté unido a un Ejército."
+},
+"24|Ein Charakterwürfel kann wie folgt eingesetzt werden": {
+"p": 24,
+"a": "También se puede usar un resultado de Personaje en el Dado de Acción"
+},
+"24|Es müssen nicht alle Nazgûl bewegt werden": {
+"p": 24,
+"a": "Uno, alguno o todos los Nazgûl se pueden mover de esta forma utilizando un solo resultado de Personaje del Dad"
+},
+"24|Für diesen Einsatz dieses": {
+"p": 24,
+"a": "Este uso del dado de Alistar no sigue las reglas normales de reclutamiento, sino que en su lugar se usan las r"
+},
+"24|Saruman kann die Region „Orthanc“ nie verlassen.": {
+"p": 24,
+"a": "Saruman nunca puede abandonar la región de Orthanc."
+},
+"24|Saurons Mund kann alleine bis zu 3 Regionen": {
+"p": 24,
+"a": "Boca de Sauron puede mover hasta tres regiones si mueve en solitario."
+},
+"24|Sie können eine Region mit eigener Festung, die vom": {
+"p": 24,
+"a": "Nunca pueden abandonar o entrar en una región que contenga un Baluarte amistoso asediado por un Ejército enemi"
+},
+"24|Sie können eine Region mit eigener Festung, die vom Gegner belagert wird, nicht betreten oder verlassen": {
+"p": 24,
+"a": "Nunca pueden abandonar o entrar en una región que contenga un Baluarte amistoso asediado por un Ejército enemi"
+},
+"24|bewegt werden, wie ihre Stufe angibt": {
+"p": 24,
+"a": "Cuando el jugador de los Pueblos Libres usa un resultado de Personaje del Dado de Acción para mover sus Person"
+},
+"24|kann keine Region mit Festung betreten oder verlassen, die vom Gegner belagert wird": {
+"p": 24,
+"a": "Como los Compañeros, no puede cruzar terreno impasable, ignora cualquier Ejército enemigo cuando mueve en soli"
+},
+"24|müssen jedoch anhalten": {
+"p": 24,
+"a": "Cuando se mueven en solitario o con otros Compañeros, pueden entrar o abandonar una región que contenga unidad"
+},
+"24|nicht in Regionen mit Festung, welche die Freien Völker halten": {
+"p": 24,
+"a": "Como los Nazgûl, cualquier Servidor que mueva sin ejército no se puede mover a un Baluarte controlado por el j"
+},
+"24|um bis zu so viele Regionen": {
+"p": 24,
+"a": "Cuando el jugador de los Pueblos Libres usa un resultado de Personaje del Dado de Acción para mover sus Person"
+},
+"26|Es können nur so viele Figuren rekrutiert werden, wie im Spiel vorhanden sind.": {
+"p": 26,
+"a": "Los refuerzos están limitados a las figuras disponibles."
+},
+"26|In Festungen, die vom Gegner belagert werden (siehe Seite 31-32), können Figuren nur über Ereigniskarten rekrutiert werden.": {
+"p": 26,
+"a": "No puedes alistar tropas en un Baluarte asediado (véanse páginas 31-32) por el enemigo, a menos que estés recl"
+},
+"26|In Siedlungen, die der Gegner erobert hat": {
+"p": 26,
+"a": "No puedes alistar o reclutar tropas en un Asentamiento capturado por el enemigo (es decir, actualmente ocupado"
+},
+"26|In jeder Region können höchstens 10 Einheiten": {
+"p": 26,
+"a": "Una misma región puede contener como máximo 10 unidades de Ejército."
+},
+"26|Nazgül werden immer in Festungen Saurons rekrutiert.": {
+"p": 26,
+"a": "Los Nazgûl siempre son reclutados en los Baluartes de la Nación Sauron."
+},
+"26|mehr als 10 eigene Einheiten in derselben": {
+"p": 26,
+"a": "Si, al final de cualquier acción (por ejemplo, después de mover o alistar tropas), hay más de 10 unidades en l"
+},
+"26|muss er alle überzähligen vom Spielplan": {
+"p": 26,
+"a": "Si, al final de cualquier acción (por ejemplo, después de mover o alistar tropas), hay más de 10 unidades en l"
+},
+"26|müssen diese immer in zwei unterschiedliche": {
+"p": 26,
+"a": "Cuando se alistan dos figuras (unidades y/o Líderes) usando un resultado de Alistar del Dado de Acción, las do"
+},
+"26|müssen diese immer in zwei unterschiedliche Siedlungen gestellt werden.": {
+"p": 26,
+"a": "Cuando se alistan dos figuras (unidades y/o Líderes) usando un resultado de Alistar del Dado de Acción, las do"
+},
+"26|nimmt er sie von seinen verfügbaren Verstärkungen": {
+"p": 26,
+"a": "Todas las unidades y Líderes acabados de reclutar se toman de los refuerzos disponibles del jugador y sólo se "
+},
+"26|stellt sie in eine Stadt, ein Dorf oder eine Festung der Nation, zu der die Figur gehört.": {
+"p": 26,
+"a": "Todas las unidades y Líderes acabados de reclutar se toman de los refuerzos disponibles del jugador y sólo se "
+},
+"26|Über einen Rekrutierungswürfel kann ein Spieler die": {
+"p": 26,
+"a": "Las unidades de Ejército y los Líderes adicionales se hacen entrar en juego durante la fase de Resolución de A"
+},
+"26|Über einen Rekrutierungswürfel können nur solche Verstärkungen ins Spiel gebracht werden, deren Nation „Im Krieg“ ist.": {
+"p": 26,
+"a": "Para hacer entrar refuerzos al tablero usando un resultado de Alistar del Dado de Acción, las nuevas unidades "
+},
+"27|Eine Armee kann nicht in eine Region bewegt werden, in der gegnerische Einheiten stehen.": {
+"p": 27,
+"a": "Si una región está ocupada por unidades enemigas, no se puede entrar en ella sino que debe ser atacada (véase "
+},
+"27|Eine Armee kann nur in eine freie Region": {
+"p": 27,
+"a": "Cualquier región en la que entre un Ejército en movimiento debe ser una región libre (véase Regiones Libres, e"
+},
+"27|diese Armee muss mindestens einen Anführer oder Charakter beinhalten": {
+"p": 27,
+"a": "Un jugador que use un resultado de Personaje del Dado de Acción puede mover un único Ejército que contenga al "
+},
+"27|kann er zwei verschiedene Armeen bewegen": {
+"p": 27,
+"a": "Un jugador que use un resultado de Ejército del Dado de Acción puede mover dos Ejércitos diferentes, pero no p"
+},
+"27|muss mindestens ein Anführer oder Charakter mit bewegt werden": {
+"p": 27,
+"a": "Cuando un jugador usa un resultado de Personaje del Dado de Acción para mover un Ejército y el Ejército se div"
+},
+"27|solange keine Figur zweimal mit derselben Aktion bewegt wird": {
+"p": 27,
+"a": "siempre que ninguna figura se mueva dos veces usando la misma acción"
+},
+"27|weil so die Figuren der ersten Armee zweimal": {
+"p": 27,
+"a": "Esto es, durante la misma acción, no es posible mover un Ejército a una región que contenga otro Ejército amis"
+},
+"28|Eine Belagerung oder einen Ausfall gegen eine gegnerische Armee in derselben Region starten": {
+"p": 28,
+"a": "Iniciar un Asedio o una Salida contra un Ejército enemigo en la misma región (véase página 32)."
+},
+"28|Eine gegnerische Armee in einer angrenzenden Region angreifen.": {
+"p": 28,
+"a": "Atacar a un ejército Enemigo en una región adyacente."
+},
+"28|Nur Armeen aus Einheiten von Nationen": {
+"p": 28,
+"a": "Sólo pueden iniciar una Batalla los ejércitos que pertenezcan a una nación «En Guerra» en el Marcador Político"
+},
+"28|Sowohl die angreifende Armee als auch die Nachhut müssen mindestens eine Einheit beinhalten.": {
+"p": 28,
+"a": "Cada uno de los dos recién creados Ejércitos debe contener al menos una unidad de Ejército, mientras que los L"
+},
+"28|bewegt sie sich": {
+"p": 28,
+"a": "Cuando se inicia una batalla, las unidades atacantes no se mueven realmente a la región que están atacando, si"
+},
+"28|muss die Armee geteilt werden": {
+"p": 28,
+"a": "Si el Ejército atacante incluye una o más figuras pertenecientes a las Naciones que no están «En Guerra», ento"
+},
+"28|muss die Armee, mit der er angreifen will, mindestens einen Anführer oder Charakter beinhalten": {
+"p": 28,
+"a": "Si el jugador está usando un resultado de Personaje del Dado de Acción para atacar, el Ejército atacante recién creado"
+},
+"29|Am Anfang jeder Kampfrunde kann jeder Spieler eine": {
+"p": 29,
+"a": "Al principio de cada Ronda de Combate, cada jugador puede jugar una Carta de Evento de su mano como Carta de C"
+},
+"29|Eine Kampfkarte spielen (optional)": {
+"p": 29,
+"a": "1) Jugar una Carta de Combate (opcional)."
+},
+"29|Einige Kampfkarten haben bestimmte Bedingungen": {
+"p": 29,
+"a": "Algunas Cartas de Combate tienen requisitos específicos (indicados en negrita debajo del Título de Combate) qu"
+},
+"29|Falls beide Karten die gleiche Initiativzahl haben": {
+"p": 29,
+"a": "Si las dos cartas tienen la misma iniciativa, los efectos de la carta del defensor siempre se aplican primero."
+},
+"30|Für je zwei Treffer kann ein Spieler auch einfach eine": {
+"p": 30,
+"a": "Por cada dos impactos, el jugador puede retirar bajas dos veces según se ha indicado o, simplemente, retirar u"
+},
+"30|Jede gewürfelte 5 oder 6 ist ein Treffer": {
+"p": 30,
+"a": "Cada dado cuyo resultado sea «5» ó «6» se considera un impacto."
+},
+"30|muss (auch bei nur": {
+"p": 30,
+"a": "Si no queda ninguna unidad Regular disponible en las bajas o en los refuerzos, entonces la unidad de Élite no "
+},
+"30|werden alle Anführer (auch Charaktere)": {
+"p": 30,
+"a": "Eliminación de Líderes y Personajes Si todas las unidades de Ejército involucradas en una batalla son eliminad"
+},
+"31|Ein Kampf endet, wenn der Angreifer den Kampf abbricht": {
+"p": 31,
+"a": "Una batalla finaliza cuando el atacante cesa el ataque"
+},
+"31|Eine Feldschlacht wird wie ein normaler Kampf ausgetragen": {
+"p": 31,
+"a": "Una Batalla de Campo se resuelve normalmente según se ha descrito antes."
+},
+"31|Feldschlacht oder für den Rückzug in die Festung": {
+"p": 31,
+"a": "Cuando se ataca un enemigo que defiende una región que contenga un Baluarte, antes de cada ronda de batalla, e"
+},
+"31|Wenn der Angreifer in die Region vorrückt": {
+"p": 31,
+"a": "Si el Ejército atacante decide avanzar, el Baluarte ahora se considera asediado y la batalla finaliza."
+},
+"31|Zieht sich der Verteidiger zurück, muss er seine Armee": {
+"p": 30,
+"a": "Si el jugador defensor decide retirarse, sin embargo, su Ejército debe retirarse inmediatamente"
+},
+"31|bleiben seine": {
+"p": 30,
+"a": "Si el Ejército atacante cesa el ataque, entonces sus unidades supervivientes simplemente permanecen donde esta"
+},
+"31|bleibt dieser Charakter in der": {
+"p": 31,
+"a": "Si el Ejército en retirada contiene un Personaje de Nivel 0 (cero), ese personaje se deja atrás en la región."
+},
+"31|darf der Angreifer sofort beliebig viele der": {
+"p": 31,
+"a": "Si el Ejército defensor es eliminado o se retira, el atacante puede mover inmediatamente todas o parte de sus "
+},
+"31|muss er seine Armee in eine angrenzende freie Region bewegen": {
+"p": 30,
+"a": "Si el jugador defensor decide retirarse, sin embargo, su Ejército debe retirarse inmediatamente"
+},
+"31|trifft der Angreifer in der ersten Kampfrunde": {
+"p": 31,
+"a": "Durante un ataque contra un enemigo que defiende una región que contenga una Ciudad o una Fortificación, sólo "
+},
+"31|werden überzählige": {
+"p": 31,
+"a": "Cualquier unidad en exceso de cinco se retira inmediatamente cuando el Baluarte pasa a estar asediado."
+},
+"32|Die Armee in der Festung nimmt an diesem Kampf nicht": {
+"p": 32,
+"a": "El Ejército en el interior del Baluarte no participa en la batalla."
+},
+"32|Ein Ausfall ist eine Feldschlacht": {
+"p": 32,
+"a": "En una Salida, el Ejército asediado lucha una Batalla de Campo durante al menos una ronda, perdiendo las venta"
+},
+"32|Eine Armee in einer belagerten Festung kann nur von einer Armee in derselben Region angegriffen werden.": {
+"p": 32,
+"a": "Cuando un Baluarte está bajo asedio, las tropas de su interior sólo pueden ser atacadas por un Ejército que es"
+},
+"32|Eine Siedlung gilt als erobert": {
+"p": 32,
+"a": "Un Asentamiento se considera capturado cuando:"
+},
+"32|Eine Siedlung gilt als erobert, wenn": {
+"p": 32,
+"a": "Un Asentamiento se considera capturado cuando:"
+},
+"32|Eine belagerte Armee kann in Phase 5": {
+"p": 32,
+"a": "Un Ejército que esté dentro de un Baluarte bajo asedio puede atacar al Ejército que asedia"
+},
+"32|Eine belagerte Armee kann in Phase 5 (Aktionen ausführen) über einen Aktionswürfel die belagernde Armee angreifen.": {
+"p": 32,
+"a": "Un Ejército que esté dentro de un Baluarte bajo asedio puede atacar al Ejército que asedia"
+},
+"32|Für einen Ausfall gelten die normalen Kampfregeln": {
+"p": 32,
+"a": "si el atacante quiere cesar la batalla, el ejército Atacante vuelve a mover dentro del Baluarte"
+},
+"32|In einer Belagerungsschlacht trifft der Angreifer nur": {
+"p": 32,
+"a": "Durante una Batalla de Asedio, el atacante sólo impacta con un resultado de «6» o más, mientras que el defenso"
+},
+"32|Spieler weitere Truppen in die Region bewegen": {
+"p": 32,
+"a": "Mientras un Baluarte está bajo asedio, el jugador que está asediando puede mover nuevas tropas a la región (po"
+},
+"32|Wenn der Angreifer den Ausfall gewinnt": {
+"p": 32,
+"a": "Si el Ejército atacante gana la Salida, no puede avanzar fuera de la región."
+},
+"32|dessen Gegner eine Siedlung zurückerobert": {
+"p": 32,
+"a": "Si el propietario original de la región es capaz de recuperarlos, se retira el Indicador de Control de Asentam"
+},
+"32|die Armee, die eine Festung verteidigt, vollständig": {
+"p": 32,
+"a": "Todas las unidades que defienden un Baluarte son eliminadas y el Ejército que está asediando tiene aún al meno"
+},
+"32|gilt die verteidigende Armee": {
+"p": 32,
+"a": "Si una Batalla de Asedio finaliza y aún quedan unidades defensoras y asediando, los defensores se siguen consi"
+},
+"32|kehrt seine Armee in die Festung": {
+"p": 32,
+"a": "si el atacante quiere cesar la batalla, el ejército Atacante vuelve a mover dentro del Baluarte"
+},
+"32|legt einen seiner Eroberungsmarker": {
+"p": 32,
+"a": "El jugador que lo haya capturado coloca un Indicador de Control de Asentamiento en la región para indicar que "
+},
+"32|rückt er seinen Marker auf der Siegpunktleiste ein Feld vor": {
+"p": 32,
+"a": "Avanza el Indicador de Puntos de Victoria del jugador que los ha capturado en el Marcador de Puntos de Victori"
+},
+"34|Eine Armee mit Einheiten dieser Nation wird angegriffen": {
+"p": 34,
+"a": "Un Ejército que contenga unidades de esa Nación es atacado."
+},
+"34|Eine Nation wird in jedem der folgenden Fälle aktiviert": {
+"p": 34,
+"a": "La Ficha Política de una Nación"
+},
+"34|Eine gegnerische Armee betritt eine Region dieser Nation": {
+"p": 34,
+"a": "Un Ejército enemigo entra en una región de esa Nación."
+},
+"34|Solange eine Nation passiv ist, kann ihr Marker nicht": {
+"p": 34,
+"a": "Mientras una Nación permanezca pasiva, nunca se puede mover a la última casilla del marcador («En Guerra») y p"
+},
+"34|automatisch ein Feld nach unten bewegt": {
+"p": 34,
+"a": "Adicionalmente, la ficha de una Nación avanza automáticamente una casilla cuando se produce alguno de los sigu"
+},
+"34|beendet seine Bewegung in einer Stadt oder Festung dieser Nation": {
+"p": 34,
+"a": "Cuando un Compañero (capaz de activar esa Nación) finaliza su movimiento en una de sus Ciudades o Baluartes."
+},
+"34|ein Feld nach unten (in Richtung des Felds": {
+"p": 34,
+"a": "La Ficha Política de una Nación se avanza (moviéndola una casilla en dirección a la casilla de «En Guerra») en"
+},
+"34|wobei jeder Kampf als ein Angriff": {
+"p": 34,
+"a": "Cada vez que un Ejército que contenga unidades de esa Nación sea atacado (cada batalla cuenta como un ataque i"
+},
+"35|Beim Rückzug vom Kampf": {
+"p": 35,
+"a": "Las unidades no beligerantes tienen permitido cruzar la frontera de otra Nación cuando se retiran de una batal"
+},
+"35|Für Einheiten und Anführer friedlicher Nationen gelten": {
+"p": 35,
+"a": "Detalladamente, las unidades de Ejército y los Líderes de una Nación no beligerante deben cumplir las siguient"
+},
+"35|Im Prinzip gelten sie von Anfang an als": {
+"p": 35,
+"a": "En esencia, deberían ser considerados como que ya están «En Guerra»."
+},
+"35|Sie können nicht angreifen (wohl aber verteidigen).": {
+"p": 35,
+"a": "No pueden atacar a los Ejércitos enemigos (pero pueden defenderse si son atacadas)."
+},
+"35|aber keine Region einer anderen Nation betreten (auch nicht einer befreundeten)": {
+"p": 35,
+"a": "Pueden mover fuera de sus fronteras Nacionales pero no pueden cruzar las fronteras de otras Naciones (incluyen"
+},
+"35|auf dem untersten Feld der Politikleiste liegt": {
+"p": 35,
+"a": "Cuando la Ficha Política de una Nación llega hasta la última casilla del Marcador Político, esa nación ahora e"
+},
+"35|lösen auch eine politische Reaktion aus": {
+"p": 35,
+"a": "CARTAS DE EVENTO QUE AFECTAN AL MARCADOR POLÍTICO"
+},
+"37|Die Charakterkarte des Ratgebers liegt immer offen": {
+"p": 37,
+"a": "La Carta de Personaje del Compañero que actúa como Guía siempre se mantiene en lo alto del Mazo de Comunidad, "
+},
+"37|Jedes Mal, wenn die Gemeinschaft bewegt wird": {
+"p": 37,
+"a": "Cada vez que la Comunidad mueva, la Ficha de Avance de la Comunidad se avanza una casilla"
+},
+"37|Ratgeber der Gemeinschaft ist immer der Gefährte mit der": {
+"p": 37,
+"a": "El Guía siempre debe ser el Compañero de Nivel más alto de los que aún estén con la Comunidad."
+},
+"37|muss der neue Ratgeber (mit) die höchste": {
+"p": 37,
+"a": "sólo un Personaje que tenga o comparta el Nivel más alto puede ser designado"
+},
+"37|wird der eingesetzte Aktionswürfel auf das Jagdfeld gelegt": {
+"p": 37,
+"a": "Si la Comunidad se mueve más de una vez por turno, la Búsqueda se hace cada vez más peligrosa:"
+},
+"38|darf der Spieler der": {
+"p": 38,
+"a": "Cuando se declara la Comunidad, el jugador de los Pueblos Libres puede mover inmediatamente la figura de los P"
+},
+"38|darf der Spieler der Freien Völker die Ringträgerfigur um so viele": {
+"p": 38,
+"a": "Cuando se declara la Comunidad, el jugador de los Pueblos Libres puede mover inmediatamente la figura de los P"
+},
+"38|darf die Gemeinschaft ihre Bewegung aber nicht in": {
+"p": 38,
+"a": "excepto que este movimiento no puede finalizar en una región que contenga una Ciudad o un Baluarte controlado por los Pueblos Libres"
+},
+"38|entscheiden, dass die Gemeinschaft sich zeigt": {
+"p": 38,
+"a": "Si la Comunidad está Oculta (la Ficha de Avance tiene la cara Oculta hacia arriba), el jugador de los Pueblos "
+},
+"39|Die Gemeinschaft kann nur bewegt werden, wenn sie versteckt ist.": {
+"p": 39,
+"a": "Recuerda que para que la Comunidad se pueda mover es necesario que esté Oculta."
+},
+"39|Die Gemeinschaft wird bei dieser Aktion nur versteckt": {
+"p": 39,
+"a": "Hay que tener en cuenta que usar un resultado de Personaje de un Dado de Acción para ocultar la Comunidad no p"
+},
+"39|außer die Gemeinschaft ist auf der Mordorleiste": {
+"p": 39,
+"a": "Sin embargo, durante la fase de Resolución de Acciones, el jugador de los Pueblos Libres puede separar un Comp"
+},
+"39|bleiben diese Gefährten in der Festung": {
+"p": 39,
+"a": "Hay que tener en cuenta que si la figura de los Portadores del Anillo está actualmente localizada en una región"
+},
+"39|die nicht vom Schatten gehalten": {
+"p": 39,
+"a": "Así pues, si durante la Fase de Comunidad la Comunidad se declara en una región que contenga una Ciudad o un B"
+},
+"39|kann er sich ihr nie wieder anschließen": {
+"p": 39,
+"a": "Una vez un Compañero se separa de la Comunidad, nunca puede volver a unirse a ella."
+},
+"39|plus so viele Regionen, wie seine Stufe angibt": {
+"p": 39,
+"a": "El Compañero puede mover una cantidad de regiones igual al número de casilla del Marcador de Comunidad en la q"
+},
+"39|um den Gemeinschaftsmarker von der „Entdeckt“-Seite wieder auf die „Versteckt“-Seite zu drehen.": {
+"p": 39,
+"a": "El jugador de los Pueblos Libres puede usar un resultado de Personaje de un Dado de Acción durante la fase de Resolución de Acciones"
+},
+"39|wird sofort ein Jagdplättchen gezogen": {
+"p": 39,
+"a": "Cuando se descubre la Comunidad y su camino se traza desde su última posición conocida, si la Comunidad se mue"
+},
+"39|wird sofort einer der verbleibenden Gefährten": {
+"p": 39,
+"a": "Si el Guía de la Comunidad se separa de la Comunidad, uno de los Compañeros de Nivel más alto que permanezcan "
+},
+"40|Rings um die angegebene Zahl": {
+"p": 40,
+"a": "Un valor negativo (–2 ó –1) significa que no hay Daño de Búsqueda y que en su lugar el número indicado realmen"
+},
+"40|wirft einen Kampfwürfel": {
+"p": 40,
+"a": "Un icono de Dado significa que el Daño de Búsqueda es igual a la tirada de un dado (se tira el dado después de"
+},
+"41|Im Jagdwurf können höchstens 5 Würfel": {
+"p": 41,
+"a": "La cantidad máxima de dados que se pueden tirar en una Tirada de Búsqueda es cinco."
+},
+"41|Pro Aktionswürfel der Freien Völker auf dem Jagdfeld": {
+"p": 41,
+"a": "Por cada Dado de Acción que el jugador de los Pueblos Libres haya colocado en la Casilla de Búsqueda (se coloc"
+},
+"41|entspricht der Jagdschaden der Zahl der im Jagdwurf": {
+"p": 41,
+"a": "Si la loseta muestra un Ojo, el Daño de Búsqueda es igual a la cantidad de éxitos obtenidos en la Tirada de Bú"
+},
+"41|gibt die Zahl den": {
+"p": 41,
+"a": "— Si la loseta es numerada, su valor representa el Daño de Búsqueda infligido a la Comunidad."
+},
+"41|ist die Jagd erfolgreich": {
+"p": 41,
+"a": "Si el jugador de la Sombra obtiene al menos un éxito al hacer la Tirada de Búsqueda (incluyendo las repeticion"
+},
+"41|nachdem alle anderen": {
+"p": 41,
+"a": "Si la loseta tiene un icono de Descubrir, la Comunidad es descubierta después de resolver cualquier otro efect"
+},
+"41|pro zutreffender Aussage einen Würfel": {
+"p": 41,
+"a": "entonces, el jugador de la Sombra puede, después de la Tirada de Búsqueda, volver a tirar un dado de la Tirada"
+},
+"41|zieht ein Plättchen aus dem": {
+"p": 41,
+"a": "Si el jugador de la Sombra obtiene al menos un éxito al hacer la Tirada de Búsqueda (incluyendo las repeticion"
+},
+"42|Eine erfolgreiche Jagd wird wie folgt abgehandelt": {
+"p": 41,
+"a": "Para resolver los efectos de una Búsqueda con éxito, sigue los pasos siguientes en orden:"
+},
+"42|erhöht er damit die Macht des Rings um so viele Felder": {
+"p": 42,
+"a": "Cuando el jugador de los Pueblos Libres usa el Anillo, avanza la Ficha de Corrupción en el Marcador de Comunid"
+},
+"42|muss er einen Gefährten entfernen": {
+"p": 42,
+"a": "Si el jugador de los Pueblos Libres sufre una baja, debe eliminar un Compañero."
+},
+"43|Auch um sich auf der Mordorleiste zu bewegen": {
+"p": 43,
+"a": "La Comunidad sigue necesitando estar Oculta para poder avanzar en el Marcador de Mordor."
+},
+"43|Die Ringträgerfigur wird auf das erste Feld der Mordorleiste": {
+"p": 43,
+"a": "Coloca la figura de los Portadores del Anillo en la primera casilla del Marcador de Mordor (etiquetada con el "
+},
+"43|Jagdschaden gleich der Anzahl der Würfel auf": {
+"p": 43,
+"a": "Si la loseta robada tiene un Ojo, el Daño de Búsqueda es igual al número de dados que haya en la Casilla de Bú"
+},
+"43|Sobald dieser Marker das Feld mit der 12 erreicht": {
+"p": 43,
+"a": "En el momento en la Ficha de Corrupción llegue a los 12 puntos de Corrupción en el Marcador de Comunidad, el j"
+},
+"43|Wenn die Gemeinschaft das letzte Feld der": {
+"p": 43,
+"a": "Cuando la Comunidad haya recorrido la totalidad de las cinco casillas del Marcador de Mordor, significa que ha"
+},
+"43|auf das nächste Feld der Mordorleiste gestellt": {
+"p": 43,
+"a": "Sin embargo, si la loseta tiene un icono de Parada, la Comunidad permanece en la misma casilla y no avanza."
+},
+"43|bleibt die Ringträgerfigur auf dem bisherigen": {
+"p": 43,
+"a": "Sin embargo, si la loseta tiene un icono de Parada, la Comunidad permanece en la misma casilla y no avanza."
+},
+"43|erfolgt kein Jagdwurf": {
+"p": 43,
+"a": "En lugar de ello, se roba automáticamente una loseta de la Reserva de Búsqueda."
+},
+"43|in Minas Morgul oder Morannon": {
+"p": 43,
+"a": "Si la Comunidad está en Minas Morgul o en Morannon durante la Fase de Comunidad, el jugador de los Pueblos Lib"
+},
+"43|nicht versucht hat, die Gemeinschaft zu bewegen": {
+"p": 43,
+"a": "Si, al final de la fase de Resolución de Acciones, el jugador de los Pueblos Libres no ha intentado mover u oc"
+},
+"44|Der Schatten unterwirft Mittelerde": {
+"p": 44,
+"a": "La Sombra Conquista la Tierra Media:"
+},
+"44|Die Ringträger erliegen der Macht des Rings": {
+"p": 44,
+"a": "Corrupción de los Portadores del Anillo:"
+},
+"44|Wenn zwei oder mehr Siegbedingungen gleichzeitig": {
+"p": 44,
+"a": "Hay que tener en cuenta que las Condiciones de Victoria con una numeración más baja tienen preferencia sobre l"
+},
+"45|Der Startspieler der Freien Völker entscheidet": {
+"p": 45,
+"a": "El Jugador Líder del equipo de los Pueblos Libres decide si quiere declarar la Comunidad o no y quién es el Gu"
+},
+"45|Handkartenlimit 4": {
+"p": 45,
+"a": "En una partida de cuatro jugadores, el límite de mano de cada jugador es de cuatro cartas en lugar de seis."
+},
+"45|Im Spiel zu viert teilen sich die Spieler wie folgt auf": {
+"p": 45,
+"a": "PARTIDA DE CUATRO JUGADORES En una partida de cuatro jugadores, las responsabilidades de los jugadores se divi"
+},
+"45|In den folgenden Runden zieht jeder Spieler eine Karte von": {
+"p": 45,
+"a": "En los turnos siguientes, cada jugador roba una carta de un Mazo de Evento a su elección."
+},
+"45|Jeder Spieler kann Aktionswürfel und Ereigniskarten": {
+"p": 45,
+"a": "Cada jugador sólo controla algunas Naciones y sólo puede usar sus Dados de Acción y sus Cartas de Evento para "
+},
+"45|Jeder Spieler kann Aktionswürfel und Ereigniskarten nur für Figuren seiner eigenen Nationen einsetzen": {
+"p": 45,
+"a": "Cada jugador sólo controla algunas Naciones y sólo puede usar sus Dados de Acción y sus Cartas de Evento para "
+},
+"45|Wenn ein Spieler passt, ist er": {
+"p": 45,
+"a": "Si un jugador decide pasar una acción, aún así puede hacer su siguiente acción después de que el equipo opuest"
+},
+"45|beträgt das Handkartenlimit 4": {
+"p": 45,
+"a": "En una partida de cuatro jugadores, el límite de mano de cada jugador es de cuatro cartas en lugar de seis."
+},
+"46|Das Symbol in der rechten unteren Ecke der oberen Kartenhälfte zeigt an, welcher Spieler diese Ereigniskarte spielen kann.": {
+"p": 46,
+"a": "El icono en la esquina inferior derecha de la sección de Evento de una carta indica qué jugador puede usar la "
+},
+"46|Der Spieler der Freien Völker darf keine zwei aufeinander folgenden Aktionen für dieselbe Nation ausführen": {
+"p": 46,
+"a": "El jugador de los Pueblos Libres no puede usar dos acciones consecutivas en la misma Nación (por ejemplo, no p"
+},
+"46|Der Spieler, der die meisten Einheiten beisteuert": {
+"p": 46,
+"a": "El jugador que controlará un Ejército mixto será el jugador que controle la mayor cantidad de unidades"
+},
+"46|Nur der Spieler, der die Armee führt, darf sie bewegen und mit ihr angreifen.": {
+"p": 46,
+"a": "Sólo el jugador que lo controla puede usar acciones para mover o atacar con el Ejército mixto."
+},
+"46|aber nur der Hexenkönig-Spieler darf neue Nazgül rekrutieren": {
+"p": 46,
+"a": "Cualquier jugador puede mover a los Nazgûl, pero sólo el jugador del Rey Brujo puede reclutar nuevos Nazgûl."
+},
+"46|darf keine zwei": {
+"p": 46,
+"a": "El jugador de los Pueblos Libres no puede usar dos acciones consecutivas en la misma Nación (por ejemplo, no p"
+},
+"46|gelten nicht nur die Elite-Einheiten Isengarts": {
+"p": 46,
+"a": "En una partida multijugador, cuando Saruman está en juego, cada unidad de Élite de los Hombres del Sur y Hombr"
+},
+"46|seinen Teil einer gemischten Armee aus der Region": {
+"p": 46,
+"a": "Un jugador puede recuperar el control de sus unidades en un Ejército mixto simplemente usando una acción para "
+}
+}

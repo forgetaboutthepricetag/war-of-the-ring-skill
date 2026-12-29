@@ -99,6 +99,16 @@ def main():
         d = json.load(open(f, encoding="utf8"))
         d["nodes"] = {k: node_tr(v) for k, v in d["nodes"].items()}
         if "ends" in d: d["ends"] = {k: [hint(h) for h in v] for k, v in d["ends"].items()}
+        for ec in CF.get("extra_cond", []):   # Spielbedingung, die nur die offizielle Karte dieser Sprache trägt
+            name = KN["kampf"][ec["de"]]
+            for nid, n in list(d["nodes"].items()):
+                if not nid.endswith(("_KA", "_KV")): continue
+                for o in n["o"]:
+                    if o[0] == name and not o[1].startswith(nid + "_"):
+                        new = f"{nid}_{cards.slug(ec['de'])}_{LANG}"
+                        role = ec["roles"][nid[-2:]]
+                        d["nodes"][new] = dict(q=f"{role}: {ec['q'].format(n=name)}", ui="overlay", o=[[ec["yes"], o[1]] + o[2:], [ec["no"], "X:" + ec["rid"]]])
+                        o[1] = new; del o[2:]
         json.dump(d, open(f"{OUT}/{os.path.basename(f)}", "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))
     for f in glob.glob(f"{SRC}/runde*.json"):
         d = json.load(open(f, encoding="utf8"))
@@ -129,6 +139,10 @@ def main():
         if karte and not (OFF and all(l in OFF for l in r["karte"]["lines"])): x["tr"] = 1
         if faq: x["faq"] = faq
         RE[rid] = x
+    for ec in CF.get("extra_cond", []):
+        RE[ec["rid"]] = dict(page=29, kap=ec["src"], anchors=[], why=ec["why"])
+        open(f"{OUT}/auszug/{ec['rid']}.html", "w", encoding="utf8").write(
+            f'<div><h4>{html.escape(ec["src"])}</h4>{excerpts.MARK}{html.escape(ec["cond"])}</mark> {html.escape(ec["rest"])}</div>')
     json.dump(RE, open(f"{OUT}/regeln.json", "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))
     # Enden-Auszüge
     EX = {}
@@ -183,7 +197,7 @@ def hilfe_en(k):
                 rows = ""
                 for name, ef in cards.KAMPF[side].items():
                     n = sum(1 for c in cards.alle(side) if c["kname"] == name)
-                    cond = (KN.get("conds", {}).get(name) or KZ.get(ef["cond"]) or tr(ef["cond"])) if ef["cond"] else H["none"]
+                    cond = (KN.get("conds", {}).get(name) or KZ.get(ef["cond"]) or tr(ef["cond"])) if ef["cond"] else (KN.get("conds", {}).get(name) or H["none"])
                     rows += f"<tr><td>{e(KN['kampf'][name])}{H['mark'] if name in KN.get('inoff_kampf', []) else ''}</td><td>{e(cond)}</td><td>{n}</td></tr>"
                 out.append(f"<h4>{H['fv'] if side == 'F' else H['sh']}</h4><table><tr><th>{H['eff']}</th><th>{H['cond']}</th><th>{H['cards']}</th></tr>{rows}</table>")
             inhalt, quelle = "".join(out) + H["kampf_note"], H["kampf_src"]

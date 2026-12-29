@@ -1,0 +1,149 @@
+Capítulo IX: La Búsqueda del Anillo • 41
+
+A continuación, el jugador de la Sombra hace la Tirada de
+Búsqueda tirando tantos Dados de Combate como el Nivel de
+Búsqueda. Cada resultado de «6» es un éxito.
+
+EFECTOS EN LA BÚSQUEDA CUANDO SE
+DECLARA O DESCUBRE LA COMUNIDAD
+
+La cantidad máxima de dados que se pueden tirar en una Tirada
+de Búsqueda es cinco. Un Nivel de Búsqueda superior a cinco
+no añade más dados a la tirada.
+
+Cuando el jugador de los Pueblos Libres declara la
+Comunidad, ciertas habilidades y eventos pueden
+obligarle a robar una Loseta de Búsqueda. Cuando esto
+sucede, se ignora cualquier icono de Descubrir de la
+loseta robada si la Comunidad ya se ha declarado en un
+Baluarte o Ciudad de los Pueblos Libres.
+
+Modificadores a la Tirada de Búsqueda
+
+Si la Compañía se ha movido más de una vez por turno, la
+Búsqueda se vuelve más fácil.
+
+Cuando la Comunidad es descubierta, si el jugador
+de los Pueblos Libres ha sido obligado a robar varias
+Losetas de Búsqueda debido a la presencia de un
+Baluarte de la Sombra, eventos y habilidades, cada efecto
+de loseta se resuelve por completo antes de aplicar el
+siguiente efecto de loseta. En primer lugar el jugador
+resuelve el efecto de la loseta que provocó que la
+Comunidad fuera descubierta. A continuación resuelve
+todas las losetas relacionadas con eventos y habilidades.
+Por último, resuelve la loseta robada debido al Baluarte
+de la Sombra.
+
+Por cada Dado de Acción que el jugador de los Pueblos
+Libres haya colocado en la Casilla de Búsqueda (se coloca
+en ella un Dado de Acción de los Pueblos Libres después
+de cada movimiento de la Comunidad, véase Mover la
+Comunidad, página 37), el jugador de la Sombra añade +1
+a cada resultado de la Tirada de Búsqueda.
+Si después de esta suma el resultado de un dado es «6» o más,
+entonces es un éxito.
+Ejemplo: Cuando la Comunidad se mueve por primera
+vez durante un turno, el jugador de la Sombra necesita
+sacar resultados de «6» en sus dados de Búsqueda
+para tener éxito en la Búsqueda. Sin embargo, si la
+Comunidad se mueve por segunda vez (después de que
+el jugador de los Pueblos Libres haya usado un Dado de
+Acción para el primer movimiento y lo haya colocado
+en la Casilla de Búsqueda), el jugador de la Sombra
+necesita sólo sacar en la tirada un «5» o un «6» para
+tener éxito en la Búsqueda.
+
+Ejemplo: Una Loseta de Búsqueda descubre a
+la Comunidad en Moria, y la carta de «Balrog
+de Moria» está en juego. Se roban tres Losetas
+de Búsqueda (una por la Búsqueda, otra por
+el Balrog y otra por el Baluarte de la Sombra).
+En primer lugar el jugador aplica todos los
+efectos debidos a la primera Loseta de Búsqueda
+(la que provocó que la Comunidad fuera
+descubierta), a continuación se resuelve el efecto
+de la loseta robada por la carta de Balrog y, por
+último, se resuelve el efecto de la loseta robada
+por el Baluarte.
+
+Nota: Una tirada de «1» es siempre un fallo,
+independientemente de cualquier modificador.
+
+Repeticiones de la Tirada de Búsqueda
+
+La presencia de servidores de Sauron o de Baluartes hacen que
+el movimiento de la Comunidad sea más peligroso.
+Si, durante la Búsqueda, los Portadores del Anillo están en una
+región que contenga uno o más de los siguientes:
+—
+
+Un Baluarte controlado por el jugador de la Sombra
+
+—
+
+Una o más unidades de Ejército de la Sombra
+
+—
+
+Uno o más Nazgûl
+
+entonces, el jugador de la Sombra puede, después de la Tirada
+de Búsqueda, volver a tirar un dado de la Tirada de Búsqueda
+que no haya tenido éxito por cada una de estas condiciones que
+se cumpla.
+Ejemplo 1: Hay tres unidades de Ejército y dos Nazgûl
+en la región en la que está la figura de la Comunidad,
+así que el jugador de la Sombra puede volver a tirar dos
+dados (uno por la presencia de unidades de Ejército y
+otro por la presencia de los Nazgûl).
+Ejemplo 2: Hay un Nazgûl, cuatro unidades de
+Ejército y un Baluarte de la Sombra en la región en la
+que está la figura de la Comunidad, así que el jugador
+de la Sombra puede volver a tirar tres dados (porque se
+aplican todas las condiciones indicadas).
+Las repeticiones de tirada también reciben la bonificación de +1
+por cada dado de los Pueblos Libres que haya en la Casilla de
+Búsqueda.
+
+DETERMINAR EL DAÑO DE BÚSQUEDA
+
+Si el jugador de la Sombra obtiene al menos un éxito al hacer la
+Tirada de Búsqueda (incluyendo las repeticiones), la Búsqueda
+tiene éxito y el jugador de la Sombra roba una loseta de la
+Reserva de Búsqueda.
+—
+Si la loseta es numerada, su valor representa el Daño de
+Búsqueda infligido a la Comunidad.
+—
+
+Si la loseta muestra un Ojo, el Daño de Búsqueda es
+igual a la cantidad de éxitos obtenidos en la Tirada de
+Búsqueda (si una loseta de este tipo se roba debido a
+que la Comunidad abandona o entra en un Baluarte de
+la Sombra, o debido a una Carta de Evento, se considera
+que el valor del Ojo es cero).
+
+—
+
+Si la loseta tiene un icono de Descubrir, la Comunidad
+es descubierta después de resolver cualquier otro efecto.
+
+EFECTOS DE LA BÚSQUEDA
+
+Para resolver los efectos de una Búsqueda con éxito, sigue los
+pasos siguientes en orden:
+1)
+
+El jugador de los Pueblos Libres puede usar una Carta
+de Evento de «Juégala sobre la mesa» cuyo efecto sea
+aplicable para cancelar o reducir el daño de la Búsqueda.
+
+2)
+
+A continuación, el jugador de los Pueblos Libres puede
+usar la habilidad especial del Guía. Si, después de estos
+pasos, el Daño de Búsqueda es uno o más, el jugador de
+los Pueblos Libres puede decidir entre reducir el Daño
+
+

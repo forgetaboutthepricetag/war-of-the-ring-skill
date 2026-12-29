@@ -1,0 +1,122 @@
+32 • Guerra del Anillo — Segunda Edición
+
+HACER UN ASEDIO
+
+Cuando un Baluarte está bajo asedio, las tropas de su interior
+sólo pueden ser atacadas por un Ejército que esté en la misma
+región usando un Dado de Acción para batalla durante la fase
+de Resolución de Acciones.
+Cualquier batalla que empiece contra un Ejército asediado se
+considera una Batalla de Asedio.
+Durante una Batalla de Asedio, el atacante sólo impacta con un
+resultado de «6» o más, mientras que el defensor impacta con
+un resultado de «5» o más, como habitualmente.
+Además, a diferencia de los combates normales, una Batalla de
+Asedio sólo dura una Ronda de Combate, a menos que el
+atacante decida voluntariamente reducir una de sus unidades de
+Élite participantes a unidad Regular. Si el atacante decide hacer
+esto, el Asedio dura una ronda adicional.
+
+SOCORRER UN ASEDIO
+
+Un Ejército que esté en una región adyacente puede atacar a
+un Ejército enemigo que esté asediando un Baluarte amistoso
+usando las reglas normales.
+El Ejército en el interior del Baluarte no participa en la batalla.
+El Ejército atacante no puede avanzar a la región que contiene el
+Baluarte excepto si el Ejército que asedia es destruido o se retira.
+
+REFORZAR UN ASEDIO
+
+Mientras un Baluarte está bajo asedio, el jugador que está
+asediando puede mover nuevas tropas a la región (porque es una
+región libre). Esto se considera un movimiento, no un ataque.
+
+CAPTURAR UN ASENTAMIENTO
+
+Es posible alargar la duración de la Batalla de Asedio varias
+veces, mientras al atacante aún le queden unidades de Élite para
+reducir al final de una ronda.
+
+Al principio de la partida, todos los Asentamientos pertenecen a
+la Nación en la cual esté localizada su región.
+
+Si una Batalla de Asedio finaliza y aún quedan unidades
+defensoras y asediando, los defensores se siguen considerando
+bajo asedio.
+
+—
+
+Un Ejército enemigo entra en una región que contenga
+una Ciudad, Villa o Baluarte no ocupado, o bien
+
+—
+
+Todas las unidades que defienden un Baluarte son
+eliminadas y el Ejército que está asediando tiene aún al
+menos una unidad restante en la región.
+
+Restricciones
+—
+
+Un Ejército defensor bajo asedio no puede elegir
+retirarse a una región adyacente.
+
+—
+
+Un Ejército que esté asediando un Baluarte es libre
+de abandonar la región. Si no deja ninguna unidad de
+Ejército en la región que abandona, el Baluarte ya no se
+considera bajo asedio.
+
+SALIDA
+
+Un Ejército que esté dentro de un Baluarte bajo asedio puede
+atacar al Ejército que asedia usando un Dado de Acción de
+batalla durante la fase de Resolución de Acciones.
+Una batalla en la cual el atacante está bajo asedio recibe el
+nombre de una Salida.
+En una Salida, el Ejército asediado lucha una Batalla de Campo
+durante al menos una ronda, perdiendo las ventajas de defender
+el Baluarte.
+Se puede formar una retaguardia (véase Dividir un Ejército
+Atacante, en la página 28) y dejarla atrás en el Baluarte.
+El combate se resuelve normalmente (con ambos ejércitos
+consiguiendo impactos con un «5» o más) pero, si el atacante
+quiere cesar la batalla, el ejército Atacante vuelve a mover dentro
+del Baluarte.
+
+Un Asentamiento se considera capturado cuando:
+
+El jugador que lo haya capturado coloca un Indicador de
+Control de Asentamiento en la región para indicar que está
+bajo su control.
+Una Ciudad, Villa o Baluarte capturado no se puede usar para
+reclutar tropas o avanzar en el Marcador Político.
+Las Ciudades y Baluartes capturados recompensan al jugador
+que los ha capturado con Puntos de Victoria para el propósito
+de determinar la victoria militar (véase página 44). Avanza
+el Indicador de Puntos de Victoria del jugador que los ha
+capturado en el Marcador de Puntos de Victoria un punto por
+una Ciudad capturada o dos puntos por un Baluarte Capturado.
+Si el propietario original de la región es capaz de recuperarlos,
+se retira el Indicador de Control de Asentamiento y cualesquiera
+Puntos de Victoria que se hubieran ganado por la conquista se
+pierden.
+
+Indicadores de Control de Asentamiento
+
+El Ejército defensor que está asediando puede retirarse a una
+región libre adyacente como normalmente.
+Si el Ejército atacante gana la Salida, no puede avanzar fuera de
+la región.
+
+Indicador de Control
+de Asentamiento de los
+Pueblos Libres
+
+Indicador de Control
+de Asentamiento de la
+Sombra
+
+

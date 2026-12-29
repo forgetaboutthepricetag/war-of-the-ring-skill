@@ -1,0 +1,134 @@
+26 • Guerra del Anillo — Segunda Edición
+
+EJÉRCITOS Y APILAMIENTO
+
+RECLUTAR TROPAS
+
+COMPOSICIÓN DE LOS EJÉRCITOS
+
+RECLUTAR NUEVAS UNIDADES Y LÍDERES
+
+Un Ejército está formado por todas las unidades de Ejército
+amistosas, los Líderes y los Personajes que estén en una misma
+región.
+Un Ejército puede estar formado por unidades que pertenezcan
+a diferentes Naciones que luchen todas en el mismo bando.
+Si un Ejército en movimiento entra en una región ocupada
+por otro Ejército amistoso, los dos Ejércitos se fusionan en un
+único Ejército al final de la acción.
+De la firma forma, un Ejército se puede dividir simplemente
+moviendo parte de sus unidades a una región adyacente y
+dejando al resto detrás.
+
+LÍMITE DE APILAMIENTO
+
+Una misma región puede contener como máximo 10 unidades
+de Ejército.
+Si, al final de cualquier acción (por ejemplo, después de mover
+o alistar tropas), hay más de 10 unidades en la misma región, el
+jugador que las controle deberá retirar las unidades en exceso.
+Las unidades retiradas de esta forma pueden volver a entrar en
+juego más adelante como refuerzos.
+
+CASILLAS DE EJÉRCITO
+
+En el lado izquierdo del tablero se pueden encontrar tres
+Casillas de Ejército numeradas.
+Si el tamaño y la cantidad de figuras de plástico llegan a ser
+demasiado grandes para caber físicamente en una misma región,
+el jugador que las controle puede mover algunas o todas las
+figuras de la región a una Casilla de Ejército libre, colocando la
+correspondiente ficha de Ejército numerada en la región para
+identificarla. Las figuras se pueden volver a mover al tablero
+desde la Casilla de Ejército en cualquier momento.
+Los jugadores deben tener cuidado en no superar el límite de
+apilamiento cuando utilizan una Casilla de Ejército. Para todos
+los efectos de juego, las figuras en la casilla se considera que
+están en la región que contiene la ficha de Ejército.
+Ejemplo: El jugador de los Pueblos Libres mueve
+un Ejército compuesto de 10 unidades regulares de
+Gondor en Lossarnach, y se da cuenta de que ocuparán
+demasiado espacio. La Casilla de Ejército número 3
+está libre, así que el jugador retira 8 de las figuras
+regulares de Gondor y las coloca en la Casilla de
+Ejército. A continuación coloca la ficha de Ejército
+número 3 en Lossarnach con las dos figuras restantes.
+Siempre que sea necesario, la ficha puede ser sustituida
+por las figuras de la casilla.
+
+Las unidades de Ejército y los Líderes adicionales se hacen
+entrar en juego durante la fase de Resolución de Acciones
+usando un resultado de Alistar del Dado de Acción (un
+icono de Yelmo) como una acción, o jugando una Carta de
+Evento que reclute nuevas unidades.
+Para hacer entrar refuerzos al tablero usando un resultado
+de Alistar del Dado de Acción, las nuevas unidades deben
+pertenecer a una nación «En Guerra» (véase más adelante).
+Usando un solo resultado de Alistar del Dado de Acción, un
+jugador puede poner en juego las siguientes figuras:
+—
+
+dos unidades Regulares, o bien
+
+—
+
+dos Líderes/Nazgûl, o bien
+
+—
+
+una unidad Regular y un Líder/Nazgûl, o bien
+
+—
+
+una unidad de Élite.
+
+Todas las unidades y Líderes acabados de reclutar se toman de
+los refuerzos disponibles del jugador y sólo se pueden colocar en
+una Ciudad, Villa o Baluarte de la Nación a la cual pertenezca
+la unidad.
+Cuando usando un resultado de Alistar del Dado de Acción
+se ponen en juego dos unidades regulares o Líderes, o una
+combinación de ambos, pueden pertenecer a Naciones
+diferentes, siempre que las dos Naciones estén «En Guerra»
+(véase página 35) y cada figura sea colocada en una Ciudad,
+Villa o Baluarte de la nación a la cual pertenece.
+Los Nazgûl siempre son reclutados en los Baluartes de la Nación
+Sauron.
+
+RESTRICCIONES AL RECLUTAR
+—
+
+Cuando se alistan dos figuras (unidades y/o Líderes)
+usando un resultado de Alistar del Dado de Acción, las
+dos figuras se deben colocar siempre en Asentamientos
+separados.
+
+—
+
+No puedes alistar o reclutar tropas en un Asentamiento
+capturado por el enemigo (es decir, actualmente ocupado
+por unidades enemigas o que contenga una ficha de
+Control del enemigo).
+
+—
+
+No puedes alistar tropas en un Baluarte asediado (véanse
+páginas 31-32) por el enemigo, a menos que estés
+reclutando con una Carta de Evento.
+
+—
+
+Los refuerzos están limitados a las figuras disponibles.
+Esto es, si todas las unidades de un tipo están en juego,
+no se pueden reclutar unidades adicionales de ese tipo.
+Las unidades de la Sombra y los Nazgûl retirados como
+bajas se vuelven a colocar entre los refuerzos disponibles
+(lo que permite un alistamiento casi ilimitado). Todos
+los personajes (incluyendo los Servidores de la Sombra),
+unidades de los Pueblos Libres y Líderes, quedan
+permanentemente fuera del juego si son eliminados; se
+deberían colocar en un área destinada a las bajas (como
+podría ser volverlas a poner en la caja) y ya no pueden
+volver a ser reclutadas.
+
+

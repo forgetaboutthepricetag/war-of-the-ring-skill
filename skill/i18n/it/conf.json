@@ -131,5 +131,22 @@
   "Südliches Rhûn": "Rhûn del Sud",
   "Umbar": "Umbar"
  },
- "official_file": "it/official_de.json"
+ "official_file": "it/official_de.json",
+ "extra_cond": [
+  {
+   "de": "Kundschafter",
+   "rid": "kk_F_kundschafter_it",
+   "roles": {
+    "KA": "Attaccante",
+    "KV": "Difensore"
+   },
+   "q": "“{n}” – Giocala se l’Esercito dei Popoli Liberi è in difesa in una battaglia campale. Il prerequisito è soddisfatto?",
+   "yes": "Sì",
+   "no": "No",
+   "cond": "Giocala se l’Esercito dei Popoli Liberi è in difesa in una battaglia campale.",
+   "rest": "Prima del Tiro Combattimento, ritira il tuo Esercito in una regione libera adiacente o ritiralo in un Assedio.",
+   "why": "La Carta Combattimento “Esploratori” richiede: “Giocala se l’Esercito dei Popoli Liberi è in difesa in una battaglia campale.” Se il prerequisito non è soddisfatto, la carta non può essere giocata.",
+   "src": "Carta Combattimento “Esploratori” (Errata alle carte italiane, 2023) – testo ufficiale italiano; la carta tedesca non ha questo prerequisito"
+  }
+ ]
 }

@@ -1,0 +1,135 @@
+46 • War of the Ring — Second Edition
+
+Iconos de Jugador
+
+Ejércitos de La Sombra
+—
+
+El jugador del Rey Brujo controla la Nación de Sauron,
+el Rey Brujo y Boca de Sauron.
+
+—
+
+El jugador de Saruman y los Aliados de Sauron controla
+las Naciones de Isengard y de los Hombres del Sur y
+Hombres del Este, así como a Saruman.
+
+—
+
+Cualquier jugador puede buscar a la Comunidad.
+
+—
+
+Cualquier jugador puede mover a los Nazgûl, pero sólo
+el jugador del Rey Brujo puede reclutar nuevos Nazgûl.
+
+—
+
+La cantidad de Dados de Acción asignados a la Casilla
+de Búsqueda antes de la Tirada de Acción la decide el
+Jugador Líder.
+
+EJÉRCITOS MIXTOS
+
+Si, después de una acción, las unidades y Líderes controlados
+por diferentes jugadores están en la misma región, pueden
+permanecer como Ejércitos separados o pueden convertirse en
+un Ejército mixto.
+Si los Ejércitos permanecen separados, cada jugador mantiene
+el control de sus unidades y Líderes. Si el número total de
+unidades de los dos Ejércitos supera el límite de apilamiento, los
+jugadores deben retirar una unidad cada uno, empezando por el
+Jugador no-líder, hasta que se respete el límite.
+Las tropas de los dos jugadores se pueden convertir en un
+Ejército mitxo si ambos jugadores están de acuerdo en ello; sin
+embargo, si la región es atacada entonces deben convertirse en
+un Ejército mixto.
+
+Jugador
+de Gondor
+
+Un jugador puede recuperar el control de sus unidades en un
+Ejército mixto simplemente usando una acción para mover estas
+unidades fuera de la región en la que está el Ejército mixto.
+
+Normalmente, un jugador sólo puede usar Cartas de Evento si
+se aplican a una Nación que controle.
+El icono en la esquina inferior derecha de la sección de Evento
+de una carta indica qué jugador puede usar la carta.
+Las cartas que no tienen ningún icono pueden ser usadas por
+cualquier jugador según sea apropiado.
+
+Jugador de
+Saruman y
+Aliados de
+Sauron
+
+En una partida multijugador, cuando Saruman está en juego,
+cada unidad de Élite de los Hombres del Sur y Hombres del
+Este, así como cada unidad de Élite de Isengard, se considera
+como un Líder además de como una unidad de Ejército en lo
+que a todos los propósitos de movimiento y combate se refiere.
+
+PARTIDA DE TRES JUGADORES
+La partida de tres jugadores usa las mismas reglas que la partida
+de cuatro jugadores, excepto que sólo hay un jugador de los
+Pueblos Libres, que juega normalmente siguiendo las reglas de
+una partida de dos jugadores, salvo por la siguiente excepción:
+—
+
+El jugador de los Pueblos Libres no puede usar dos
+acciones consecutivas en la misma Nación (por ejemplo,
+no puede usar dos acciones consecutivas para reclutar
+y mover tropas de Gondor). Puede usar dos acciones
+consecutivas en Ejércitos mixtos pero no en el mismo
+Ejército individual (por ejemplo, puede mover un
+Ejército de Gondor una vez y a continuación un Ejército
+de Gondor/Rohan, pero no puede actuar dos veces con
+el mismo Ejército de Gondor/Rohan).
+
+CONDICIONES DE VICTORIA
+Cada equipo gana como en una partida de dos jugadores. A
+continuación se indican los criterios para evaluar la victoria
+individual dentro de cada equipo:
+—
+
+Si gana el equipo de la Sombra, se cuentan los Puntos de
+Victoria de los Baluartes y las Ciudades capturadas por
+las Naciones de cada jugador de la Sombra y se restan los
+Puntos de Victoria de los Baluartes y Ciudades que hayan
+perdido. El jugador con el total mayor es el ganador.
+
+—
+
+Si gana el equipo de los Pueblos Libres, el jugador que
+haya perdido menos Puntos de Victoria por Baluartes y
+Ciudades conquistadas por la Sombra es el ganador.
+
+Un Ejército mixto sigue estando sujeto a las restricciones
+políticas (tales como no poder cruzar una frontera) de cualquier
+Nación no beligerante que forme parte del Ejército mixto.
+
+EVENTOS
+
+Jugador
+del Rey
+Brujo
+
+UNIDADES DE ÉLITE DE LOS HOMBRES DEL
+SUR Y HOMBRES DEL ESTE
+
+El jugador que controlará un Ejército mixto será el jugador
+que controle la mayor cantidad de unidades de Ejército en la
+región. En caso de empate, el jugador con la mayor cantidad
+de unidades de Élite será el jugador que lo controlará. Si el
+empate continúa, el Jugador Líder actual será el jugador que lo
+controlará.
+Sólo el jugador que lo controla puede usar acciones para mover
+o atacar con el Ejército mixto. Si la cantidad de unidades
+cambia, el control del Ejército mixto puede tener que ser
+transferido al otro jugador.
+
+Jugador
+de Rohan
+
+

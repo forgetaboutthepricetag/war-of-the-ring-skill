@@ -1,0 +1,127 @@
+18 • Guerra del Anillo — Segunda Edición
+
+CAP Í T U L O I V :
+
+EL TURNO
+DE JUEGO
+
+G
+
+uerra del anillo se juega en una serie de turnos, hasta
+que un jugador gane la partida. Cada turno se divide
+en seis fases.
+
+RESUMEN DEL TURNO
+Las fases del turno son:
+
+Fase 1) Recuperar Dados de Acción y Robar
+Cartas de Evento
+
+Cada jugador recupera los Dados de Acción que usó en el turno
+anterior, añadiendo cualquier dado que se haya añadido a la
+Reserva de Dados de Acción y quitando cualquier dado que
+haya sido retirado de la reserva.
+A continuación, cada jugador roba 2 cartas, una de cada uno de
+sus respectivos Mazos de Evento.
+
+Fase 2) Fase de Comunidad
+
+El jugador de los Pueblos Libres ahora puede declarar la
+posición de la Comunidad.
+
+Los resultados de los Dados de Acción que se han tirado
+dictan las acciones que los jugadores pueden hacer durante
+esta fase. Empezando por el jugador de los Pueblos Libres,
+los dos jugadores van alternando acciones, cada uno haciendo
+una acción al elegir y retirar uno de sus resultados de dado
+disponibles. (Véase también Usar los Dados de Acción, página
+19).
+Cada vez que el jugador de los Pueblos Libres usa un Dado de
+Acción para mover la Comunidad, coloca ese dado en la Casilla
+de Búsqueda después de completar la acción. El resto de dados
+usados se dejan a un lado hasta el siguiente turno.
+El uso de cada diferente Dado de Acción se describe
+detalladamente más adelante.
+
+Fase 6) Comprobación de Victoria
+
+Ahora los jugadores comprueban si algún jugador ha cumplido
+las Condiciones de Victoria Militar. En caso contrario, empieza
+un nuevo turno de juego.
+Cuando se han concluido todas las actividades requeridas
+por las diferentes fases, el turno finaliza y empieza otro turno
+(excepto si uno de los jugadores ha cumplido sus Condiciones
+de Victoria, en cuyo caso la partida finaliza).
+
+LOS DADOS DE ACCIÓN
+
+Los Dados de Acción juegan un papel fundamental en el
+juego, porque dictan las opciones disponibles para cada jugador
+durante un turno.
+
+Si se declara la Comunidad en una Ciudad o en un Baluarte
+de una Nación de los Pueblos Libres, esa Nación se activa (si
+la Nación estaba «Pasiva» en el Marcador Político, se gira la
+Nación a «Activa») y los Portadores del Anillo se pueden ser
+curar.
+
+Estos dados tienen iconos especiales en sus caras, y cada icono
+representa un grupo diferente de acciones de las cuales los
+jugadores pueden elegir. Las diferentes cantidades y tipos de
+iconos que aparecen en los Dados de Acción de los Pueblos
+Libres y en los Dados de Acción de la Sombra reflejan las
+diferentes características de los dos bandos que luchan en
+Guerra del anillo.
+
+También, durante esta fase, el jugador de los Pueblos Libres
+puede cambiar el Guía de la Comunidad.
+
+La tabla de Iconos de Dados de Acción, en la página opuesta,
+muestra el significado estos iconos.
+
+Fase 3) Asignación de Búsqueda
+
+El jugador de la Sombra ahora puede colocar una cantidad
+de Dados de Acción en la Casilla de Búsqueda situada en
+el tablero de juego. El jugador de la Sombra debe colocar al
+menos un Dado de Acción si el jugador de los Pueblos Libres
+recuperó al menos 1 dado de la Casilla de Búsqueda durante
+la Fase 1. Puede asignar sólo tantos dados como la cantidad de
+Compañeros restantes en la Comunidad. Estos dados no se tiran
+durante la siguiente fase de Tirada de Acciones.
+
+Fase 4) Tirada de Acciones
+
+Los jugadores tiran sus Dados de Acción (excepto los dados que
+ya estén en la Casilla de Búsqueda). A continuación, el jugador
+de la Sombra inmediatamente toma todos los dados que se
+hayan tirado que muestren el resultado del «Ojo» y los añade a
+la Casilla de Búsqueda.
+
+Fase 5) Resolución de Acciones
+
+Esta fase es la fase principal de juego en una partida de Guerra
+del anillo.
+Es durante esta fase que los jugadores utilizarán los resultados
+de los Dados de Acción para mover sus Personajes y Ejércitos
+sobre el tablero de juego, o para llevar a cabo otras acciones
+importantes.
+
+Nota: Los Dados de Acción de los Pueblos
+Libres tienen dos caras que muestran la acción
+de «Personaje» y es por esto que en estos dados
+la acción de «Ejército» sólo aparece en una cara,
+combinada con la acción de «Alistar».
+
+RESERVA DE DADOS DE ACCIÓN
+
+La cantidad total de Dados de Acción tirados por un jugador en
+un turno es llamada su reserva de dados.
+El jugador de la Sombra empieza la partida con siete dados en
+su reserva, pero puede ganar dados adicionales más adelante
+durante la partida, hasta un máximo de diez. Estos Dados de
+Acción adicionales entran en juego cuando el jugador de la
+Sombra pone en juego sus Servidores (un dado por Saruman,
+uno por el Rey Brujo, uno por Boca de Sauron).
+
+
