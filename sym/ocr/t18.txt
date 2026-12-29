@@ -1,0 +1,129 @@
+18 + Der Ringkrieg — Zweite Edition
+
+KAPITEL IV:
+
+DIE SPIELRUNDE
+
+er Ringkrieg wird über mehrere Runden gespielt,
+bis ein Spieler eine Siegbedingung erfüllt hat. Jede
+Runde ist in 6 Phasen unterteilt.
+
+RUNDENABLAUF - ÜBERBLICK
+
+Eine Runde hat die folgenden Phasen:
+
+Phase I) Aktionswürfel bereitlegen und
+Ereigniskarten ziehen
+
+Jeder Spieler legt die Würfel bereit, die er in der letzten
+Runde benutzt hat - plus alle, die zum Würfelvorrat
+hinzugefügt wurden, minus alle, die aus dem Würfelvorrat
+entfernt wurden.
+
+Dann zieht jeder Spieler 2 Karten, je 1 von jedem eigenen
+Ereigniskartenstapel.
+
+Phase 2) Gemeinschaft des Rings
+Der Spieler der Freien Völker kann entscheiden, dass die
+Gemeinschaft des Rings sich zeigt.
+
+Wenn die Gemeinschaft sich in einer Stadt oder Festung
+einer Nation der Freien Völker zeigt, wird diese Nation
+aktiviert (wenn der Politikmarker dieser Nation noch die
+„passive“ Seite zeigt, wird er jetzt auf die „aktive“ gedreht);
+außerdem kann die Macht des Rings verringert werden.
+
+Am Ende dieser Phase kann der Spieler der Freien Völker
+auch den Ratgeber der Gemeinschaft austauschen.
+
+Phase 3) Jagdzuweisung
+
+Der Schatten-Spieler kann jetzt Aktionswürfel auf das
+Jagdfeld legen. Er muss mindestens 1 Aktionswürfel
+
+der Jagd zuweisen, wenn der Spieler der Freien Völker
+
+in Phase 1 mindestens 1 Aktionswürfel aus dem Jagdfeld
+zurückgenommen hat. Er darf höchstens so viele Würfel
+der Jagd zuweisen, wie noch Gefährten in der Gemeinschaft
+des Rings sind. Diese Würfel werden in der folgenden Phase
+nicht geworfen.
+
+Phase 4) Aktionswurf
+
+Jeder Spieler wirft seine Aktionswürfel (außer denen auf
+dem Jagdfeld). Dann legt der Schatten-Spieler sofort alle
+gewürfelten Augen auf das Jagdfeld.
+
+Phase 5) Aktionen ausführen
+Dies ist die umfangreichste Phase des Spiels.
+
+In dieser Phase setzen die Spieler ihre gewürfelten
+Aktionssymbole ein, um Charaktere und Armeen zu
+bewegen und andere Aktionen auszuführen.
+
+Die Aktionen, welche die Spieler ausführen können, hängen
+immer von den Symbolen ab, die sie gewürfelt haben.
+
+Der Spieler der Freien Völker führt die erste Aktion aus.
+Dazu wählt er einen seiner Aktionswürfel, legt ihn beiseite
+und führt die dem gewürfelten Symbol entsprechende
+Aktion aus. Nach ihm verfährt der Schatten-Spieler ebenso,
+und dann geht es abwechselnd so weiter. (Siehe auch
+Aktionswürfel einsetzen, Seite 19.)
+
+Jedes Mal, wenn der Spieler der Freien Völker einen Würfel
+einsetzt, um die Gemeinschaft des Rings zu bewegen, legt
+
+er diesen Würfel nach der Aktion (und der anschließenden
+Jagd) auf das Jagdfeld. Bei allen anderen Aktionen wird der
+jeweilige Würfel einfach für die nächste Runde beiseite gelegt.
+
+Die Ausführung der einzelnen Aktionen wird weiter unten
+beschrieben.
+
+Phase 6) Siegbedingung prüfen
+
+Hier prüfen die Spieler, ob einer der beiden einen
+militärischen Sieg errungen hat. Wenn nicht, beginnt eine
+neue Runde.
+
+DIE AKTIONSWÜRFEL
+
+Die Aktionswürfel sind von zentraler Bedeutung, denn
+sie geben die Aktionen vor, die den Spielern zur Verfügung
+stehen.
+
+Die Seiten dieser Würfel zeigen verschiedene Symbole, die
+jeweils für eine andere Art von Aktion stehen. Die unter-
+schiedliche Anzahl bestimmter Symbole auf den Würfeln
+der Freien Völker und auf denen des Schattens spiegeln die
+unterschiedliche Wesensart dieser beiden Seiten wider.
+
+Die Übersicht Symbole auf den Aktionswürfeln auf der
+nächsten Seite erklärt, wofür die einzelnen Symbole stehen.
+
+Hinweis: Die Aktionswürfel der Freien
+
+Völker haben zwei Seiten mit dem Symbol
+
+für Charakteraktionen, und das Symbol für
+Armeeaktionen taucht nur in Kombination mit dem
+Symbol für Rekrutierungen auf.
+
+DER AKTIONSWÜRFELVORRAT
+
+Die Würfel, die ein Spieler in einer Runde werfen darf, sind
+zusammen sein Würfelvorrat.
+
+Der Schatten-Spieler beginnt das Spiel mit 7 Würfeln in
+seinem Vorrat. Er kann im Verlauf des Spiels aber noch bis
+zu drei weitere hinzufügen. Diese drei Würfel kommen ins
+Spiel, sobald der Schatten-Spieler seine Schergen ins Spiel
+bringt (je ein zusätzlicher Aktionswürfel für Saruman, den
+Hexenkönig und Saurons Mund).
+
+Der Spieler der Freien Völker beginnt das Spiel mit 4 Aktions-
+würfeln in seinem Vorrat. Auch er kann seinem Vorrat im
+Laufe des Spiels weitere Würfel hinzufügen, je einen, wenn
+Aragorn und Gandalf der Weiße ins Spiel kommen.

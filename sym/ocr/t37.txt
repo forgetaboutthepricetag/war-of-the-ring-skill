@@ -1,0 +1,127 @@
+Kapitel VIII: Die Gemeinschaft des Rings + 37
+
+CHARAKTERKARTEN
+DER GEFÄHRTEN
+
+Die Werte und Fähigkeiten jedes Gefährten sind auf seiner
+Charakterkarte beschrieben (siehe Seite 25).
+
+Zu Beginn des Spiels sind alle Gefährten Teil der
+Gemeinschaft des Rings. Ihre Charakterkarten bilden den
+Gemeinschaftsstapel (die Karten für Gollum, Aragorn und
+Gandalf der Weiße werden zunächst beiseite gelegt).
+
+Der Stapel wird auf das Ratgeberfeld auf dem Spielplan
+gelegt. Solange ein Gefährte Teil der Gemeinschaft ist,
+bleibt seine Karte im Gemeinschaftsstapel.
+
+Verlässt ein Gefährte die Gemeinschaft, nimmt der Spieler
+der Freien Völker seine Karte aus dem Gemeinschaftsstapel
+und legt sie offen vor sich aus.
+
+Aufjeder Charakterkarte stehen die folgenden
+Informationen:
+
+— Seine Stufe; eine Zahl, die für die Jagd nach dem Ring
+(siehe Auswirkungen der Jagd auf Seite 41) und für die
+Bewegung des Gefährten wichtig ist.
+
+— Das Symbol seiner Nation; diese Nation kann der
+Gefährte aktivieren.
+
+— Seine Spezialfähigkeit als Ratgeber der Gemeinschaft
+(siehe unten).
+
+— Seine Spezialfähigkeit außerhalb der Gemeinschaft.
+— Sein Führungswert; wichtig im Kampf.
+
+DER RATGEBER DER
+GEMEINSCHAFT
+
+Einer der Gefährten, die noch Teil der Gemeinschaft sind,
+ist immer der Ratgeber der Gemeinschaft.
+
+Zu Beginn des Spiels ist dies Gandalf der Graue.
+
+Ratgeber der Gemeinschaft ist immer der Gefährte mit der
+höchsten Stufe. Bei Gleichstand kann der Spieler der Freien
+Völker entscheiden.
+
+Beispiel: In der ersten Spielrunde kann der Spieler der
+Freien Völker Gandalf durch Streicher als Ratgeber
+ersetzen, da beide Gefährten noch Teil der Gemeinschaft
+sind und beide Stufe 3 haben.
+
+Der Spieler der Freien Völker kann am Ende von Phase
+
+2 (Gemeinschaft des Rings) einen neuen Ratgeber
+bestimmen und jedesmal, wenn sich die Zusammensetzung
+der Gemeinschaft ändert (weil ein Gefährte von der
+Gemeinschaft getrennt oder entfernt wird).
+
+In jedem Fall muss der neue Ratgeber (mit) die höchste
+Stufe innerhalb der Gemeinschaft haben.
+
+Die Charakterkarte des Ratgebers liegt immer offen oben
+auf dem Gemeinschaftsstapel.
+
+Wenn ein Charakter Ratgeber der Gemeinschaft ist, gilt nur
+seine Ratgeber-Spezialfähigkeit (sofern vorhanden). Alle
+anderen Fähigkeiten gelten erst, wenn der Gefährte von der
+Gemeinschaft getrennt wird.
+
+Gollum als Ratgeber
+
+Haben alle Gefährten die Gemeinschaft verlassen, wird
+Gollum automatisch Ratgeber der Gemeinschaft, und die
+Gollum-Charakterkarte wird auf das Gemeinschaftsfeld
+
+gelegt.
+
+DIE GEMEINSCHAFTSLEISTE
+
+Die geheimen Bewegungen der Gemeinschaft werden auf
+der Gemeinschaftsleiste festgehalten
+
+Auf dem Spielplan markiert die Ringträgerfigur die
+letzte bekannte Position der Gemeinschaft. Wenn
+sich die Gemeinschaft bewegt, wird aber nur der
+Gemeinschaftsmarker auf der Gemeinschaftsleiste
+vorgerückt.
+
+Die Zahl auf dem Feld des Gemeinschaftsmarkers gibt
+an, wie weit die Gemeinschaft von der letzten bekannten
+Position entfernt ist.
+
+BEWEGUNG DER GEMEINSCHAFT
+
+Der Spieler der Freien Völker kann die Gemeinschaft
+bewegen, indem er in Phase 5 (Aktionen ausführen)
+einen Charakterwürfel einsetzt oder eine entsprechende
+Ereigniskarte spielt.
+
+Jedes Mal, wenn die Gemeinschaft bewegt wird,
+
+wird der Gemeinschaftsmarker um ein Feld auf der
+Gemeinschaftsleiste vorgerückt (und bleibt dabei auf der
+Versteckt-Seite).
+
+Nach jeder Bewegung der Gemeinschaft kann der
+Schatten-Spieler die Gemeinschaft jagen (siehe unten).
+Der Dunkle Herrscher versucht mit aller Kraft, den Einen
+Ring wiederzuerlangen. Deshalb wird er nicht müde, die
+Ringträger zu jagen.
+
+Je öfter sich die Gemeinschaft in einer Runde bewegt,
+desto größer wird die Gefahr durch die Jagd: Jedes Mal,
+wenn die Gemeinschaft über einen Aktionswürfel bewegt
+und die anschließende Jagd durchgeführt wurde, wird der
+eingesetzte Aktionswürfel auf das Jagdfeld gelegt (und gibt
+einen Bonus auf den Jagdwurf, siehe Seite 41).
+
+Ausnahme: Wenn die Gemeinschaft über eine Ereigniskarte
+bewegt wurde, wird der Würfel, der zum Ausspielen der
+Karte eingesetzt wurde, nicht auf das Jagdfeld gelegt.
+
+Der Spieler der Freien Völker erhält alle seine Aktionswürfel
+in Phase 1 der nächsten Runde vom Jagdfeld zurück.

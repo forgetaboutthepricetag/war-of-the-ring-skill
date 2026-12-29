@@ -1,0 +1,125 @@
+Kapitel VI: Armeen und Kämpfe + 27
+
+(auch Schergen des Schattens) sowie Einheiten und
+Anführer der Freien Völker werden endgültig aus dem
+Spiel genommen, wenn sie vernichtet werden; diese
+Verluste müssen also von den Verstärkungen getrennt
+gehalten (z. B. zurück in die Schachtel gelegt) werden
+und können nicht wieder rekrutiert werden.
+
+TRUPPEN ÜBER EREIGNISKARTEN
+REKRUTIEREN
+
+Bei Rekrutierungen über Ereigniskarten gelten alle
+normalen Rekrutierungsbeschränkungen mit den folgenden
+Ausnahmen:
+
+— Wenn eine Karte einen Spieler Figuren einer Nation
+rekrutieren lässt, diese Nation aber noch nicht „Im
+Krieg“ ist, darf er die Figuren trotzdem rekrutieren.
+
+— Wenn eine Karte einen Spieler Figuren in einer
+Region mit Festung rekrutieren lässt, diese Festung
+aber vom Gegner belagert wird, darf er die Figuren
+trotzdem rekrutieren. Mit dieser Ausnahme gilt für
+Rekrutierungen über Ereigniskarten ansonsten die
+normale Regel, dass nur in freien Regionen rekrutiert
+werden darf.
+
+Beispiel: Die Ereigniskarte „Theodens Reiter“ lässt
+den Spieler der Freien Völker Figuren in einer Region
+Rohans rekrutieren, in der ein Gefährte steht. Wenn
+im Ostemnet ein Gefährte steht, aber auch gegnerische
+Einheiten, kann dort nicht rekrutiert werden.
+
+ARMEEN BEWEGEN
+
+EINE ARMEE BEWEGEN
+
+Armeen werden in Phase 5 (Aktionen ausführen)
+bewegt, wenn ein Spieler einen Armeewürfel oder einen
+Charakterwürfel (für Armeen, die einen Anführer oder
+Charakter beinhalten) einsetzt oder eine Ereigniskarte
+spielt, mit der er Armeen bewegen kann.
+
+Wenn ein Spieler einen Armeewürfel einsetzt, kann er zwei
+verschiedene Armeen bewegen, aber nicht dieselbe Armee
+zweimal.
+
+Wenn ein Spieler einen Charakterwürfel einsetzt, kann
+er nur eine Armee bewegen, und diese Armee muss
+mindestens einen Anführer oder Charakter beinhalten.
+
+Wenn eine Armee bewegt wird, werden ihre Figuren
+einfach in eine angrenzende Region gestellt.
+
+Eine Armee teilen
+
+Wenn eine Armee bewegt wird, müssen nicht zwangsläufig
+alle ihre Figuren bewegt werden. Es können auch einige
+Figuren bewegt und die anderen in der Ausgangsregion
+zurückgelassen werden.
+
+Wenn eine Armee geteilt wird, können Anführer beliebig
+mit bewegt oder zurückgelassen werden. Anführer
+
+der Freien Völker können jedoch nie in einer Region
+ohne Einheiten stehen. Wenn eine Armee über einen
+Charakterwürfel bewegt und dabei geteilt wird, muss
+mindestens ein Anführer oder Charakter mit bewegt
+
+werden.
+
+Das ändert aber nichts daran, dass Charaktere (Gefährten
+und Schergen) und Nazgül grundsätzlich nicht mit Armeen
+mit bewegt werden müssen, da sie auch alleine in Regionen
+stehen dürfen.
+
+Bewegungseinschränkungen
+
+— Es können beliebige Figuren einer Armee bewegt
+werden, solange keine Figur zweimal mit derselben
+Aktion bewegt wird. Das gilt auch für Bewegungen
+über Ereigniskarten, außer der Kartentext widerspricht
+dem ausdrücklich. Ein Spieler kann also nicht innerhalb
+derselben Aktion erst eine Armee in eine Region
+mit eigenen Einheiten bewegen und dann mit der
+zweiten Bewegung dieser Aktion die verschmolzene
+Armee weiter bewegen, weil so die Figuren der ersten
+Armee zweimal bewegt würden. Wenn die beiden
+ursprünglichen Armeen also innerhalb derselben Aktion
+bewegt werden sollen, sollten sie sorgfältig voneinander
+getrennt gehalten werden.
+
+— Eine Armee kann nur in eine freie Region (siehe
+Seite 10) bewegt werden oder in eine Region mit
+einer Siedlung, die der Gegner hält, in der aber keine
+gegnerischen Einheiten stehen (gegnerische Charaktere
+spielen keine Rolle). Diese Regionen gelten als „freie
+Regionen für Armeebewegungen“.
+
+— Eine Armee kann nicht in eine Region bewegt werden,
+in der gegnerische Einheiten stehen. Sie kann diese
+Region nur angreifen (siehe Seite 28).
+
+— Nach einer Bewegung dürfen in keiner Region mehr als
+10 Einheiten stehen (siehe Erlaubte Armeegröße auf S.
+26).
+
+— Eine Armee mit Figuren einer Nation, die noch nicht
+„Im Krieg“ ist (siehe Seite 35), kann nicht in eine
+Region einer anderen Nation bewegt werden (auch
+nicht einer Nation derselben Seite).
+
+— Eine Armee kann nie unpassierbares Terrain (eine dicke
+schwarze Linie) überqueren. Dieselbe Einschränkung
+gilt für Charaktere (siehe Seite 24) und für die
+Gemeinschaft (siehe Seite 38).
+
+ARMEEN ÜBER EREIGNISKARTEN BEWEGEN
+
+Wenn eine Armee über eine Ereigniskarte bewegt wird,
+gelten alle normalen Bewegungseinschränkungen. Einige
+Ereigniskarten lassen einen Spieler eine oder mehrere
+Armeen mehr als eine Region weit bewegen. Dann gelten
+zusätzlich die folgenden Regeln:

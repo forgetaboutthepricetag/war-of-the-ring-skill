@@ -1,0 +1,124 @@
+Kapitel VI: Armeen und Kämpfe + 29
+
+— Die Kampfstärke einer Armee ist gleich der Anzahl
+ihrer Einheiten (Reguläre und Elite). Die Kampfstärke
+bestimmt, wie viele Würfel ein Spieler im Kampfwurf
+wirft (höchstens 5 Würfel). Bei einer größeren Armee
+kann ein Spieler zwar nicht mehr als fünf Würfel im
+Kampf werfen, kann seine Kampfstärke aber länger
+aufrechterhalten - siehe Verluste entfernen auf Seite 30.
+
+Beispiel: Eine Armee aus drei Regulären Einheiten
+und einer Elite-Einheit hat eine Kampfstärke von 4.
+Eine Armee aus sechs Regulären Einheiten und zwei
+Elite-Einheiten hat eine Kampfstärke von 8, wirft im
+Kampf aber trotzdem nur fünf Würfel.
+
+— Die Führung einer Armee ist gleich der Anzahl
+der Anführer (oder Nazgül) plus der gesamten
+Führungswerte aller beteiligten Charaktere (wie auf der
+Charakterkarte angegeben). Die Führung bestimmt,
+wie viele Würfel ein Spieler im Anführer-Neuwurf
+erneut werfen darf (höchstens 5 Würfel).
+
+Kampfkarten und Fähigkeiten von Charakteren können oft
+die Kampfstärke und Führung einer Armee verändern. Kein
+Spieler darf jedoch jemals mehr als 5 Würfel werfen oder
+neu werfen.
+
+EINEN KAMPF AUSTRAGEN
+
+Ein Kampf geht über mehrere Kampfrunden. In jeder
+Kampfrunde führen die Spieler die folgenden Schritte der
+Reihe nach aus:
+
+1) Eine Kampfkarte spielen (optional)
+
+2) Kampfwurf
+
+3) Anführer-Neuwurf
+
+4) Verluste entfernen
+
+5) Den Angriff abbrechen oder sich zurückziehen
+
+Es führen immer beide Spieler einen Schritt aus, bevor der
+nächste Schritt folgt.
+
+Eine Kampfkarte spielen
+Am Anfang jeder Kampfrunde kann jeder Spieler eine
+Karte aus seiner Hand als Kampfkarte spielen.
+
+Der Angreifer sagt zuerst, ob er eine Karte spielen will, und
+legt sie mit der Rückseite nach oben vor sich ab.
+
+Dann sagt der Verteidiger, ob er eine Karte spielen will,
+und legt sie vor sich ab. Er kann eine Karte spielen, egal ob
+der Angreifer eine spielt oder nicht.
+
+Dann werden die gespielten Kampfkarten gleichzeitig
+aufgedeckt. Die Karten werden zwar geheim ausgewählt,
+die Rückseite der Karte muss der Gegner aber sehen
+können.
+
+Die Spieler sollten die Texte der Kampfkarten sorgfältig
+lesen und besonders auf Ausspielbedingungen,
+Modifikatoren und Anwendung achten.
+
+Wenn nicht anders angegeben, gelten die Effekte einer
+Karte nur für die aktuelle Kampfrunde.
+
+Am Ende der Kampfrunde werden die gespielten
+Kampfkarten abgeworfen.
+
+Timing der Kampfkarten
+Der Text einer Kampfkarte sollte deutlich machen, wann
+genau der Effekt der Karte angewendet wird.
+
+Sollten die Spieler sich dennoch unsicher sein, gibt die
+Initiativzahl in der unteren linken Ecke der Karten an,
+welche der beiden Karten zuerst angewendet wird:
+die Karte mit der niedrigeren Zahl wird immer zuerst
+angewendet.
+
+Beispiel: Der Schatten-Spieler greift an und spielt die
+Karte „Durins Fluch“, die ihn einen Spezialangriff
+vor dem eigentlichen Kampf würfeln lässt (Initiative
+2). Der Spieler der Freien Völker spielt die Karte
+»Kundschafter“, die ihm erlaubt, seine Armee
+zurückzuziehen, bevor der eigentliche Kampf beginnt
+(Initiative: 1). Da „Kundschafter“ die kleinere Zahl
+hat, wird die Karte zuerst angewendet, weshalb der
+Spieler der Freien Völker seine Armee zurückziehen
+kann, bevor „Durins Fluch“ angewendet werden kann.
+Dann werden beide Karten abgeworfen.
+
+Falls beide Karten die gleiche Initiativzahl haben, wird die
+Karte des Verteidigers zuerst angewendet.
+
+Bedingungen der Kampfkarten
+
+— Einige Kampfkarten haben bestimmte Bedingungen
+(fett geschrieben unter dem Kampfkartentitel), die
+erfüllt sein müssen, damit die Karte gespielt werden
+darf. Einige Karten dürfen zum Beispiel nur gespielt
+werden, wenn Elite-Einheiten am Kampf teilnehmen.
+
+— Für viele Effekte auf Kampfkarten muss ein Spieler „auf
+Führung verzichten“. Das bedeutet, dass die Figur,
+auf deren Führung verzichtet wird, für die aktuelle
+Kampfrunde nicht als Anführer zählt (ihre Führung
+also nicht zur Gesamtführung der Armee beiträgt).
+Ein Spieler kann nicht auf die Führung einer Figur
+verzichten, deren Führung durch einen anderen Effekt
+bereits aufgehoben wurde.
+
+Angriffswürfe von Kampfkarten
+
+Manche Kampfkarten lassen einen Spieler, entweder vor
+dem eigentlichen Kampfwurf (Schritt 2) oder nach dem
+Entfernen der Verluste (Schritt 4), einen zusätzlichen
+Angriff durchführen. Wenn nicht anders angegeben, gilt
+für solche Angriffe dieselbe Treffergrenze wie für den
+normalen Kampfwurf. Sie werden genauso durchgeführt
+wie der Kampfwurf (siehe unten); mit drei Ausnahmen:

@@ -1,0 +1,134 @@
+30 » Der Ringkrieg — Zweite Edition
+
+— Es gibt keinen Anführer-Neuwurf.
+
+— Modifikatoren durch die Kampfkarte des Gegners
+werden nicht angewendet.
+
+— Etwaige Verluste werden sofort entfernt und werden
+nicht durch Effekte der Kampfkarte des Gegners
+beeinflusst.
+
+Kampfwurf
+
+In diesem Schritt wirft jeder Spieler so viele
+Kampfwürfel, wie es ihm seine Kampfstärke erlaubt
+(höchstens fünf).
+
+Jede gewürfelte 5 oder 6 ist ein Treffer. Effekte von
+Kampfkarten, Festungen, Städten und Wehranlagen können
+die Treffergrenze (d. h. die Zahl, ab der ein Würfel trifft)
+aber noch erhöhen oder verringern.
+
+Anführer-Neuwurf
+
+Nach dem Kampfwurf darf jeder Spieler so viele
+Würfel, die nicht getroffen haben, neu werfen, wie seine
+Führung angibt (höchstens fünf).
+
+Die Treffergrenze für den Anführer-Neuwurf ist dieselbe
+wie für den Kampfwurf (es sei denn eine Kampfkarte besagt
+ausdrücklich etwas anderes).
+
+Beispiel: Ein Spieler hat fünf Einheiten und drei
+Anführer in seiner Armee. Die Kampfstärke der
+Armee ist 5 und ihre Führung 3. Er würfelt mit
+
+fünf Kampfwürfeln „1%, „3°, „5% „5“ und „6“ (drei
+Treffer). Die Führung der Armee beträgt 3, aber nur
+zwei Würfel haben nicht getroffen. Er wirft also nur
+diese beiden neu. Von den beiden trifft einer; macht also
+insgesamt vier Treffer.
+
+Modifikatoren für Würfelwürfe
+
+Kampfwürfe und Anführer-Neuwürfe können durch
+Kampfkarten und Spezialfähigkeiten modifiziert werden.
+Im entsprechenden Text steht dann „addiere 1“, „addiere
+2“ o.ä.
+
+Der Modifikator wird zu den gewürfelten Zahlen
+hinzugerechnet und das Ergebnis dann mit der
+Treffergrenze verglichen. Mehrere Modifikatoren sind
+kumulativ, werden also alle hinzugerechnet.
+
+Beispiel: Wenn ein Spieler zu seinem Kampfwurf 1
+addiert, trifft er mit jeder gewürfelten „4°, „5“ und
+„6°, statt nur bei „5“ und „6“.
+
+Der Kartentext gibt an ob der Kampfwurf, der Anführer-
+Neuwurf oder beide modifiziert werden.
+
+Hinweis: Unabhängig von Modifikatoren ist eine
+gewürfelte „l“ nie ein Treffer und eine gewürfelte
+„6“ immer ein Treffer.
+
+Verluste entfernen
+
+Nachdem beide Spieler ihren Kampfwurf und
+Anführer-Neuwurf durchgeführt haben, entfernen sie
+die Verluste.
+
+Ein Spieler muss so viele Verluste aus seiner Armee
+entfernen, wie der Gegner Treffer gewürfelt hat.
+
+Zuerst entscheidet der Angreifer, wie er seine Verluste
+entfernt. Dafür gelten die folgenden Regeln:
+
+Für jeden Treffer, den der Gegner gewürfelt hat, muss ein
+Spieler:
+
+— eine Reguläre Einheit entfernen, oder
+— eine Elite-Einheit durch eine Reguläre ersetzen.
+
+Für je zwei Treffer kann ein Spieler auch einfach eine Elite-
+Einheit entfernen.
+
+Beispiel: Ein Spieler hat zwei Treffer eingesteckt. Er
+kann zwei Reguläre Einheiten entfernen, zwei Elite-
+Einheiten durch Reguläre ersetzen, eine Reguläre
+entfernen und eine Elite-Einheit ersetzen oder eine
+Elite-Einheit entfernen.
+
+Wenn eine Elite-Einheit durch eine Reguläre ersetzt wird,
+darf.diese Reguläre aus den bereits erhaltenen Verlusten des
+aktuellen Kampfes genommen werden (sofern vorhanden).
+Ansonsten nimmt der Spieler die Reguläre Einheit aus
+seinen Verstärkungen. Werden Elite-Einheiten der Freien
+Völker auf diese Weise ersetzt, werden sie aus dem Spiel
+genommen. Wenn ein Spieler weder in seinen Verlusten
+noch in seinen Verstärkungen Reguläre Einheiten hat, kann
+eine Elite-Einheit nicht ersetzt, sondern muss (auch bei nur
+einem Treffer) vernichtet werden.
+
+Verluste des Schattens und der Freien Völker
+
+Wie oben beschrieben werden Verluste der Freien Völker
+aus dem Spiel genommen. Die Verluste der Freien Völker
+müssen deshalb von den Verstärkungen getrennt gehalten
+werden.
+
+Verluste des Schattens hingegen werden nie aus dem
+Spiel genommen. Sie werden einfach zurück zu den
+Verstärkungen gelegt.
+
+Anführer und Charaktere vernichten
+
+Wenn alle Einheiten einer Armee vernichtet werden,
+werden alle Anführer (auch Charaktere), die Teil der
+Armee waren, ebenfalls vernichtet.
+
+Wie die Einheiten werden die Anführer der Freien Völker
+ganz aus dem Spiel genommen. Nazgül werden zurück zu
+den Verstärkungen gelegt.
+
+Charaktere (auch die des Schattens) werden immer ganz
+aus dem Spiel genommen, außer ihre Charakterkarte besagt
+etwas anderes.
+
+Charaktere in einer Region ohne Einheiten der eigenen
+Seite werden nie in einen Kampf verwickelt, denn sie
+können auch mit gegnerischen Armeen in einer Region
+stehen. Mit Ausnahme einiger Ereigniskarten können
+Charaktere (beider Seiten) nur vernichtet werden, wenn sie
+Teil einer Armee im Kampf sind.

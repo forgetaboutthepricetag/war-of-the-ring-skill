@@ -1,0 +1,100 @@
+Kapitel VI: Armeen und Kämpfe + 31
+
+Den Angriff abbrechen oder sich zurückziehen
+Nach jeder Kampfrunde kann der Angreifer den Angriff
+abbrechen.
+
+Wenn er den Kampf fortsetzen möchte, hat dann der
+Verteidiger die Wahl, sich zurückzuziehen. Wenn er sich
+nicht zurückzieht, geht der Kampf in die nächste Runde.
+
+Bricht der Angreifer den Kampf ab, bleiben seine
+überlebenden Einheiten einfach in der Region, in der sie
+stehen.
+
+Zieht sich der Verteidiger zurück, muss er seine Armee
+in eine angrenzende freie Region bewegen. Gibt es keine
+solche Region, kann er sich nicht zurückziehen.
+
+Sonderfälle:
+
+— Eine verteidigende Armee in einer Region mit eigener
+Festung kann sich zu Beginn jeder Kampfrunde (auch
+der ersten) in die Festung zurückziehen (siehe unten).
+
+— Eine belagerte Armee kann sich nicht zurückziehen.
+
+— Istein Charakter der Stufe 0 Teil der sich
+zurückziehenden Armee, bleibt dieser Charakter in der
+Region zurück.
+
+Ausgang des Kampfs
+
+Ein Kampf endet, wenn der Angreifer den Kampf abbricht,
+der Verteidiger sich zurückzieht oder wenn eine oder beide
+Armeen vollständig vernichtet sind.
+
+Wenn die verteidigende Armee vernichtet wird oder sich
+zurückzieht, darf der Angreifer sofort beliebig viele der
+angreifenden Figuren in die umkämpfte Region bewegen.
+
+Wenn eine angreifende Armee eine Region mit Festung
+erobert, und in dieser Festung gegnerische Einheiten
+stehen, wird diese Festung belagert (siehe unten Eine
+Festung angreifen).
+
+WEHRANLAGEN, STÄDTE,
+FESTUNGEN UND BELAGERUNGEN
+
+Viele Schlachten in Der Herr der Ringe wurden geschlagen,
+um Festungen, Städte, Furten oder dergleichen zu erobern
+bzw. zu verteidigen. Deshalb sind Wehranlagen, Städte und
+Festungen auch ein wichtiger Teil von Der Ringkrieg.
+
+EINE STADT ODER WEHRANLAGE ANGREIFEN
+Beim Angriff auf eine Region mit einer Stadt oder
+Wehranlage trifft der Angreifer in der ersten Kampfrunde
+mit jeder gewürfelten „6“ (statt wie sonst mit „5“ und „6“).
+
+Ab der zweiten Kampfrunde gelten die üblichen Regeln.
+
+EINE FESTUNG ANGREIFEN
+
+Beim Angriff auf eine Region mit gegnerischer Festung
+muss sich der Verteidiger vor jeder Kampfrunde für
+eine Feldschlacht oder für den Rückzug in die Festung
+entscheiden.
+
+Feldschlacht
+
+Eine Feldschlacht wird wie ein normaler Kampf ausgetragen
+(siehe oben).
+
+Rückzug in die Festung
+
+Sobald der Verteidiger sich in die Festung zurückzieht,
+kann der Angreifer sofort in die Region um die Festung
+vorrücken (angreifende Einheiten hinein bewegen).
+
+Wenn der Angreifer in die Region vorrückt, gilt die Festung
+als belagert, und der Kampf ist zu Ende.
+
+Die verteidigende Armee befindet sich jetzt in der Festung
+selbst. Ihre Figuren können aus Platzgründen auf das
+entsprechende Festungsfeld am Rand des Spielplans gestellt
+werden.
+
+Eine belagerte Festung kann höchstens fünf Einheiten (und
+beliebig viele Anführer und Charaktere) aufnehmen. Hat
+die Armee mehr als fünf Einheiten, werden überzählige
+sofort entfernt und zurück zu den Verstärkungen gestellt
+(auch bei den Freien Völkern).
+
+Eine Belagerung endet, wenn die belagernde Armee
+die Region verlässt oder wenn eine oder beide Armeen
+vollständig vernichtet sind.
+
+Während einer Belagerung gilt die Region um die Festung
+als frei für den belagernden Spieler. Die Festung selbst wird
+aber noch vom Verteidiger gehalten.
+

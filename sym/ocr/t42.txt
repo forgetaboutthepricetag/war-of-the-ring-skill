@@ -1,0 +1,117 @@
+42 » Der Ringkrieg — Zweite Edition
+
+AUSWIRKUNGEN DER JAGD
+Eine erfolgreiche Jagd wird wie folgt abgehandelt:
+
+1) Der Spieler der Freien Völker darf eine anwendbare
+„Bleibt im Spiel“-Karte einsetzen, um den Jagdschaden
+zu reduzieren oder abzuwenden.
+
+2) Dann darf der Spieler der Freien Völker die Spezial-
+fähigkeit des Ratgebers nutzen. Wenn danach der Jagd-
+schaden mindestens 1 beträgt, kann der Spieler der
+Freien Völker einen Verlust hinnehmen (siehe unten)
+und so den Jagdschaden reduzieren — ein Gefährte
+stirbt aufgrund der Gefahren des Weges oder durch
+einen Kampf mit den Untertanen des Schattens.
+
+3) Für allen übrigen Schaden müssen die Ringträger den
+Ring benutzen (siehe unten), wodurch die Macht des
+Rings über die Ringträger wächst.
+
+4) Wenn die Gemeinschaft durch die Jagd entdeckt wird,
+wird der Gemeinschaftsmarker auf die „Entdeckt“-Seite
+gedreht (wodurch manchmal ein weiteres Jagdplättchen
+gezogen wird, siehe Auswirkungen der Jagd, wenn die
+Gemeinschaft entdeckt wird oder sich zeigt).
+
+Hinweis: Wenn während der Abhandlung der Jagd
+ein neuer Ratgeber bestimmt wird (z. B. durch
+Einsatz der Ratgeberfähigkeit von Meriadoc oder
+Peregrin oder weil ein Gefährte entfernt wurde), darf
+die Fähigkeit des neuen Ratgebers, wenn möglich,
+sofort eingesetzt werden.
+
+Einen Verlust hinnehmen
+Wenn der Spieler der Freien Völker einen Verlust hin-
+nimmt, muss er einen Gefährten entfernen.
+
+Er kann entweder den Ratgeber entfernen oder einen
+zufälligen Gefährten der Gemeinschaft (inkl. des Ratgebers
+aber nicht der Ringträger). Ein zufälliger Gefährte
+
+wird entfernt, indem der Schatten-Spieler zufällig
+
+einen der verdeckt liegenden Gefährtenmarker auf dem
+Gemeinschaftsfeld wählt. Der entfernte Charakter wird
+ganz aus dem Spiel genommen.
+
+Wenn der Jagdschaden höher ist als die Stufe des
+entfernten Gefährten (egal ob Ratgeber oder nicht), wird
+durch den restlichen Jagdschaden die Macht des Rings
+erhöht (siehe unten).
+
+Wenn der Jagdschaden niedriger ist als die Stufe des
+entfernten Gefährten, stirbt er dennoch (d. h. Gefährten
+können nicht „verwundet“ werden).
+
+Den Ring benutzen
+
+Wenn der Spieler der Freien Völker den Ring benutzt,
+erhöht er damit die Macht des Rings um so viele Felder wie
+der Jagdschaden angibt.
+
+Beispiel: In der vierten Spielrunde stehen die
+Ringträger in der Region Bilwisstor, und der Spieler
+der Freien Völker bewegt den Gemeinschaftsmarker von
+der „l“ auf die „2“ auf der Gemeinschaftsleiste.
+
+Auf dem Jagdfeld liegen 3 Würfel des Schattens und
+einer der Freien Völker (dies war die zweite Bewegung
+der Gemeinschaft in dieser Runde).
+
+Der Schatten-Spieler wirft 3 Kampfwürfel: Er muss
+mindestens eine „5“ oder „6“ würfeln, damit die Jagd
+erfolgreich ist. Er würfelt „2°, „5“ und „6“: also zwei
+Erfolge (einer hätte ihm gereicht). Dann zieht er ein
+zufälliges Plättchen aus dem Jagdvorrat: Es ist eins mit
+einer „3“ aber ohne „Entdeckt“-Symbol. Jetzt wird der
+Jagdschaden abgehandelt
+
+Kein Spieler setzt Karten oder Charakterfähigkeiten
+ein, und der Spieler der Freien Völker entscheidet
+
+sich, einen Verlust hinzunehmen. Streicher ist im
+Moment Ratgeber der Gemeinschaft, er soll aber nicht
+sterben. Also entscheidet der Spieler sich für einen
+zufälligen Verlust. Die Gefährtenmarker auf dem
+Gemeinschaftsfeld werden verdeckt gemischt. Der
+Schatten-Spieler zieht einen: Es ist Gimli. Der tapfere
+Zwerg stirbt im Kampf gegen die Kreaturen des
+Schattens. Gimli hat Stufe 2, der Jagdschaden beträgt
+aber 3. 1 Punkt bleibt also übrig, was die Macht des
+Rings um 1 Feld erhöht.
+
+Da dass gezogene Jagdplättchen kein „Entdeckt“-
+Symbol hatte, bleibt der Gemeinschaftsmarker auf der
+„Versteckt“-Seite.
+
+DER EINE RING UND
+DER SCHICKSALSBERG
+
+Der Dunkle Herrscher sucht unablässig nach dem Einen
+Ring. Es kommt ihm jedoch nicht in den Sinn, dass jemand
+ihn nach Mordor bringen würde. In seinem eigenen Land
+sucht er also nicht nach ihm.
+
+DIE MACHT DES RINGS NACHHALTEN
+
+„Macht des Rings“-Marker
+
+Die Position des „Macht des Rings“-Markers gibt die
+Stärke der Macht des Rings über die Ringträger an.
+
+Sobald die Gemeinschaft also die Grenzen von Mordor
+erreicht, wird eine Kette von Ereignissen ausgelöst,
+über welche die Spieler kaum noch Kontrolle haben.
+Das Schicksal entscheidet sich nun im Kampf zwischen

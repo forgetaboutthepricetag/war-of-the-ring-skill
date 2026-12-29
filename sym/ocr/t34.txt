@@ -1,0 +1,102 @@
+34 « Der Ringkrieg — Zweite Edition
+
+KAPITEL VII:
+
+POLITIK IN
+MITTELERDE
+
+as Ende des Dritten Zeitalters war ein dunkles Kapitel
+D: der Geschichte Mittelerdes. Die einzelnen Freien
+Völker standen zwar klar gegen Sauron, aber in ihrer
+Einschätzung der Bedrohung durch den Schatten waren
+sie sich alles andere als einig. Die aktuelle Einstellung der
+einzelnen Nationen wird in Der Ringkrieg durch die Position
+ihres Markers auf der Politikleiste angezeigt.
+
+DIE POLITIKLEISTE
+
+Die Startposition der Völker (auf der Politikleiste markiert)
+stellt ihre diplomatische Einstellung zu Beginn des Kriegs
+
+dar. Je weiter der Marker einer Nation vom Feld „Im Krieg“
+entfernt ist, desto unwilliger ist die Nation, in den Konflikt
+einzugreifen.
+
+Eine Nation ist erst dann voll mobilisiert und kampfbereit,
+wenn ihr Marker auf dem Feld „Im Krieg“ auf der Politikleiste
+liegt.
+
+Ein weiteres Zeichen der Unwilligkeit der meisten Völker, in
+den Krieg einzutreten, ist, dass sie das Spiel als passive Nation
+
+beginnen (dargestellt dadurch, dass der Politikmarker der
+Nation die graue Seite zeigt).
+
+Solange eine Nation passiv ist, kann ihr Marker nicht
+auf das letzte Feld der Politikleiste („Im Krieg“) bewegt
+werden.
+
+NATIONEN DER FREIEN VÖLKER AKTIVIEREN
+
+Eine Nation wird in jedem der folgenden Fälle aktiviert (ihr
+Politikmarker wird auf die hellblaue Seite gedreht):
+
+— Eine gegnerische Armee betritt eine Region dieser Nation.
+— Eine Armee mit Einheiten dieser Nation wird angegriffen.
+
+— Die Gemeinschaft des Rings zeigt sich in einer Stadt oder
+Festung dieser Nation.
+
+— Ein Gefährte (der diese Nation aktivieren kann) beendet
+
+seine Bewegung in einer Stadt oder Festung dieser Nation.
+
+Jede Gefährtenkarte hat unten rechts ein Symbol der Nation,
+die er aktivieren kann.
+
+Gandalf, Aragorn, Meriadoc Brandybock und Peregrin Tuk
+haben kein Symbol einer Nation, sondern das Symbol der
+Freien Völker. Diese Charaktere können jede beliebige Nation
+der Freien Völker aktivieren.
+
+Zwerge
+
+Der Norden
+
+Elben
+
+Rohan
+Gondor
+
+Südländer &
+
+Ostlinge
+Isengart
+
+Sauron
+
+POLITIKMARKER BEWEGEN
+
+Ein Spieler kann den Politikmarker einer seiner Nationen ein
+Feld nach unten (in Richtung des Felds „Im Krieg“) bewegen,
+indem er einen Rekrutierungswürfel einsetzt oder eine
+entsprechende Ereigniskarte spielt.
+
+Zusätzlich wird der Marker einer Nation automatisch ein Feld
+nach unten bewegt, wenn eines der folgenden Dinge passiert:
+
+— Eine Armee mit Einheiten dieser Nation wird angegriffen
+(wobei jeder Kampf als ein Angriff zählt, egal wie viele
+Runden er dauert). Außerdem wird eine Nation aktiviert,
+wenn eine Armee mit Einheiten dieser Nation angegriffen
+wird.
+
+— Eine Siedlung dieser Nation (Dorf, Stadt oder Festung)
+wird erobert.
+
+Beispiel: Der Schatten-Spieler greift eine Armee des
+Nordens in Thal an. Nach der ersten Kampfrunde zieht
+der Spieler der Freien Völker die einzige überlebende
+Einheit zurück. Die Schatten-Armee rückt nach Thal vor
+und erobert damit die Stadt. Der Schatten-Spieler legt
+einen Eroberungsmarker in die Region. Das Ergebnis ist,

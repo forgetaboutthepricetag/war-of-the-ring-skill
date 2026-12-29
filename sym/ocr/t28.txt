@@ -1,0 +1,96 @@
+28 « Der Ringkrieg — Zweite Edition
+
+— Jede Armee, die über diese Ereigniskarte bewegt wird,
+wird zu Beginn ihrer Bewegung definiert (sie kann
+vor der Bewegung geteilt werden). Sie kann im Laufe
+ihrer Bewegung keine Figuren dazu bekommen oder
+verlieren.
+
+— Wenn eine Armee durch eine Region mit Siedlung, die
+der Gegner hält, bewegt wird, erobert die Armee diese
+Siedlung.
+
+— Wenn eine Armee durch mehrere Regionen bewegt
+wird, in der andere eigene Armeen stehen, wird die
+erlaubte Armeegröße erst am Ende der Bewegung
+überprüft.
+
+— Eine Armee kann niemals durch eine Region bewegt
+werden, in der eine gegnerische Armee steht.
+
+KÄMPFE
+
+MIT ARMEEN ANGREIFEN
+
+Ein Spieler kann in Phase 5 (Aktionen ausführen) mit
+einer Armee eine gegnerische Armee angreifen, indem
+er einen Armee- oder einen Charakterwürfel einsetzt
+oder eine Ereigniskarte spielt, die ihn angreifen lässt.
+
+Nur Armeen aus Einheiten von Nationen „Im Krieg“
+können einen Kampf auslösen.
+
+Wenn ein Spieler einen Armeewürfel oder einen
+Charakterwürfel (im Falle einer Armee mit mindestens
+einem Anführer oder Charakter) einsetzt, kann er einen der
+folgenden Kämpfe damit auslösen:
+
+— Eine gegnerische Armee in einer angrenzenden Region
+angreifen.
+
+— Eine Belagerung oder einen Ausfall gegen eine
+gegnerische Armee in derselben Region starten (siehe
+Seite 32).
+
+Anders als bei der Bewegung kann beim Kampf mit einem
+Armeewürfel nur eine Armee aktiviert werden.
+
+Wenn ein Spieler einen Charakterwürfel einsetzt, muss
+die Armee, mit der er angreifen will, mindestens einen
+Anführer oder Charakter beinhalten.
+
+Hinweis: Wenn eine Armee angreift, bewegt sie sich
+nicht in die Region, die sie angreift, söndern bleibt
+während des Kampfs in ihrer Region. Erst wenn der
+Kampf zu Ende ist und der Angreifer ihn gewonnen
+hat, darf er seine Einheiten in die umkämpfte Region
+bewegen (siehe Ausgang des Kampfs auf Seite 31).
+
+Eine angreifende Armee teilen
+Wenn eine Armee angreift, müssen nicht unbedingt alle
+Figuren dieser Armee angreifen.
+
+Wenn ein Spieler einen Kampf auslösen will, kann er seine
+Armee in eine angreifende Armee und eine zweite Armee
+
+teilen. Diese zweite Armee heißt Nachhut und nimmt am
+bevorstehenden Kampf nicht teil.
+
+Sowohl die angreifende Armee als auch die Nachhut
+müssen mindestens eine Einheit beinhalten. Anführer,
+Gefährten und Schergen können beliebig aufgeteilt werden.
+
+Hinweis: Wenn ein Spieler einen Charakterwürfel
+einsetzt, muss die angreifende Armee mindestens
+einen Anführer oder Charakter beinhalten.
+
+Die Nachhut hat keinerlei Einfluss auf den Kampf, sie kann
+nicht Ziel von Kampfkarten sein, ihre Figuren können
+nicht als Verluste entfernt werden, und sie kann nicht in die
+umkämpfte Region bewegt werden, wenn der Kampf zu
+Ende ist.
+
+Wenn die Armee, die angreifen soll, Figuren beinhaltet,
+deren Nationen nicht „Im Krieg“ sind, muss die Armee
+geteilt werden (und alle Figuren, die nicht „Im Krieg“ sind,
+in der Nachhut gelassen werden).
+
+Im Gegensatz dazu nehmen auf der verteidigenden Seite
+immer alle Einheiten, auch Anführer und Charaktere, am
+Kampf teil.
+
+Kampfstärke und Führung
+
+Alle angreifenden und verteidigenden Figuren — Einheiten,
+Anführer und Charaktere - tragen zur Kampfstärke und
+Führung ihrer Armee bei.

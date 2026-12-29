@@ -1,0 +1,381 @@
+# Kartentexte Der Ringkrieg 2. Edition (deutsch), abgeschrieben aus den Projektdokumenten claude/Ringkrieg_Ereigniskarten_*.md
+# Format: "#DECK <Kürzel>|<Seite>|<Bezeichnung>"; Karte "@nr|Titel|Initiative|Typ|Spieler|Kampfeffekt"; danach Ereignistext (eine Zeile je Absatz)
+# Spieler: B=beide, G=Gondor-Spieler, R=Rohan-Spieler, Sa=Saruman-Spieler, H=Hexenkönig-Spieler
+# "#KAMPF <Seite>": "%Name" gefolgt vom Kampfeffekt-Text
+#DECK F1|F|Ereigniskarten Freie Völker, Stapel 1
+@1|Die letzte Schlacht|3|Armee|B|Tageslicht
+Spielbar, wenn Aragorn Teil einer Armee der Freien Völker ist, die nicht innerhalb der Grenzen einer Nation der Freien Völker steht. Bleibt im Spiel.
+Solange diese Karte im Spiel ist, werden Aktionswürfel, mit denen die Gemeinschaft bewegt wurde, nicht auf das Jagdfeld gelegt.
+Diese Karte wird aus dem Spiel entfernt, sobald die Gemeinschaft entdeckt wird oder sich zeigt.
+@2|Eine zu große Macht|5|Armee|G|Keine Gnade
+Bleibt im Spiel. Bewege den Politikmarker der Elben ein Feld weiter.
+Solange diese Karte im Spiel ist, kann der Schatten-Spieler keine Armee nach Lórien, Bruchtal oder die Grauen Anfurten bewegen oder diese Regionen angreifen (egal ob normaler Angriff oder Belagerungsschlacht).
+Der Schatten-Spieler kann „Eine zu große Macht“ aus dem Spiel entfernen, indem er einen beliebigen Aktionswürfel einsetzt und eine Charakter- und Armee-Ereigniskarte aus der Hand abwirft.
+@3|Tom Bombadils Macht|3|Armee|R|Vorteilhafte Stellung
+Bleibt im Spiel. Bewege den Politikmarker des Nordens ein Feld weiter.
+Solange diese Karte im Spiel ist, kann der Schatten-Spieler keine Armee in den Alten Wald, das Auenland oder Bockland bewegen oder diese Regionen angreifen.
+Der Schatten-Spieler kann „Tom Bombadils Macht“ aus dem Spiel entfernen, indem er einen beliebigen Aktionswürfel einsetzt und eine Charakter- und Armee-Ereigniskarte aus der Hand abwirft.
+@4|Buch von Mazarbul|3|Rekrutierung|R|Vorteilhafte Stellung
+Bewege beliebig viele Gefährten, die nicht Teil der Gemeinschaft sind. Wenn dann ein Gefährte in Erebor oder Ered Luin ist, werden die Zwerge aktiviert und sofort auf „Im Krieg“ bewegt.
+@5|Der Geist von Mordor|1|Armee|B|Kundschafter
+Wähle eine beliebige Schatten-Armee, in der Einheiten aus mindestens zwei Nationen sind. Wirf 5 Würfel. Jede 5+ ist ein Treffer gegen diese Armee.
+@6|Faramirs Waldläufer|6|Armee|G|Schildwall
+Wähle eine Schatten-Armee in Osgiliath, Süd-Ithilien oder Nord-Ithilien. Wirf 3 Würfel. Jede 5+ ist ein Treffer gegen diese Armee.
+Danach kannst du einen Gondor-Anführer und eine Gondor-Einheit (Reguläre oder Elite) in Osgiliath rekrutieren, sofern dort eine Armee der Freien Völker steht.
+@7|Gefahr! Feuer! Feinde!|6|Rekrutierung|R|Schildwall
+Bewege beliebig viele Gefährten, die nicht Teil der Gemeinschaft sind. Wenn dann ein Gefährte im Auenland oder in Bree ist, wird der Norden aktiviert und sofort auf „Im Krieg“ bewegt.
+@8|Elronds Weisheit|4|Rekrutierung|B|Verwirrung
+Aktiviere eine beliebige Nation der Freien Völker und bewege ihren Politikmarker ein Feld weiter.
+@9|Der rote Pfeil|1|Rekrutierung|R|Kundschafter
+Spielbar, wenn Gondor aktiv ist. Bewege den Politikmarker Rohans ein Feld weiter. Rekrutiere dann eine Rohan-Einheit (Reguläre oder Elite) und einen Rohan-Anführer in Edoras.
+@10|Unerwartete Hilfe|5|Armee|B|Keine Gnade
+Greife mit einer Armee der Freien Völker eine belagernde Schatten-Armee in einer angrenzenden Region an. Während des gesamten Kampfs wirft der Schatten-Spieler pro Einheit der Freien Völker in der belagerten Festung einen Kampfwürfel weniger (aber mindestens einen).
+@11|Pfade der Wasa|2|Armee|B|Überraschungsangriff
+Spielbar, wenn Rohan „Im Krieg“ ist. Bewege eine Armee der Freien Völker von einer beliebigen Region Rohans (selbst aus einer belagerten Festung) direkt nach Minas Tirith.
+Wenn Minas Tirith belagert oder vom Schatten-Spieler gehalten wird, bewege deine Armee stattdessen in eine Region, die an Minas Tirith angrenzt. Diese Region muss frei für Armeebewegungen sein.
+@12|Einen Tag und eine Nacht lang|4|Armee|B|Verwirrung
+Spielbar, wenn eine beliebige Armee der Freien Völker einen Gefährten beinhaltet.
+Bewege die Armee mit dem/den Gefährten um bis zu zwei Regionen. Die Regionen müssen frei für Armeebewegungen sein, und die Armee darf unterwegs keine Einheiten aufnehmen oder abgeben (darf zu Beginn der Bewegung aber geteilt werden).
+@13|Cirdans Schiffe|2|Rekrutierung|G|Sturmangriff
+Spielbar, wenn die Elben „Im Krieg“ sind. Rekrutiere zwei Elben-Einheiten (Reguläre oder Elite) in einer Küstenregion, in der eine Armee der Freien Völker steht.
+@14|Wächter der Veste|2|Rekrutierung|G|Sturmangriff
+Rekrutiere eine Gondor-Einheit (Reguläre oder Elite) und einen Gondor-Anführer in Minas Tirith.
+@15|Celeborns Galadhrim|3|Rekrutierung|G|Tageslicht
+Rekrutiere eine Elben-Einheit (Reguläre oder Elite) in Lórien. Ziehe dann eine Strategie-Ereigniskarte.
+@16|Théodens Reiter|3|Rekrutierung|R|Tageslicht
+Rekrutiere eine Rohan-Einheit (Reguläre oder Elite) und einen Rohan-Anführer in Edoras oder in einer Region Rohans, in der ein Gefährte steht.
+@17|Grimbeorn der Alte, Beorns Sohn|1|Rekrutierung|R|Kundschafter
+Rekrutiere eine Einheit des Nordens (Reguläre oder Elite) und einen Anführer des Nordens in Carrock.
+@18|Imrahil von Dol Amroth|6|Rekrutierung|G|Schildwall
+Rekrutiere eine Gondor-Einheit (Reguläre oder Elite) und einen Gondor-Anführer in Dol Amroth.
+@19|König Brands Männer|6|Rekrutierung|R|Schildwall
+Rekrutiere zwei Reguläre Einheiten des Nordens in Thal. Ziehe dann eine Strategie-Ereigniskarte.
+@20|Schwerter in Eriador|3|Rekrutierung|R|Vorteilhafte Stellung
+Rekrutiere eine Einheit des Nordens (Reguläre oder Elite) im Auenland und eine Zwergen-Einheit (Reguläre oder Elite) in Ered Luin. Ziehe dann eine Strategie-Ereigniskarte.
+@21|Glorfindels Sippe|3|Rekrutierung|G|Vorteilhafte Stellung
+Rekrutiere eine Elben-Einheit (Reguläre oder Elite) in Bruchtal. Ziehe dann eine Strategie-Ereigniskarte.
+@22|Garde von Dain Eisenfuß|3|Rekrutierung|R|Tapferkeit
+Rekrutiere eine Zwergen-Einheit (Reguläre oder Elite) und einen Zwergen-Anführer in Erebor.
+@23|Éomer, Éomunds Sohn|3|Rekrutierung|R|Tapferkeit
+Rekrutiere eine Rohan-Einheit (Reguläre oder Elite) und einen Rohan-Anführer in einer freien Region Rohans, in der eine Siedlung ist.
+@24|Thranduils Bogenschützen|3|Rekrutierung|G|Tapferkeit
+Rekrutiere eine Elben-Einheit (Reguläre oder Elite) im Waldlandreich. Ziehe dann eine Strategie-Ereigniskarte.
+#DECK F2|F|Ereigniskarten Freie Völker, Stapel 2 (Charakterstapel)
+@1|Elbenmäntel|3|Charakter|B|Ein Geschenk
+Bringe das abgebildete Jagdplättchen ins Spiel. Sobald die Gemeinschaft auf der Mordorleiste ist, wird das Plättchen in den Jagdvorrat gelegt. (Plättchenwert: 0)
+@2|Elbenseil|3|Charakter|B|Ein Geschenk
+Bringe das abgebildete Jagdplättchen ins Spiel. Sobald die Gemeinschaft auf der Mordorleiste ist, wird das Plättchen in den Jagdvorrat gelegt. (Plättchenwert: 0)
+@3|Galadriels Phiole|3|Charakter|B|Ein Geschenk
+Bringe das abgebildete Jagdplättchen ins Spiel. Sobald die Gemeinschaft auf der Mordorleiste ist, wird das Plättchen in den Jagdvorrat gelegt. (Plättchenwert: −2)
+@4|Sméagol hilft dem netten Herrn|3|Charakter|B|Ein Geschenk
+Bringe das abgebildete Jagdplättchen ins Spiel. Sobald die Gemeinschaft auf der Mordorleiste ist, wird das Plättchen in den Jagdvorrat gelegt. (Plättchenwert: −1)
+@5|Mithril-Kettenhemd und Stich|6|Charakter|B|Klinge von Westernis
+Bleibt im Spiel. Nachdem der Schatten-Spieler ein Jagdplättchen gezogen hat, kannst du „Mithril-Kettenhemd und Stich“ aus dem Spiel entfernen und ein zweites Jagdplättchen ziehen. Dieses zweite Plättchen wird statt des ersten abgehandelt und das erste wieder in den Jagdvorrat gelegt.
+@6|Axt und Bogen|4|Charakter|B|Mächtiger Angriff
+Spielbar, wenn Gimli oder Legolas Teil der Gemeinschaft ist. Bleibt im Spiel.
+Nachdem der Schatten-Spieler ein Jagdplättchen gezogen hat, kannst du „Axt und Bogen“ aus dem Spiel entfernen, um den Jagdschaden um 1 zu reduzieren (nicht unter 0). Verbleibender Jagdschaden wird normal behandelt.
+Diese Karte wird aus dem Spiel entfernt, sobald Gimli und Legolas beide nicht mehr Teil der Gemeinschaft sind.
+@7|Horn von Gondor|4|Charakter|B|Mächtiger Angriff
+Spielbar, wenn Boromir Teil der Gemeinschaft ist. Bleibt im Spiel.
+Nachdem der Schatten-Spieler ein Jagdplättchen gezogen hat, kannst du „Horn von Gondor“ aus dem Spiel entfernen, um den Jagdschaden um 1 zu reduzieren (nicht unter 0). Verbleibender Jagdschaden wird normal behandelt.
+Diese Karte wird aus dem Spiel entfernt, sobald Boromir nicht mehr Teil der Gemeinschaft ist.
+@8|Zaubererstab|3|Charakter|B|Diener des Geheimen Feuers
+Spielbar, wenn Gandalf der Graue Teil der Gemeinschaft ist. Bleibt im Spiel.
+Du kannst „Zaubererstab“ aus dem Spiel entfernen, um zu verhindern, dass der Schatten-Spieler ein Jagdplättchen zieht.
+Diese Karte wird aus dem Spiel entfernt, sobald Gandalf der Graue nicht mehr Teil der Gemeinschaft ist.
+@9|Athelas|4|Charakter|B|Andúril
+Wirf drei Kampfwürfel und verringere die Macht des Rings um 1 Punkt für jede 5+. Wenn Streicher der Ratgeber ist, verringere stattdessen die Macht des Rings um 1 Punkt für jede 3+.
+@10|Es gibt einen anderen Weg|6|Charakter|B|Heldentod
+Verringere die Macht des Rings um einen Punkt. Wenn Gollum der Ratgeber ist, darfst du danach die Gemeinschaft verstecken oder bewegen (nach den normalen Bewegungsregeln).
+@11|Ich werde allein gehen|0|Charakter|B|Kühne Herausforderung
+Spielbar, wenn mindestens ein Gefährte Teil der Gemeinschaft ist. Trenne einen oder mehrere Gefährten von der Gemeinschaft. Du kannst die Gefährten um eine Region weiter bewegen als normal. Verringere dann die Macht des Rings um einen Punkt.
+@12|Bilbos Lied|6|Charakter|B|Schicksalhafter Hieb
+Verringere die Macht des Rings um einen Punkt. Wenn Gollum der Ratgeber ist, verringere die Macht des Rings stattdessen um 2 Punkte.
+@13|Galadriels Spiegel|6|Charakter|B|Heldentod
+Drehe einen beliebigen noch nicht benutzten Charakterwürfel der Freien Völker auf die „Wille des Westens“-Seite. Wenn die Gemeinschaft in Lórien ist und Lórien von den Freien Völkern gehalten wird, kannst du die Macht des Rings um 1 Punkt verringern.
+@14|Herausforderung des Königs|2|Charakter|B|Überraschungsangriff
+Spielbar, wenn Streicher/Aragorn mit einer Armee der Freien Völker in einer Region Gondors oder Rohans ist.
+Ziehe drei Jagdplättchen. Wenn alle drei das Auge zeigen, werden sie zurück in den Jagdvorrat gelegt und Streicher/Aragorn entfernt.
+Wenn nicht, werden alle gezogenen Plättchen mit einem Auge ganz aus dem Spiel genommen.
+Alle gezogenen Plättchen ohne Auge kommen zurück in den Jagdvorrat.
+@15|Gwaihir, der Herr der Winde|0|Charakter|B|Kühne Herausforderung
+Trenne einen (oder eine Gruppe von) Gefährten von der Gemeinschaft, oder bewege ihn/sie, als ob seine/ihre Stufe 4 wäre. Mit dieser Bewegung können diese Gefährten in einer belagerten Festung landen.
+@16|Wir werden uns als schneller erweisen|0|Charakter|B|Kühne Herausforderung
+Trenne einen (oder eine Gruppe von) Gefährten von der Gemeinschaft, oder bewege ihn/sie. Du kannst ihn/sie zwei Regionen weiter bewegen als normal.
+Mit dieser Bewegung können diese Gefährten in einer belagerten Festung landen.
+@17|Hin und wieder zurück|3|Charakter|B|Tapfere Verteidigung
+Trenne einen (oder eine Gruppe von) Gefährten von der Gemeinschaft. Du kannst sie eine Region weiter bewegen als normal.
+Wenn dann Gimli oder Legolas in Thal, Erebor oder dem Waldlandreich ist, werden die Zwerge und der Norden aktiviert und die Zwerge, der Norden und die Elben auf der Politikleiste ein Feld weiter bewegt.
+@18|Die Adler kommen!|6|Charakter|B|Heldentod
+Spielbar, wenn eine Armee der Freien Völker mit einem Gefährten in derselben oder einer angrenzenden Region steht wie eine Schatten-Armee mit Nazgûl.
+Wirf einen Würfel pro anwesendem Nazgûl (höchstens 5) und entferne einen Nazgûl für jede 5+.
+Alle überlebenden Nazgûl müssen sofort gemeinsam in eine Sauron-Festung gestellt werden, die vom Schatten gehalten wird.
+Für diese Karte gilt der Hexenkönig nicht als Nazgûl.
+@19|Die Ents erwachen: Baumbart|3|Charakter|B|Die Wut der Ents
+Spielbar, wenn Gandalf der Weiße im Spiel und ein Gefährte in Fangorn ist.
+Wirf drei Würfel. Jede 4+ zählt als Treffer gegen eine Schatten-Armee in Orthanc. Wird die Armee dadurch vernichtet, werden auch alle Nazgûl und Schergen in der Armee entfernt.
+Wenn Saruman ohne eine Schatten-Armee in Orthanc ist, wird er entfernt.
+Wenn Gandalf der Weiße in Fangorn oder einer Region Rohans ist, darfst du sofort eine weitere Charakter-Ereigniskarte spielen, ohne einen Würfel einzusetzen.
+@20|Die Ents erwachen: Huorns|3|Charakter|B|Huorn-Finsternis
+Spielbar, wenn Gandalf der Weiße im Spiel und ein Gefährte in Fangorn ist.
+Wirf drei Würfel. Jede 4+ zählt als Treffer gegen eine Schatten-Armee in Orthanc. Wird die Armee dadurch vernichtet, werden auch alle Nazgûl und Schergen in der Armee entfernt.
+Wenn Saruman ohne eine Schatten-Armee in Orthanc ist, wird er entfernt.
+Wenn Gandalf der Weiße in Fangorn oder einer Region Rohans ist, darfst du sofort eine weitere Charakter-Ereigniskarte spielen, ohne einen Würfel einzusetzen.
+@21|Die Ents erwachen: Entthing|5|Charakter|B|Namenloser Wald
+Spielbar, wenn Gandalf der Weiße im Spiel und ein Gefährte in Fangorn ist.
+Wirf drei Würfel. Jede 4+ zählt als Treffer gegen eine Schatten-Armee in Orthanc. Wird die Armee dadurch vernichtet, werden auch alle Nazgûl und Schergen in der Armee entfernt.
+Wenn Saruman ohne eine Schatten-Armee in Orthanc ist, wird er entfernt.
+Wenn Gandalf der Weiße in Fangorn oder einer Region Rohans ist, darfst du sofort eine weitere Charakter-Ereigniskarte spielen, ohne einen Würfel einzusetzen.
+@22|Die Toten von Dunharg|2|Charakter|B|Überraschungsangriff
+Spielbar, wenn Streicher/Aragorn in einer Region Rohans ist (selbst in einer belagerten Festung).
+Bewege Streicher/Aragorn (sowie beliebig viele Gefährten aus seiner Region) nach Erech, Lamedon oder Pelargir.
+Wenn in der Zielregion eine Schatten-Armee steht, wirf einen Würfel. Die Armee erleidet so viele Treffer, wie du würfelst, und muss sich dann zurückziehen. Kann sie sich nicht zurückziehen, wird sie vernichtet. Wird die Armee dadurch vernichtet, werden auch alle Nazgûl und Schergen in der Armee entfernt.
+Schließlich kannst du in der Zielregion bis zu drei Reguläre Gondor-Einheiten rekrutieren.
+@23|Haus der Truchsesse|3|Charakter|B|Tapfere Verteidigung
+Spielbar, wenn Boromir in einer Region Gondors ist. Rekrutiere eine Gondor-Einheit (Reguläre oder Elite) in Boromirs Region. Ziehe dann zwei Strategie-Ereigniskarten.
+@24|Die Graue Schar|3|Charakter|B|Tapfere Verteidigung
+Spielbar, wenn Streicher/Aragorn Teil einer Armee der Freien Völker ist.
+Entferne in Streichers/Aragorns Armee eine Reguläre Einheit, um dort eine Elite-Einheit derselben Nation zu rekrutieren.
+Ziehe dann zwei Strategie-Ereigniskarten.
+#KAMPF F|Kampfeffekte Freie Völker
+%Tageslicht
+Der Schatten-Spieler wirft in seinem Kampfwurf höchstens 3 Würfel.
+%Keine Gnade
+Wenn du im Kampfwurf oder Anführer-Neuwurf mindestens einen Treffer würfelst, erzielst du 1 zusätzlichen Treffer.
+%Vorteilhafte Stellung
+Spielbar, wenn die verteidigende Armee innerhalb der Grenzen einer Nation der Freien Völker steht. Von allen Würfeln im Kampfwurf des Schatten-Spielers wird 1 abgezogen (eine unmodifizierte 6 ist trotzdem noch ein Treffer).
+%Kundschafter
+Vor dem Kampfwurf kannst du deine Armee in eine angrenzende freie Region oder in eine Festung zurückziehen.
+%Schildwall
+Bevor du Verluste durch den gegnerischen Kampfwurf und Anführer-Neuwurf entfernst, kannst du einen Treffer aufheben, sofern dein Gegner mindestens 2 gewürfelt hat.
+%Verwirrung
+Jede unmodifizierte 1 im Kampfwurf des Schattens zählt als Treffer gegen die Schatten-Armee. Diese 1er können im Anführer-Neuwurf nicht neu geworfen werden.
+%Überraschungsangriff
+Spielbar, wenn ein Anführer der Freien Völker oder ein Gefährte am Kampf teilnimmt. Führe vor dem Kampfwurf einen zusätzlichen Angriff (samt aller Auswirkungen) mit so vielen Kampfwürfeln durch, wie die Führung der Armee beträgt (höchstens 5).
+%Sturmangriff
+Spielbar, wenn eine Elite-Einheit der Freien Völker am Kampf teilnimmt. Führe vor dem Kampfwurf einen zusätzlichen Angriff (samt aller Auswirkungen) nur mit den Elite-Einheiten der Freien Völker durch (höchstens 5).
+%Tapferkeit
+Spielbar, wenn eine Elite-Einheit der Freien Völker am Kampf teilnimmt. Alle deine Würfel im Kampfwurf erhalten +1.
+%Ein Geschenk
+Spielbar, wenn die verteidigende Armee in derselben Region wie die Gemeinschaft ist. Alle deine Würfel im Kampfwurf und Anführer-Neuwurf erhalten +1.
+%Klinge von Westernis
+Spielbar, wenn ein Hobbit am Kampf teilnimmt. Du kannst einen im Anführer-Neuwurf erzielten Treffer dazu verwenden, einen beliebigen Schergen zu entfernen, der am Kampf teilnimmt.
+%Mächtiger Angriff
+Spielbar, wenn ein Gefährte am Kampf teilnimmt. Vor deinem Anführer-Neuwurf kannst du auf die Führung eines Gefährten in diesem Kampf verzichten, um einen Misserfolg automatisch zu einem Treffer zu machen.
+%Andúril
+Spielbar, wenn Streicher/Aragorn am Kampf teilnimmt. Vor deinem Anführer-Neuwurf kannst du auf Streichers Führung verzichten, um einen Misserfolg zu einem Treffer zu machen, oder auf Aragorns Führung, um bis zu zwei Misserfolge zu Treffern zu machen.
+%Diener des Geheimen Feuers
+Spielbar, wenn Gandalf am Kampf teilnimmt. Alle deine Würfel im Kampfwurf erhalten +1.
+%Heldentod
+Spielbar, wenn ein Anführer der Freien Völker oder ein Gefährte am Kampf teilnimmt. Bevor du Verluste durch den gegnerischen Kampfwurf und Anführer-Neuwurf entfernst, kannst du einen eigenen Anführer entfernen, um einen Treffer abzuwehren, oder einen Gefährten entfernen, um bis zu so viele Treffer abzuwehren, wie seine Stufe angibt.
+%Kühne Herausforderung
+Spielbar, wenn ein Gefährte am Kampf teilnimmt. Verzichte auf die Führung aller Gefährten, die an diesem Kampf teilnehmen, um die Kampfkarte des Gegners wirkungslos zu machen.
+%Schicksalhafter Hieb
+Spielbar, wenn ein Anführer der Freien Völker oder ein Gefährte am Kampf teilnimmt. Wenn du im Anführer-Neuwurf einen Treffer würfelst, kannst du zusätzlich einen Nazgûl in diesem Kampf entfernen. Wenn du im Neuwurf zwei oder mehr Treffer würfelst, kannst du statt des Nazgûl einen Schergen in diesem Kampf entfernen.
+%Tapfere Verteidigung
+Spielbar, wenn ein Gefährte am Kampf teilnimmt. Pro Gefährte in diesem Kampf wirft der Schatten-Spieler im Kampfwurf einen Würfel weniger (mindestens aber immer einen).
+%Die Wut der Ents
+Spielbar, wenn die verteidigende Armee in einer Region Rohans, in Orthanc oder Fangorn ist. Alle deine Würfel im Kampfwurf erhalten +2.
+%Huorn-Finsternis
+Spielbar, wenn die verteidigende Armee in einer Region Rohans, in Orthanc oder Fangorn ist. Der Schatten-Spieler wirft in seinem Kampfwurf höchstens 2 Würfel.
+%Namenloser Wald
+Spielbar, wenn die verteidigende Armee in einer Region Rohans, in Orthanc oder Fangorn ist. Wenn du im Kampfwurf oder Anführer-Neuwurf mindestens einen Treffer würfelst, erzielst du 2 zusätzliche Treffer.
+#DECK S1|S|Ereigniskarten Schatten, Stapel 1 (Strategiestapel)
+@1|Rückkehr nach Valinor|3|Armee|B|Tödlicher Kampf
+Spielbar, wenn du mindestens eine Elben-Festung hältst.
+Wirf für jede Elben-Festung, die nicht belagert wird, so viele Würfel, wie Elben-Einheiten in der jeweiligen Region stehen (höchstens 5). Jede 6 erzielt einen Treffer gegen die jeweilige Armee.
+@2|Die kämpfenden Uruk-hai|7|Armee|Sa|Ansturm
+Spielbar, wenn Saruman im Spiel ist und eine Armee mit mindestens einer Isengart-Einheit eine Festung belagert.
+Greife diese Festung an. Die Belagerungsschlacht dauert drei Kampfrunden statt einer. In der ersten Kampfrunde darf der Spieler der Freien Völker keine Kampfkarte spielen, außer ein Gefährte ist am Kampf beteiligt.
+@3|Denethors Torheit|3|Armee|B|Teufelei aus Orthanc
+Spielbar, wenn Minas Tirith vom Schatten belagert wird. Bleibt im Spiel.
+Entferne sofort einen Anführer der Freien Völker in Minas Tirith.
+Solange „Denethors Torheit“ im Spiel ist, kann der Spieler der Freien Völker in Kämpfen in Minas Tirith keine Kampfkarten spielen.
+Der Spieler der Freien Völker kann „Denethors Torheit“ aus dem Spiel entfernen, indem er einen „Wille des Westens“-Würfel einsetzt; wenn Gandalf oder Aragorn in Minas Tirith ist, reicht ein beliebiger Aktionswürfel.
+@4|Der Tag ohne Morgendämmerung|3|Armee|B|Unerbittliche Attacke
+Spielbar, wenn alle Nationen des Schattens „Im Krieg“ sind.
+Lege alle unbenutzten „Wille des Westens“-Würfel der Freien Völker als benutzt ab.
+@5|Drohungen und Versprechungen|3|Rekrutierung|B|Teufelei aus Orthanc
+Bleibt im Spiel.
+Solange „Drohungen und Versprechungen“ im Spiel ist, kann der Spieler der Freien Völker keinen Politikmarker einer passiven Nation über einen Rekrutierungswürfel bewegen.
+Diese Karte wird aus dem Spiel entfernt, sobald ein Politikmarker der Freien Völker aufgrund eines Angriffs oder einer Spezialfähigkeit eines Gefährten ein Feld vorrückt.
+@6|Sturmkrähe|7|Rekrutierung|B|Großes Heer
+Spielbar, wenn die Ringträgerfigur oder ein Gefährte innerhalb der Grenzen einer friedlichen Nation der Freien Völker steht.
+Bewege den Politikmarker dieser Nation ein Feld zurück.
+Danach muss der Spieler der Freien Völker einen Anführer oder eine Einheit (Reguläre oder Elite) dieser Nation entfernen.
+@7|Die Schatten sammeln sich|3-5|Armee|B|Mûmakil
+Bewege eine Schatten-Armee um bis zu drei Regionen in eine Region mit einer anderen Schatten-Armee, die nicht belagert wird. Die Regionen müssen frei für Armeebewegungen sein, und die Armeen dürfen unterwegs keine Einheiten aufnehmen oder abgeben (dürfen zu Beginn der Bewegung aber geteilt werden).
+@8|Der Schatten breitet sich aus|3-5|Armee|B|Mûmakil
+Bewege zwei Schatten-Armeen jeweils um bis zu zwei Regionen in eine Region mit einer anderen Schatten-Armee, die nicht belagert wird. Die Regionen müssen frei für Armeebewegungen sein, und die Armee darf unterwegs keine Einheiten aufnehmen oder abgeben (darf zu Beginn der Bewegung aber geteilt werden).
+@9|Der Schatten bewegt sich|0|Armee|B|Fledermausschwarm
+Spielbar, wenn alle Nationen des Schattens „Im Krieg“ sind.
+Bewege bis zu vier verschiedene Schatten-Armeen jeweils eine Region weit.
+@10|Corsaren von Umbar|3|Armee|Sa|Tödlicher Kampf
+Spielbar, wenn die Südländer & Ostlinge „Im Krieg“ sind.
+Bewege eine Schatten-Armee von Umbar in eine Küstenregion Gondors.
+Wenn dort eine Armee der Freien Völker steht, kommt es zum Kampf. Du kannst den Angriff nicht abbrechen, außer die Armee der Freien Völker war davor bereits belagert.
+@11|Wut der Dunländer|3|Rekrutierung|Sa|Unerbittliche Attacke
+Spielbar, wenn Isengart „Im Krieg“ ist.
+Rekrutiere zwei Reguläre Isengart-Einheiten in einer freien Region, die an das Nördliche oder Südliche Dunland angrenzt.
+In diese Region darfst du außerdem bis zu vier Isengart-Einheiten (Reguläre oder Elite) aus dem Nördlichen und/oder Südlichen Dunland bewegen.
+@12|Rückkehr des Hexenkönigs|0|Rekrutierung|H|Fledermausschwarm
+Spielbar, wenn der Hexenkönig im Spiel ist.
+Bewege den Hexenkönig nach Angmar, und rekrutiere dort 2 Reguläre Sauron-Einheiten und 1 Sauron-Elite-Einheit.
+@13|Halb-Orks und Bilwissmenschen|7|Armee|Sa|Wir kommen, um zu töten
+Spielbar, wenn Isengart „Im Krieg“ ist.
+Rekrutiere eine Isengart-Einheit (Reguläre oder Elite) in einer Region, in der eine Schatten-Armee steht.
+@14|Olog-hai|7|Armee|H|Wir kommen, um zu töten
+Spielbar, wenn Sauron „Im Krieg“ ist.
+Rekrutiere eine Sauron-Einheit (Reguläre oder Elite) in einer Region, in der eine Schatten-Armee steht.
+@15|Hügeltrolle|7|Armee|H|Wir kommen, um zu töten
+Spielbar, wenn Sauron „Im Krieg“ ist.
+Ersetze zwei beliebige Reguläre Sauron-Einheiten durch Sauron-Elite-Einheiten.
+@16|Eine neue Macht steigt auf|7|Rekrutierung|Sa|Großes Heer
+Spielbar, wenn Saruman im Spiel ist.
+Rekrutiere je zwei Reguläre Isengart-Einheiten im Nördlichen und Südlichen Dunland sowie zwei Isengart-Einheiten (Reguläre oder Elite) in Orthanc.
+@17|Viele Könige dienen Mordor|7|Rekrutierung|Sa|Großes Heer
+Rekrutiere jeweils zwei Reguläre Einheiten der Südländer & Ostlinge in drei verschiedenen Siedlungen der Südländer & Ostlinge.
+@18|Der König ist offenbart|3|Rekrutierung|H|Unerbittliche Attacke
+Spielbar, wenn Aragorn im Spiel ist.
+Rekrutiere fünf Reguläre Sauron-Einheiten und einen Nazgûl in Minas Morgul.
+@19|Schatten über dem Nebelgebirge|7|Rekrutierung|H|Ansturm
+Rekrutiere zwei Sauron-Einheiten (Reguläre oder Elite) und einen Nazgûl in Moria oder am Gramberg.
+@20|Orks vermehren sich wieder|7|Rekrutierung|B|Ansturm
+Rekrutiere je drei Reguläre Sauron-Einheiten in Dol Guldur und am Gundabadberg.
+@21|Horde aus dem Osten|3|Rekrutierung|Sa|Tödlicher Kampf
+Spielbar, wenn die Südländer & Ostlinge „Im Krieg“ sind.
+Rekrutiere fünf Reguläre Einheiten der Südländer & Ostlinge in einer freien Region innerhalb der Grenzen der Südländer & Ostlinge. Die Region muss an den Ostrand des Spielplans grenzen.
+@22|Ungeheuer erwachen|3|Rekrutierung|H|Verzweifelte Schlacht
+Rekrutiere jeweils eine Reguläre Sauron-Einheit in Angmar, den Ettenöden und den Wetterbergen sowie eine Sauron-Elite-Einheit in den Trollhöhen.
+@23|Ein lange geplanter Krieg|3|Rekrutierung|B|Verzweifelte Schlacht
+Spielbar, wenn alle Nationen des Schattens „Im Krieg“ sind.
+Rekrutiere fünf Reguläre Einheiten der Südländer & Ostlinge in Gorgoroth und fünf Reguläre Sauron-Einheiten in Nurn.
+@24|Die Verliese Mordors|3|Rekrutierung|H|Verzweifelte Schlacht
+Spielbar, wenn Sauron „Im Krieg“ ist.
+Rekrutiere jeweils zwei Reguläre Sauron-Einheiten in drei verschiedenen Festungen Saurons.
+#DECK S2|S|Ereigniskarten Schatten, Stapel 2 (Charakterstapel)
+@1|Kankras Lauer|3|Charakter|B|Einer dem Dunklen Herrn
+Bringe das abgebildete Jagdplättchen ins Spiel. Sobald die Gemeinschaft auf der Mordorleiste ist, wird das Plättchen in den Jagdvorrat gelegt. (Plättchen: Würfelsymbol)
+@2|Der Ring gehört mir!|3|Charakter|B|Einer dem Dunklen Herrn
+Bringe das abgebildete Jagdplättchen ins Spiel. Sobald die Gemeinschaft auf der Mordorleiste ist, wird das Plättchen in den Jagdvorrat gelegt. (Plättchen: Auge)
+@3|Immer weiter und weiter|3|Charakter|B|Einer dem Dunklen Herrn
+Bringe das abgebildete Jagdplättchen ins Spiel. Sobald die Gemeinschaft auf der Mordorleiste ist, wird das Plättchen in den Jagdvorrat gelegt. (Plättchen: 3)
+@4|Gib ihn unsss!|3|Charakter|B|Einer dem Dunklen Herrn
+Bringe das abgebildete Jagdplättchen ins Spiel. Sobald die Gemeinschaft auf der Mordorleiste ist, wird das Plättchen in den Jagdvorrat gelegt. (Plättchen: 1)
+@5|Ork-Patrouille|3|Charakter|B|Grausam wie der Tod
+Spielbar, wenn die Ringträgerfigur nicht in einer Region mit einer Siedlung der Freien Völker ist.
+Ziehe ein Jagdplättchen.
+Wenn es ein Plättchen mit Auge oder ein besonderes Plättchen der Freien Völker ist, wird es wirkungslos abgelegt.
+Wenn nicht, handele es wie bei einer erfolgreichen Jagd ab.
+@6|Isildurs Fluch|3|Charakter|B|Grausam wie der Tod
+Spielbar, wenn die Ringträgerfigur nicht in einer Region mit einer Siedlung der Freien Völker ist.
+Ziehe ein Jagdplättchen.
+Wenn es ein Plättchen mit Auge oder ein besonderes Plättchen der Freien Völker ist, wird es wirkungslos abgelegt.
+Wenn nicht, handele es wie bei einer erfolgreichen Jagd ab, außer dass der Jagdschaden durch nichts reduziert werden kann, bevor der Ring benutzt wird.
+@7|Unwesen aus der Tiefe|4|Charakter|B|Sie sind entsetzlich
+Spielbar, wenn die Ringträgerfigur nicht in einer Region mit einer Siedlung der Freien Völker ist.
+Ziehe ein Jagdplättchen.
+Wenn es ein Plättchen mit Auge oder ein besonderes Plättchen der Freien Völker ist, wird es wirkungslos abgelegt.
+Wenn nicht, handele es wie bei einer erfolgreichen Jagd ab, außer dass der Spieler der Freien Völker etwaigen Jagdschaden reduzieren muss, indem er einen zufälligen Gefährten entfernt (sofern noch Gefährten Teil der Gemeinschaft sind), bevor er den Ring benutzt.
+@8|Kerzen von Leichen|3|Charakter|B|Furcht und Verzweiflung
+Spielbar, wenn die Ringträgerfigur nicht in einer Region mit einer Siedlung der Freien Völker ist.
+Wirf drei Kampfwürfel und vergrößere die Macht des Rings um 1 Punkt für jede 4+.
+Wenn Gollum der Ratgeber ist, vergrößere stattdessen die Macht des Rings um 1 Punkt für jede 6+.
+@9|Die Nazgûl sind auf der Suche|3|Charakter|B|Übler Gestank
+Spielbar, wenn der Gemeinschaftsmarker mindestens auf Feld 1 ist.
+Bewege beliebig viele Nazgûl.
+Wenn dann mindestens ein Nazgûl in der Region der Ringträger steht, wird die Gemeinschaft entdeckt.
+@10|Grausames Wetter|3|Charakter|B|Grausam wie der Tod
+Spielbar, wenn der Gemeinschaftsmarker mindestens auf Feld 1 ist.
+Bewege die Ringträgerfigur in eine angrenzende Region.
+@11|Die Nazgûl schlagen zu|6|Charakter|B|Der Schwarze Atem
+Spielbar, wenn der Gemeinschaftsmarker mindestens auf Feld 1 ist.
+Bewege beliebig viele Nazgûl.
+Wenn dann mindestens ein Nazgûl in der Region der Ringträger steht, kannst du entweder eine ausliegende Charakter-Ereigniskarte der Freien Völker abwerfen oder einen Jagdwurf durchführen (als ob der Spieler der Freien Völker gerade die Gemeinschaft bewegt hätte).
+@12|Morgul-Wunde|6|Charakter|B|Der Schwarze Atem
+Spielbar, wenn die Gemeinschaft entdeckt ist.
+Wenn die Macht des Rings 3 oder weniger beträgt, vergrößere sie um 2 Punkte, wenn nicht, um 1 Punkt.
+@13|Verlockung des Rings|4|Charakter|B|Sie sind entsetzlich
+Spielbar, wenn die Gemeinschaft entdeckt ist.
+Ziehe zufällig einen Gefährtenmarker.
+Der Spieler der Freien Völker muss entweder die Macht des Rings um die Stufe dieses Gefährten erhöhen oder diesen Gefährten entfernen.
+Wenn Gollum der Ratgeber ist, vergrößere stattdessen die Macht des Rings um 1 Punkt.
+@14|Der Zerfall der Gemeinschaft|3|Charakter|B|Furcht und Verzweiflung
+Spielbar, wenn die Gemeinschaft entdeckt ist.
+Ziehe ein Jagdplättchen.
+Wenn es ein Plättchen mit Auge oder ein besonderes Plättchen der Freien Völker ist, wird es wirkungslos abgelegt.
+Wenn nicht, muss der Spieler der Freien Völker (wenn möglich) so viele Gefährten von der Gemeinschaft trennen, wie die Zahl auf dem Plättchen angibt, und sie in die Region der Ringträger stellen.
+Die Symbole „Entdeckt“ und „Stopp“ werden dabei ignoriert.
+Wenn Gollum der Ratgeber ist, vergrößere stattdessen die Macht des Rings um 1 Punkt.
+@15|Leid und Mühsal|1|Charakter|B|Wörter der Macht
+Bleibt im Spiel.
+Solange „Leid und Mühsal“ im Spiel ist, darfst du, wenn ein Gefährte der Gemeinschaft als Verlust entfernt wird, auch eine Charakter-Ereigniskarte der Freien Völker entfernen, entweder eine die „im Spiel“ ist oder eine zufällige aus der Hand der Freien Völker.
+Diese Karte wird aus dem Spiel entfernt, sobald sich die Gemeinschaft in einer Stadt oder Festung der Freien Völker zeigt, die von den Freien Völkern gehalten wird.
+@16|Schwärme von Crebain|4|Charakter|B|Sie sind entsetzlich
+Bleibt im Spiel.
+Vor dem Jagdwurf kannst du „Schwärme von Crebain“ aus dem Spiel entfernen, um allen Jagdwürfeln (auch im Neuwurf) +1 zu geben.
+Diese Karte wird aus dem Spiel entfernt, sobald sich die Gemeinschaft in einer Stadt oder Festung der Freien Völker zeigt, die von den Freien Völkern gehalten wird.
+@17|Balrog von Moria|2|Charakter|B|Durins Fluch
+Bleibt im Spiel.
+Wenn die Gemeinschaft sich zeigt oder entdeckt wird und sich dabei aus, nach oder durch Moria bewegt (oder dort stehen bleibt), kannst du „Balrog von Moria“ aus dem Spiel entfernen, um ein weiteres Jagdplättchen zu ziehen. Wenn es ein Plättchen mit Auge ist, wird es wirkungslos abgelegt. Wenn nicht, handele es wie bei einer erfolgreichen Jagd ab.
+Ein „Entdeckt“-Symbol auf dem gezogenen Plättchen wird dabei ignoriert, wenn die Gemeinschaft sich in einer Festung oder Stadt der Freien Völker zeigt.
+Du kannst „Balrog von Moria“ auch aus dem Spiel entfernen, um die Karte als Kampfkarte einzusetzen, als würdest du sie aus der Hand spielen.
+@18|Das lidlose Auge|1|Charakter|B|Wörter der Macht
+Drehe bis zu drei beliebige unbenutzte Aktionswürfel auf das Auge-Symbol.
+Lege diese Würfel sofort auf das Jagdfeld.
+@19|Entsetzlicher Bann|3|Charakter|B|Teufelei aus Orthanc
+Spielbar, wenn eine Schatten-Armee mit Nazgûl in derselben oder einer angrenzenden Region steht, wie eine Armee der Freien Völker.
+Wirf so viele Würfel, wie Nazgûl in der Armee sind (höchstens 5); dabei erzielt jede 5+ einen Treffer gegen die Armee der Freien Völker.
+@20|Grond, Hammer der Unterwelt|3|Charakter|H|Furcht und Verzweiflung
+Spielbar, wenn der Hexenkönig im Spiel ist und mit einer Schatten-Armee eine Festung belagert.
+Greife diese Festung an. Die Belagerungsschlacht dauert drei Kampfrunden statt einer. In der ersten Kampfrunde darf der Spieler der Freien Völker keine Kampfkarte spielen, außer ein Gefährte ist am Kampf beteiligt.
+@21|Der Palantír von Orthanc|3|Charakter|Sa|Grausam wie der Tod
+Spielbar, wenn Saruman im Spiel ist. Bleibt im Spiel.
+Solange „Der Palantír von Orthanc“ im Spiel ist, ziehst du, nachdem du über einen Ereigniswürfel eine Ereigniskarte gespielt hast, sofort eine Karte von einem deiner Stapel.
+Der Spieler der Freien Völker kann „Der Palantír von Orthanc“ aus dem Spiel entfernen, indem er entweder einen „Wille des Westens“-Würfel einsetzt oder einen beliebigen Aktionswürfel zusammen mit einem Elbenring. Diese Karte wird aus dem Spiel entfernt, sobald Saruman entfernt wird.
+@22|Schlangenzunge|3|Charakter|Sa|Übler Gestank
+Spielbar, wenn Saruman im Spiel ist. Bleibt im Spiel.
+Solange „Schlangenzunge“ im Spiel ist, kann Rohan nur durch Spezialfähigkeiten von Gefährten aktiviert werden, oder wenn die Gemeinschaft sich in Edoras oder Helms Klamm zeigt, oder ein Angriff auf Edoras oder Helms Klamm erfolgt.
+Diese Karte wird aus dem Spiel entfernt, sobald Rohan aktiviert ist oder Saruman entfernt wird.
+@23|Die Ringgeister sind unterwegs|1|Charakter|B|Wörter der Macht
+Bewege beliebig viele Nazgûl.
+Danach kannst du entweder zwei Armeen mit Nazgûl bewegen oder mit einer Armee mit Nazgûl angreifen.
+@24|Befehl des Schwarzen Heermeisters|3|Charakter|H|Übler Gestank
+Spielbar, wenn der Hexenkönig im Spiel ist.
+Rekrutiere zwei Nazgûl in der Region des Hexenkönigs oder bewege beliebig viele Nazgûl.
+Danach kannst du die Armee mit dem Hexenkönig bewegen oder mit ihr angreifen.
+#KAMPF S|Kampfeffekte Schatten
+%Tödlicher Kampf
+Alle Würfel beider Seiten im Kampfwurf und Anführer-Neuwurf erhalten +2.
+%Ansturm
+Nachdem die Verluste durch Kampfwurf und Anführer-Neuwurf entfernt wurden, kannst du bis zu vier Treffer gegen deine eigene Armee anwenden. Wirf pro Treffer, den du so erhältst, einen Würfel; jede 4+ erzielt einen Treffer gegen den Gegner.
+%Teufelei aus Orthanc
+Spielbar, wenn eine Isengart-Einheit am Kampf teilnimmt und die verteidigende Armee in einer Festung steht. Alle deine Würfel im Kampfwurf erhalten +1.
+%Unerbittliche Attacke
+Vor dem Kampfwurf kannst du bis zu zwei Treffer gegen deine eigene Armee anwenden. Pro angewendetem Treffer erhalten alle deine Würfel im Kampfwurf +1.
+%Großes Heer
+Wenn deine Armee nach der Entfernung der Verluste durch Kampfwurf und Anführer-Neuwurf mindestens doppelt so viele Einheiten hat wie die des Gegners, erzielst du sofort einen Treffer.
+%Mûmakil
+Spielbar, wenn eine Elite-Einheit der Südländer & Ostlinge am Kampf teilnimmt. Alle deine Würfel im Kampfwurf erhalten +1. Wenn du nach dem Anführer-Neuwurf mehr Treffer erzielt hast als der Gegner (inkl. etwaiger Treffer von zusätzlichen Angriffen von Kampfkarten), erzielst du einen weiteren Treffer.
+%Fledermausschwarm
+Die Kampfkarte der Freien Völker ist wirkungslos. Hat der Spieler der Freien Völker keine Kampfkarte gespielt, erhalten alle deine Würfel im Anführer-Neuwurf +1.
+%Wir kommen, um zu töten
+Spielbar, wenn eine Elite-Einheit des Schattens am Kampf teilnimmt. Führe nach der Entfernung der Verluste durch Kampfwurf und Anführer-Neuwurf einen zusätzlichen Angriff nur mit deinen Elite-Einheiten durch (höchstens 5); jede 5+ erzielt einen Treffer.
+%Verzweifelte Schlacht
+Alle Würfel beider Seiten im Kampfwurf und Anführer-Neuwurf erhalten +1.
+%Einer dem Dunklen Herrn
+Spielbar, wenn die verteidigende Armee in derselben Region wie die Gemeinschaft ist. Alle deine Würfel im Kampfwurf und Anführer-Neuwurf erhalten +1.
+%Grausam wie der Tod
+Spielbar, wenn die Führung der Nazgûl mindestens 2 beträgt. Verzichte auf 2 Punkte Führung der Nazgûl, um allen deinen Würfeln im Kampfwurf +1 zu geben.
+%Sie sind entsetzlich
+Spielbar, wenn die Führung der Nazgûl mindestens 1 beträgt. Verzichte auf 1 Punkt Führung der Nazgûl, um allen deinen Würfeln im Anführer-Neuwurf +1 zu geben.
+%Furcht und Verzweiflung
+Spielbar, wenn die Führung der Nazgûl mindestens 1 beträgt. Verzichte vor dem Kampfwurf auf einen oder mehrere Punkte Nazgûl-Führung. In seinem Kampfwurf wirft der Spieler der Freien Völker einen Kampfwürfel weniger für jeden Punkt Führung, auf den du verzichtet hast (mindestens aber einen).
+%Übler Gestank
+Spielbar, wenn die Führung der Nazgûl mindestens 1 beträgt. Wenn die Führung der Nazgûl mindestens so groß ist wie die der Freien Völker, entfällt der Anführer-Neuwurf der Freien Völker.
+%Der Schwarze Atem
+Spielbar, wenn ein Nazgûl am Kampf teilnimmt. Wenn du im Anführer-Neuwurf mindestens einen Treffer würfelst, darfst du zusätzlich einen Anführer der Freien Völker in diesem Kampf entfernen. Statt des Anführers kannst du auch einen Gefährten im Kampf entfernen, sofern du mindestens einen Treffer pro Stufe des Gefährten gewürfelt hast.
+%Wörter der Macht
+Spielbar, wenn ein Nazgûl am Kampf teilnimmt. Du kannst die Führung und Spezialfähigkeiten eines beliebigen Gefährten in diesem Kampf für diese Kampfrunde ausschalten.
+%Durins Fluch
+Spielbar, wenn die verteidigende Armee höchstens zwei Regionen von Moria entfernt ist. Führe vor dem Kampfwurf einen zusätzlichen Angriff (samt aller Auswirkungen) mit drei Kampfwürfeln aus; dabei erzielt jede 4+ einen Treffer.

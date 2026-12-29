@@ -1,0 +1,108 @@
+40 » Der Ringkrieg — Zweite Edition
+
+KAPITEL IX:
+
+DIE JAGD NACH
+DEM RING
+
+ährend die Gemeinschaft versucht, unentdeckt den
+Schicksalsberg zu erreichen, schickt der Dunkle
+Herrscher seine Späher aus, um die Ringträger
+
+zu finden und den Einen Ring wiederzuerlangen. Im Spiel
+wird dies durch die Jagd nach dem Ring dargestellt.
+
+DER JAGDVORRAT
+
+Der Jagdvorrat besteht aus Pappplättchen, deren Symbole
+die Auswirkungen der erfolgreichen Jagd nach dem Ring
+darstellen. Diese Plättchen sollten zu Beginn des Spiels in
+einen Stoffbeutel oder einen anderen undurchsichtigen
+Behälter getan werden, denn jedes Mal, wenn die Jagd
+erfolgreich ist, wird zufällig eins der Plättchen gezogen.
+
+Wenn der Jagdvorrat einmal leer ist, werden alle normalen
+Jagdplättchen (beige) wieder in den Vorrat zurück gelegt,
+nicht aber die besonderen Jagdplättchen und Plättchen, die
+durch eine Ereigniskarte „ganz aus dem Spiel genommen“
+wurden.
+
+NORMALE JAGDPLATTCHEN
+
+Die meisten normalen Jagdplättchen (beigefarbener
+Hintergrund) zeigen eine Zahl von 0 bis 3. Dieser Wert
+symbolisiert, wie erfolgreich die Jagd war und wird
+Jagdschaden genannt.
+
+JAGDPLÄTTCHEN
+
+& F & 23
+Die Hintergrundfarbe zeigt die Art des Plättchens
+an: beige = normal, blau = Freie Völker, rot =
+Schatten
+
+1  Entdeckt-Symbol (falls vorhanden)
+2 Jagdschaden
+
+3 Stopp-Symbol (falls vorhanden)
+
+Einige Jagdplättchen zeigen auch Symbole:
+
+— Das Auge > bedeutet variablen Jagdschaden (siehe
+Jagdschaden bestimmen auf Seite 41).
+
+— Das Entdeckt-Symbol &® bedeutet, dass Sauron die
+Gemeinschaft des Rings entdeckt hat.
+
+BESONDERE JAGDPLÄTTCHEN
+
+Die besonderen Jagdplättchen der Freien Völker haben
+einen blauen Hintergrund, die des Schattens einen roten
+Hintergrund. Sie werden zu Beginn des Spiels beiseite
+gelegt und kommen nur durch bestimmte Ereigniskarten
+ins Spiel.
+
+Wenn diese Ereigniskarten gespielt werden, werden die
+entsprechenden besonderen Jagdplättchen bereit gelegt, bis
+die Gemeinschaft Mordor betritt (siehe Seite 43). Wenn die
+Gemeinschaft Mordor betritt, werden diese bereitgelegten
+Jagdplättchen zum Jagdvorrat hinzugefügt.
+
+Wird eine dieser Ereigniskarten gespielt, wenn die
+Gemeinschaft bereits in Mordor ist, wird das entsprechende
+Jagdplättchen einfach direkt zum Jagdvorrat hinzugefügt.
+
+Einige Jagdplättchen zeigen einen negativen oder variablen
+Wert. Für diese Plättchen gilt Folgendes:
+
+— Ein negativer Wert (-2 oder —-1) bedeutet, dass es
+dieses Mal keinen Jagdschaden gibt und die Macht des
+Rings um die angegebene Zahl verringert wird (nicht
+unter 0).
+
+— Ein Würfel-Symbol ©.) bedeutet variablen Jagdschaden.
+Der Schatten-Spieler wirft einen Kampfwürfel,
+und der Wurf bestimmt den Jagdschaden. Ein
+solches Jagdplättchen gilt in jeder Hinsicht als ein
+Jagdplättchen mit Zahl.
+
+— Alle besonderen Jagdplättchen des Schattens haben ein
+kleines Stopp-Symbol ® in der unteren rechten Ecke
+(siehe unten).
+
+JAGD AUF DIE GEMEINSCHAFT
+
+DER JAGDWURF
+
+Jedes Mal, wenn der Spieler der Freien Völker die
+Gemeinschaft bewegt, würfelt der Schatten-Spieler, um
+die Auswirkung der Jagd zu bestimmen.
+
+Dazu bestimmt der Schatten-Spieler zunächst die
+Jagdstärke. Die Jagdstärke ist gleich der Anzahl der
+Schatten-Aktionswürfel auf dem Jagdfeld.
+
+Hinweis: Dort liegen alle Würfel, die der Schatten-
+Spieler in Phase 3 (Jagdzuweisung) dorthin gelegt
+hat und alle Würfel, die in Phase 4 (Aktionswurf) ein
+Auge zeigten.

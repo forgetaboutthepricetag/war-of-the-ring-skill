@@ -1,0 +1,122 @@
+26 » Der Ringkrieg — Zweite Edition
+
+ARMEEGRÖSSE
+
+ZUSAMMENSETZUNG EINER ARMEE
+Alle Einheiten, Anführer und Charaktere derselben Seite in
+derselben Region bilden eine Armee.
+
+Einheiten verschiedener Nationen derselben Seite können
+in derselben Armee sein.
+
+Wenn eine Armee in eine Region mit einer Armee
+derselben Seite bewegt wird, werden die beiden Armeen am
+Ende der Aktion zu einer Armee verschmolzen.
+
+Ebenso kann eine Armee aufgeteilt werden, indem einige
+ihrer Figuren in eine angrenzende Region bewegt und
+andere zurückgelassen werden.
+
+ERLAUBTE ARMEEGRÖSSE
+In jeder Region können höchstens 10 Einheiten (aber
+beliebig viele Anführer und Charaktere) stehen.
+
+Wenn ein Spieler nach einer Aktion (z. B. Bewegung oder
+Rekrutierung) mehr als 10 eigene Einheiten in derselben
+Region hat, muss er alle überzähligen vom Spielplan
+nehmen.
+
+Die entfernten Einheiten kommen zurück zu den
+Verstärkungen.
+
+ARMEEFELDER
+
+Am linken Spielplanrand sind drei nummerierte
+Armeefelder eingezeichnet.
+
+Wenn die Plastikfiguren einer Armee zu viel Platz brauchen,
+um innerhalb der Regionsgrenzen zu stehen, kann der
+Spieler, der sie führt, einige oder alle Figuren der Armee
+auf ein leeres Armeefeld stellen und den Armeemarker
+
+mit derselben Nummer auf die Region legen. Die Figuren
+können jederzeit wieder vom Armeefeld auf die Region mit
+dem Armeemarker gestellt werden.
+
+Die Spieler müssen auch beim Verwenden der Armeefelder
+die erlaubte Armeegröße im Auge behalten. Die Figuren
+auf einem Armeefeld gelten in jeder Hinsicht als in der
+Region mit dem entsprechenden Armeemarker befindlich.
+
+Beispiel: Der Spieler der Freien Völker bewegt
+
+eine Armee aus 10 Regulären Gondor-Einheiten
+
+nach Lossarnach und merkt, dass sie zu viel Platz
+einnehmen. Das Armeefeld 3 ist leer. Der Spieler stellt
+8 Reguläre Gondor-Einheiten aus Lossarnach auf das
+Armeefeld. Dann legt er den Armeemarker 3 nach
+Lossarnach zu den verbleibenden zwei Figuren. Der
+Armeemarker kann jederzeit wieder durch die Figuren
+vom Armeefeld ersetzt werden.
+
+TRUPPEN REKRUTIEREN
+
+EINHEITEN UND ANFÜHRER REKRUTIEREN
+Zusätzliche Einheiten und Anführer kommen in Phase
+5 (Aktionen ausführen) ins Spiel, wenn ein Spieler
+einen Rekrutierungswürfel (Helmsymbol) als Aktion
+einsetzt oder wenn er eine Ereigniskarte spielt, mit der
+Einheiten rekrutiert werden können.
+
+Über einen Rekrutierungswürfel können nur solche
+Verstärkungen ins Spiel gebracht werden, deren Nation
+„Im Krieg“ ist.
+
+Über einen Rekrutierungswürfel kann ein Spieler die
+folgenden Figuren rekrutieren:
+
+— zwei Reguläre Einheiten, oder
+— zwei Anführer/Nazgül, oder
+
+— eine Reguläre Einheit und einen Anführer/Nazgül,
+oder
+
+— eine Elite-Einheit.
+
+Wenn ein Spieler Einheiten und/oder Anführer rekrutiert,
+nimmt er sie von seinen verfügbaren Verstärkungen und
+stellt sie in eine Stadt, ein Dorf oder eine Festung der
+Nation, zu der die Figur gehört.
+
+Wenn zwei Figuren rekrutiert werden, können sie
+unterschiedlichen Nationen angehören, solange beide
+Nationen „Im Krieg“ sind (siehe Seite 35) und jede Figur
+in eine Stadt, ein Dorf oder eine Festung ihrer Nation
+gestellt wird.
+
+Nazgül werden immer in Festungen Saurons rekrutiert.
+
+REKRUTIERUNGSBESCHRÄNKUNGEN
+
+— Wenn ein Spieler über einen Rekrutierungswürfel zwei
+Figuren rekrutiert (Einheiten und/oder Anführer),
+müssen diese immer in zwei unterschiedliche
+Siedlungen gestellt werden.
+
+— In Siedlungen, die der Gegner erobert hat (d.h.
+in denen gegnerische Einheiten stehen oder ein
+gegnerischer Eroberungsmarker liegt), können keine
+eigenen Figuren rekrutiert werden.
+
+— In Festungen, die vom Gegner belagert werden (siehe
+Seite 31-32), können Figuren nur über Ereigniskarten
+rekrutiert werden.
+
+— Es können nur so viele Figuren rekrutiert werden, wie
+im Spiel vorhanden sind. Wenn also alle Figuren eines
+Typs bereits im Spiel sind, können keine weiteren dieses
+Typs rekrutiert werden. Vernichtete Einheiten des
+Schattens oder vernichtete Nazgül werden wieder zu
+den Verstärkungen zurück gelegt (der Schatten-Spieler
+kann also fast unendlich rekrutieren). Alle Charaktere

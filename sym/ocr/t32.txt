@@ -1,0 +1,123 @@
+Endet eine Belagerung, werden alle überlebenden
+Einheiten des Verteidigers vom Festungsfeld zurück in die
+Region gestellt.
+
+BELAGERUNGSSCHLACHT
+
+Eine Armee in einer belagerten Festung kann nur von einer
+Armee in derselben Region angegriffen werden.
+
+Ein Kampf gegen eine belagerte Armee gilt als
+Belagerungsschlacht.
+
+In einer Belagerungsschlacht trifft der Angreifer nur mit
+gewürfelter „6“, der Verteidiger aber wie üblich mit „5“
+und „6“.
+
+Im Gegensatz zu normalen Kämpfen dauert eine
+Belagerungsschlacht nur eine Kampfrunde, außer der
+Angreifer ersetzt freiwillig eine seiner Elite-Einheiten
+durch eine Reguläre. Wenn er das tut, dauert die
+Belagerungsschlacht eine weitere Kampfrunde.
+
+Der Angreifer kann die Schlacht auf diese Weise beliebig
+fortsetzen, solange er vor jeder neuen Kampfrunde eine
+Elite-Einheit durch eine Reguläre ersetzt.
+
+Wenn eine Belagerungsschlacht endet und beide Seiten
+noch Einheiten haben, gilt die verteidigende Armee
+weiterhin als belagert.
+
+Einschränkungen
+— Eine belagerte Armee kann sich nie in eine
+angrenzende Region zurückziehen.
+
+— Eine belagernde Armee kann (nach den üblichen
+Bewegungsregeln) in eine angrenzende Region
+bewegt werden. Wenn dabei keine belagernde Einheit
+zurückbleibt, gilt die Festung nicht mehr als belagert.
+
+AUSFALL
+
+Eine belagerte Armee kann in Phase 5 (Aktionen
+ausführen) über einen Aktionswürfel die belagernde Armee
+angreifen.
+
+Ein solcher Angriff heißt Ausfall.
+
+Ein Ausfall ist eine Feldschlacht, die mindestens eine
+Kampfrunde dauert und in der die Vorteile einer
+Belagerungsschlacht nicht gelten.
+
+Eine Nachhut (siehe Eine angreifende Armee teilen auf Seite
+28) kann dabei in der Festung zurückgelassen werden.
+
+Für einen Ausfall gelten die normalen Kampfregeln (beide
+Seiten treffen bei „5“ oder mehr), aber wenn der Angreifer
+den Angriff abbricht, kehrt seine Armee in die Festung
+zurück.
+
+Die belagernde verteidigende Armee kann sich ganz normal
+in eine freie angrenzende Region zurückziehen.
+
+Wenn der Angreifer den Ausfall gewinnt, kann er seine
+Armee nicht aus der Region heraus bewegen.
+
+EINE BELAGERUNG AUFBRECHEN
+
+Eine Armee kann eine belagernde Armee in einer
+angrenzenden Region angreifen.
+
+Die Armee in der Festung nimmt an diesem Kampf nicht
+teil.
+
+Die angreifende Armee kann in die Region mit der Festung
+bewegt werden, wenn die belagernde Armee vernichtet
+wird oder sich zurückzieht.
+
+EINE BELAGERUNG VERSTÄRKEN
+
+Während eine Festung belagert wird, kann der belagernde
+Spieler weitere Truppen in die Region bewegen (denn die
+Region gilt für ihn als frei). Dies gilt als Bewegung, nicht
+als Angriff.
+
+EINE SIEDLUNG EROBERN
+
+Zu Beginn des Spiels gehören alle Siedlungen den
+Nationen, in deren Gebiet sie sich befinden.
+
+Eine Siedlung gilt als erobert, wenn:
+
+— eine gegnerische Armee in die Region mit der Stadt,
+dem Dorf oder der leeren Festung bewegt wird oder
+
+— die Armee, die eine Festung verteidigt, vollständig
+vernichtet wird und der Angreifer noch mindestens eine
+Einheit in der Region hat.
+
+Der Spieler, der die Siedlung erobert hat, legt einen seiner
+Eroberungsmarker in die Region, um anzuzeigen, dass er
+die Siedlung jetzt hält.
+
+In vom Gegner eroberten Siedlungen können keine
+eigenen Truppen rekrutiert werden. Sie können auch nicht
+für Bewegungen auf der Politikleiste genutzt werden.
+
+Eroberte Städte und Festungen geben dem Spieler
+Siegpunkte, die für den militärischen Sieg wichtig sind
+(siehe Seite 44). Für jede Stadt, die ein Spieler erobert,
+rückt er seinen Marker auf der Siegpunktleiste ein Feld vor,
+für jede Festung zwei Felder.
+
+Ein Spieler, dessen Gegner eine Siedlung zurückerobert,
+nimmt den Eroberungsmarker vom Brett und verliert den/
+die Siegpunkt(e), die ihm diese Siedlung brachte.
+
+Eroberungsmarker
+
+Eroberungsmarker
+der Freien Völker
+
+Eroberungsmarker
+des Schattens

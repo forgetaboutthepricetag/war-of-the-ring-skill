@@ -1,0 +1,124 @@
+Kapitel IX: Die Jagd nach dem Ring + 41
+
+Dann folgt der Jagdwurf: Dazu wirft der Schatten-Spieler
+so viele Kampfwürfel wie die Jagdstärke angibt. Jede
+gewürfelte „6“ ist ein Erfolg.
+
+Im Jagdwurf können höchstens 5 Würfel geworfen werden.
+Ist die Jagdstärke höher als 5, werden trotzdem nur 5
+Würfel geworfen.
+
+Modifikatoren für den Jagdwurf
+Je öfter sich die Gemeinschaft in einer Runde bewegt, desto
+leichter wird die Jagd.
+
+Pro Aktionswürfel der Freien Völker auf dem Jagdfeld
+(sie werden nach jeder Jagd dorthin gelegt, siehe
+Bewegung der Gemeinschaft auf Seite 37), wird +1 auf alle
+Würfel im Jagdwurf gerechnet.
+
+Erreicht ein Würfel damit die „6“, ist es ein Erfolg.
+
+Beispiel: Wenn sich die Gemeinschaft in einer Runde
+das erste Mal bewegt, muss der Schatten-Spieler eine
+„6“ würfeln, damit die Jagd erfolgreich ist. Wenn die
+Gemeinschaft sich aber schon zum zweiten Mal in einer
+Runde bewegt (nachdem der Spieler der Freien Völker
+die Gemeinschaft bereits über einen Aktionswürfel
+bewegt und ihn auf das Jagdfeld gelegt hat), muss der
+Schatten-Spieler nur noch eine „5“ oder „6“ würfeln.
+
+Hinweis: Eine gewürfelte „l“ ist unabhängig von
+den Modifikatoren immer ein Misserfolg.
+
+Jagd-Neuwurf
+Bewegungen durch Regionen mit Festungen oder Unter-
+tanen des Schattens sind für die Gemeinschaft gefährlich.
+
+Wenn die Ringträger sich während der Jagd in einer Region
+befinden, auf die eine der folgenden Aussagen zutrifft:
+
+— Inder Region ist eine Festung, die vom Schatten
+gehalten wird.
+
+— Inder Region steht mindestens eine Schatten-Einheit.
+— Inder Region ist mindestens ein Nazgül.
+
+Dann darf der Schatten-Spieler nach dem Jagdwurf pro
+zutreffender Aussage einen Würfel, der kein Erfolg war,
+neu werfen.
+
+Beispiel 1: Drei Schatten-Einheiten und zwei Nazgül
+stehen in der Region, in der auch die Ringträgerfigur
+steht. Der Schatten-Spieler darf also zwei Würfel erneut
+werfen (einen wegen der Einheiten und einen wegen
+der Nazgül).
+
+Beispiel 2: In der Region der Ringträgerfigur sind ein
+Nazgül, vier Schatten-Einheiten und eine Festung, die
+vom Schatten gehalten wird. Der Schatten-Spieler darf
+also 3 Würfel erneut werfen (alle drei Aussagen treffen
+zu).
+
+Für die Neuwürfe gelten dieselben Modifikatoren durch
+Aktionswürfel der Freien Völker auf dem Jagdfeld.
+
+AUSWIRKUNGEN DER JAGD, WENN DIE
+GEMEINSCHAFT ENTDECKT WIRD ODER
+SICH ZEIGT
+
+Wenn der Spieler der Freien Völker entscheidet,
+dass die Gemeinschaft sich zeigt, muss er unter
+Umständen ein Jagdplättchen ziehen. Ein
+„Entdeckt“-Symbol auf dem gezogenen Plättchen
+wird dabei ignoriert, wenn die Gemeinschaft sich in
+einer Festung oder Stadt der Freien Völker zeigt.
+
+Wenn die Gemeinschaft entdeckt wird und
+
+der Spieler der Freien Völker aufgrund von
+Schatten-Festungen oder anderen Ereignissen
+oder Fähigkeiten mehrere Jagdplättchen ziehen
+muss, wird jedes gezogene Plättchen komplett
+abgehandelt, bevor das nächste angewendet wird.
+Zuerst wird immer das Plättchen abgehandelt, durch
+das die Gemeinschaft entdeckt wurde, danach die
+Plättchen, die wegen Ereignissen und Fähigkeiten
+gezogen wurden, und zum Schluss das Plättchen,
+das wegen einer Schatten-Festung gezogen wurde.
+
+Beispiel: Die Gemeinschaft wird durch ein
+Jagdplättchen in Moria entdeckt, während
+die Karte „Balrog von Moria“ im Spiel ist.
+Der Schatten-Spieler setzt die Balrog-Karte
+ein. Insgesamt wurden also drei Jagdplättchen
+gezogen (1 für die Jagd, 1 für den Balrog
+und 1 für die Schatten-Festung). Zuerst
+
+wird das Plättchen abgehandelt, durch das
+die Gemeinschaft entdeckt wurde, dann das
+Plättchen, das wegen des Balrogs gezogen wurde,
+und schließlich das Plättchen, das wegen der
+Schatten-Festung gezogen wurde.
+
+JAGDSCHADEN BESTIMMEN
+
+Wenn der Schatten-Spieler mindestens einen Erfolg (beim
+Jagdwurf oder -Neuwurf) würfelt, ist die Jagd erfolgreich,
+und der Schatten-Spieler zieht ein Plättchen aus dem
+Jagdvorrat.
+
+— Wenn es ein Plättchen mit Zahl ist, gibt die Zahl den
+Jagdschaden an, den die Gemeinschaft hinnehmen
+muss.
+
+— Wenn das Plättchen ein Auge zeigt, entspricht der
+Jagdschaden der Zahl der im Jagdwurf (inkl. -Neuwurf)
+gewürfelten Erfolge. (Wenn ein solches Plättchen
+aufgrund einer Ereigniskarte gezogen wird oder, weil
+die Gemeinschaft eine Region mit Schatten-Festung
+betritt oder verlässt, hat das Auge den Wert 0).
+
+— Wenn das Plättchen das „Entdeckt“-Symbol zeigt,
+wird die Gemeinschaft entdeckt, nachdem alle anderen
+Auswirkungen abgehandelt wurden.
