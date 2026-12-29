@@ -32,8 +32,8 @@ class Ctx:
     def key(s): return f"{s.side}{s.players}{s.role or ''}"
 
 NATIONEN = {("F", None): ["Zwerge","Elben","Gondor","Der Norden","Rohan"], ("F","Gondor"): ["Gondor","Elben"],
-            ("F","Rohan"): ["Rohan","Der Norden","Zwerge"], ("S", None): ["Sauron","Isengart","Südländer & Östlinge"],
-            ("S","Hexenkoenig"): ["Sauron"], ("S","Saruman"): ["Isengart","Südländer & Östlinge"]}
+            ("F","Rohan"): ["Rohan","Der Norden","Zwerge"], ("S", None): ["Sauron","Isengart","Südländer & Ostlinge"],
+            ("S","Hexenkoenig"): ["Sauron"], ("S","Saruman"): ["Isengart","Südländer & Ostlinge"]}
 BORDER = [("Normale Grenze (weiße Linie/Fluss)", None), ("Dicke schwarze Linie", "X:schwarz"), ("Meer oder See", "X:meer")]
 
 def build(c):
