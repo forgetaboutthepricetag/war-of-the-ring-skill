@@ -1,0 +1,133 @@
+26 • La Guerra dell’Anello — Seconda Edizione
+
+ESERCITI ED AMMASSAMENTO
+
+RECLUTARE TRUPPE
+
+COMPOSIZIONE DEGLI ESERCITI
+
+RECLUTARE NUOVE UNITÀ E COMANDANTI
+
+Tutte le unità dell’Esercito amiche, i propri Comandanti,
+e i Personaggi presenti in una singola regione formano un
+Esercito.
+Un Esercito può essere composto da più unità appartenenti a
+diverse Nazioni e che combattono dalla stessa parte.
+Se un Esercito in movimento entra in una regione occupata da
+un altro Esercito amico, i due Eserciti, alla fine dell’azione, si
+raggruppano in un unico Esercito.
+Similmente, un Esercito può essere diviso semplicemente
+muovendo parte delle sue unità in una regione adiacente, e
+lasciando le rimanenti nella regione d’origine.
+
+LIMITE D’AMMASSAMENTO
+
+Una singola regione può contenere un massimo di 10 unità
+dell’Esercito.
+Se, alla fine di un’azione (per esempio, dopo aver mosso o
+mobilitato delle truppe), più di 10 unità si trovano nella stessa
+regione, le unità in eccesso devono essere rimosse dal gioco da
+colui che le controlla.
+Le unità rimosse in questo modo possono sempre entrare
+nuovamente in gioco più tardi in qualità di rinforzi.
+
+RIQUADRI ESERCITO
+
+Sul lato sinistro del tabellone si trovano 3 Riquadri Esercito
+numerati.
+Se le dimensioni e la quantità di miniature non consentono
+di posizionarle tutte dentro una singola regione, il giocatore
+che le controlla può spostarle, tutte o in parte, dalla regione
+occupata a un Riquadro Esercito libero; per identificare la
+regione da cui è stato spostato l’Esercito, il giocatore deve
+porre su questa il segnalino Esercito numerato corrispondente
+al Riquadro Esercito occupato. Le miniature possono essere
+spostate dal Riquadro Esercito sul tabellone in ogni momento.
+Quando i giocatori ricorrono a un Riquadro Esercito devono
+stare attenti a non eccedere il limite di ammassamento. Ai fini
+del gioco, le miniature presenti nel riquadro sono considerate
+come se fossero posizionate sulla regione contenente il relativo
+segnalino Esercito.
+Esempio: il giocatore dei Popoli Liberi muove un
+Esercito composto di 10 unità Gondoriane regolari
+nel Lossarnach e scopre che le sue miniature occupano
+troppo spazio. Il Riquadro Esercito 3 è libero, per
+cui il giocatore rimuove 8 delle sue miniature
+di Gondoriani regolari e le mette nel Riquadro
+Esercito. Piazza poi il segnalino Esercito numero 3
+nel Lossarnach, contenente le restanti 2 miniature.
+Quando poi sarà nuovamente possibile, il segnalino
+sarà rimpiazzato dalle miniature.
+
+Le unità dell’Esercito e i Comandanti aggiuntivi entrano
+in gioco durante la fase di Risoluzione delle Azioni usando
+come azione un risultato Mobilitazione di un Dado Azione
+(icona dell’Elmo), o giocando una Carta Evento che
+permetta di reclutare nuove unità.
+Quando si usa un Dado Azione con risultato Mobilitazione
+per portare dei rinforzi sul tabellone, le nuove unità devono
+appartenere a una Nazione “In Guerra” (vedi più avanti).
+Usando un singolo risultato Mobilitazione di un Dado Azione,
+un giocatore può mettere in gioco, a scelta, le seguenti
+miniature:
+—
+
+2 unità Regolari, oppure
+
+—
+
+2 Comandanti/Nazgûl, oppure
+
+—
+
+1 unità Regolare e 1 Comandante/Nazgûl, oppure
+
+—
+
+1 unità Elite.
+
+Tutte le unità e i Comandanti così reclutati dal giocatore sono
+presi dai suoi rinforzi e possono essere piazzati solo in Città,
+Cittadelle e Fortezze della Nazione a cui appartengono.
+Due unità regolari o Comandanti, o una combinazione delle
+due, messe in gioco usando un risultato Mobilitazione di un
+Dado Azione possono appartenere a due diverse Nazioni, ma
+entrambe le Nazioni di cui sopra devono risultare “In Guerra”
+(vedi pag. 35), ed ogni miniatura deve essere posta in una
+Città, Cittadella o Fortezza della Nazione a cui appartiene.
+I Nazgûl sono sempre reclutati nelle Fortezze della Nazione di
+Sauron.
+
+LIMITAZIONI AL RECLUTAMENTO
+—
+
+Due miniature (unità e/o Comandanti) che vengono
+reclutate usando un risultato Mobilitazione di un Dado
+Azione devono essere sempre piazzate in diversi
+Insediamenti.
+
+—
+
+Non potete reclutare truppe in un Insediamento
+catturato dal nemico (cioè al momento occupato da
+unità nemiche oppure ospitante un segnalino Controllo
+Insediamento nemico).
+
+—
+
+Non potete reclutare truppe in una Fortezza assediata
+dal nemico (vedi pag. 31-32), se non utilizzando una
+particolare Carta Evento.
+
+—
+
+I Rinforzi sono limitati dalle miniature disponibili.
+Quindi, se tutte le unità di un certo tipo sono in gioco,
+non potranno essere reclutate altre unità di quel tipo.
+Le unità dell’Ombra e i Nazgûl rimosse come
+perdite ritornano tra i rinforzi disponibili e possono
+quindi essere reclutati all’infinito. Tutti i Personaggi
+(inclusi i Servi dell’Ombra), le unità dei Popoli
+Liberi e i Comandanti, quando eliminati sono
+
+

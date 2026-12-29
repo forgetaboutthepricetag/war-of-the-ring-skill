@@ -1,0 +1,116 @@
+42 • La Guerra dell’Anello — Seconda Edizione
+
+1)
+
+Il giocatore dei Popoli Liberi può usare una Carta
+Evento “Mettila in Gioco sul Tavolo” pertinente per
+ridurre o annullare il danno della Caccia.
+
+2)
+
+Dopo, il giocatore dei Popoli Liberi può usare l’abilità
+speciale della Guida. Se dopo queste azioni il Danno
+della Caccia è ancora pari o superiore a 1, il giocatore
+dei Popoli Liberi può decidere di ridurlo subendo
+una perdita (vedi a seguire), cioè sacrificando un
+Compagno (perdendo un Compagno a causa dei
+pericoli in cui la Compagnia si imbatte, o per un
+combattimento tra la Compagnia e i Servi dell’Ombra).
+
+3)
+
+Qualsiasi rimanente Danno della Caccia deve essere
+inflitto utilizzando l’Anello (vedi a seguire), il che
+aumenterà la Corruzione dei Portatori dell’Anello.
+
+4)
+
+Se la Caccia rivela la Compagnia, la Compagnia è Rivelata
+(alcune volte, rivelare la Compagnia può costringere
+a pescare un’ulteriore tessera, vedi Effetti della Caccia
+quando si Dichiara o si Rivela la Compagnia).
+Nota: se in un qualsiasi momento durante la
+risoluzione della Caccia viene nominata una
+nuova Guida (per esempio, ciò accade quando
+ricorrete all’abilità di Guida di Meriadoc/
+Peregrino oppure nel caso in cui la Guida sia
+stata eliminata), potete usare immediatamente
+l’abilità della nuova Guida (se possibile).
+
+Subire una Perdita
+
+Se il giocatore dei Popoli Liberi subisce una perdita, deve
+eliminare un Compagno.
+Il giocatore dei Popoli Liberi può decidere se perdere la
+Guida oppure un altro Compagno scelto casualmente (diverso
+dai Portatori dell’Anello). Se il giocatore dei Popoli Liberi
+decide di subire una perdita, il giocatore dell’Ombra sceglie
+casualmente un Segnalino Compagno (posto a faccia in giù)
+dal Riquadro della Compagnia. Il Compagno così pescato
+viene definitivamente eliminato dal gioco.
+
+TENERE TRACCIA DELLA CORRUZIONE
+
+Segnalino Corruzione
+
+La posizione del Segnalino Corruzione sul Cammino
+della Compagnia serve a prendere nota della Corruzione
+dei Portatori dell’Anello.
+
+Se il Danno della Caccia è superiore al Livello del Compagno
+eliminato (sia esso alla Guida o meno), qualsiasi danno in
+eccesso deve essere subito dai Portatori dell’Anello sotto forma
+di punti Corruzione (vedi a seguire).
+Se il Danno della Caccia è inferiore al Livello del Compagno,
+questo è comunque eliminato (non è possibile “ferire” i Compagni).
+
+Usare l’Anello
+
+Quando il giocatore dei Popoli Liberi usa l’Anello, fa avanzare
+il Segnalino Corruzione sul Cammino della Compagnia di un
+numero di spazi pari al Danno della Caccia.
+Esempio: durante il quarto round di gioco, i Portatori
+dell’Anello si trovano nella regione Via dei Goblin
+e il giocatore dei Popoli Liberi sposta il Segnalino
+Avanzamento della Compagnia dallo spazio “1” allo
+spazio “2” del Cammino della Compagnia.
+Ci sono 3 Dadi dell’Ombra nel Riquadro della Caccia
+e 1 Dado dei Popoli Liberi, poiché questa è la seconda
+volta che la Compagnia si è mossa nel turno.
+Il giocatore dell’Ombra tira 3 Dadi da
+Combattimento: deve ottenere almeno un “5” o un
+“6” per riuscire nella Caccia. Ottiene un “2”, un
+“5” e un “6”: un totale di due successi (il giocatore
+dell’Ombra ha bisogno di un solo successo per riuscire
+nella Caccia). Poi pesca a caso 1 tessera dalla Riserva
+della Caccia: un “3” e nessuna icona Rivelazione. Ora
+bisogna risolvere il Danno della Caccia.
+Non ci sono carte o abilità dei Personaggi che possono
+essere usate, e il giocatore dei Popoli Liberi decide
+di subire una perdita. Grampasso sta guidando la
+Compagnia; il giocatore non vuole che muoia la sua
+Guida, così decide di far pescare un Personaggio a
+caso. Tutti i Segnalini Compagno vengono mischiati e
+uno fra loro viene scelto: Gimli. Il valoroso nano muore
+in battaglia contro i Servi dell’Ombra. Poiché Gimli
+è di Livello 2, e il Danno della Caccia è pari a 3, il
+punto di Danno della Caccia rimasto si aggiunge ai
+punti Corruzione dei Portatori dell’Anello.
+Siccome la tessera non riporta un’icona Rivelazione,
+il Segnalino Avanzamento della Compagnia mostra
+ancora il lato Nascosto.
+
+L’UNICO ANELLO E IL VIAGGIO
+VERSO MONTE FATO
+Sebbene cerchi disperatamente l’Unico Anello, l’Oscuro Signore
+non può neanche lontanamente immaginare che qualcuno sia in
+viaggio per riportare il Tesoro a Mordor. Di conseguenza, per
+ritrovarlo non scruterà le terre entro i confini del suo Regno.
+In La Guerra dell’Anello ciò che accadrà dal momento in cui
+l’Unico Anello valica i confini di Mordor è in buona parte
+fuori dal controllo dei giocatori. La vera lotta è ora tra la
+Volontà dell’Anello, che cerca di tornare dal suo Padrone, e la
+determinazione dei Portatori dell’Anello nel perseguire il loro
+scopo fino alla fine.
+
+

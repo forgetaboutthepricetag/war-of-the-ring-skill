@@ -1,0 +1,128 @@
+30 • La Guerra dell’Anello — Seconda Edizione
+
+il Round di Combattimento in corso. Non è possibile
+rinunciare al Comando garantito da una miniatura se,
+per qualsiasi ragione, quello stesso valore di Comando è
+stato annullato.
+Tiri d'Attacco delle Carte Combattimento
+Alcune Carte Combattimento permettono di portare un
+attacco aggiuntivo, prima del Tiro Combattimento (punto 2)
+o dopo aver rimosso le perdite (punto 4). Se non altrimenti
+specificato, questi attacchi hanno la stessa probabilità di
+infliggere un colpo di un normale Tiro Combattimento. Si
+risolvono con le sue medesime modalità (vedi a seguire), ma
+con 3 importanti eccezioni:
+—
+
+Non vi si può mai applicare un Tiro Comando.
+
+—
+
+Non si applica un eventuale modificatore al Tiro
+Combattimento concesso dalla Carta Combattimento
+del giocatore avversario.
+
+—
+
+Qualsiasi perdita viene immediatamente rimossa, e
+non viene influenzata da eventuali effetti di una Carta
+Combattimento dell’avversario.
+
+Lanciare i Dadi per il Tiro Combattimento
+
+In questa fase ogni giocatore tira un numero di Dadi
+Combattimento pari alla Potenza del loro rispettivo
+Esercito (fino ad un massimo di 5 dadi per Esercito).
+
+Il modificatore è aggiunto al risultato di ciascun dado tirato,
+dopodiché il risultato così modificato è confrontato con il
+numero necessario a colpire. Più modificatori possono essere
+cumulati: il totale sarà quindi pari alla loro somma.
+Esempio: se si aggiunge 1 ai dadi del Tiro
+Combattimento, il dado colpirà con un risultato di
+“4”, “5”, “6” invece che solo con “5” o “6”.
+Gli effetti delle Carte Combattimento possono permettere
+al giocatore di modificare il Tiro Combattimento, il Tiro
+Comando, oppure entrambi.
+Nota: un risultato di “1” è sempre un tiro
+mancato, mentre un “6” colpisce sempre,
+indipendentemente da qualsiasi altro
+modificatore.
+
+Rimuovere le Perdite
+
+Dopo che entrambi i giocatori hanno completato il Tiro
+Combattimento e il Tiro Comando, devono rimuovere le
+unità perse.
+Il numero di colpi messi a segno dall’avversario determina il
+numero di perdite che l’Esercito del giocatore deve subire.
+L’attaccante decide per primo come rimuovere le sue unità. Le
+perdite sono determinate come segue:
+
+Ogni dado colpisce con un risultato di “5” o “6”. Gli effetti
+di Carte Combattimento, Fortezze, Cittadelle e Fortificazioni
+possono aumentare o diminuire il numero richiesto per
+colpire.
+
+Per ogni colpo subito da un avversario si deve:
+
+Lanciare i Dadi per il Tiro Comando
+
+Per ogni due colpi subiti, il giocatore può compiere due volte
+una delle scelte appena elencate oppure, più semplicemente,
+rimuovere 1 unità Elite.
+
+Dopo il Tiro Combattimento entrambi i giocatori possono
+ritirare un numero di dadi, tra quelli che non hanno colpito,
+pari al loro Comando (fino ad un massimo di 5).
+Il risultato richiesto per colpire con un Tiro Comando è lo
+stesso richiesto dal Tiro Combattimento (a meno che non
+venga modificato dall’effetto di una Carta Combattimento).
+Esempio: un giocatore ha 5 unità dell’Esercito e
+3 Comandanti coinvolti in una battaglia. Il suo
+Esercito, quindi, ha una Potenza pari a 5 e un
+Comando pari a 3. Lancia 5 dadi per il suo Tiro
+Combattimento ed ottiene “1”, “3”, “5”, “5”, “6” (tre
+colpi a segno). Solo due dadi mancano il colpo, per
+cui, disponendo di un punteggio di 3 in Comando,
+li riprende e li ritira. Questa volta uno dei due dadi
+colpisce (con un risultato “6”), portando quindi il
+totale dei colpi inflitti a 4.
+
+Modificatori al Tiro
+
+I Tiri Combattimento e i Tiri Comando possono essere
+modificati da carte o da abilità speciali. I modificatori ai tiri
+sono indicati da espressioni come “aggiungi 1”, “aggiungi 2”,
+ecc.
+
+—
+
+Rimuovere 1 unità Regolare, oppure
+
+—
+
+Rimpiazzare 1 unità Elite con 1 unità Regolare.
+
+Esempio: un giocatore ha subito 2 colpi. Può
+rimuovere 2 unità regolari, oppure rimpiazzare 2
+unità Elite con 2 unità Regolari, oppure rimuovere 1
+unità Elite.
+Quando un’unità Elite è rimpiazzata da una Regolare, l’unità
+Regolare può essere presa dalle precedenti perdite (se ce ne
+sono state). Altrimenti, se può, il giocatore deve prendere il
+rimpiazzo dai rinforzi a sua disposizione. Ogni unità Elite
+così rimpiazzata dal giocatore dei Popoli Liberi è posta tra le
+perdite. Se non sono disponibili unità Regolari né tra le perdite
+né tra i rinforzi, l’unità Elite viene direttamente eliminata senza
+ulteriori effetti.
+Perdite dei Popoli Liberi e dell'Ombra
+Come detto precedentemente, le perdite delle unità dei Popoli
+Liberi sono messe da parte e sono considerate fuori dal gioco.
+È quindi importante che le perdite dei Popoli Liberi non
+vengano confuse con i relativi rinforzi.
+Il giocatore dell’Ombra, invece, non ha questo problema, dato
+che le sue unità non sono mai messe fuori gioco. Le perdite
+dell’Ombra vanno quindi riposte fra i rinforzi.
+
+

@@ -7,7 +7,7 @@ def walk(c, labels, start="MENU"):
         n=N[cur]; m=[x for x in n['opts'] if x['l']==l]
         assert m, f"{c.key}: Label '{l}' nicht in {cur}: {[x['l'] for x in n['opts']]}"
         cur=m[0]['to']; trail.append(cur)
-        if m[0]['note']: notes.append(m[0]['note']['t'][:40])
+        if m[0]['note']: notes.append((m[0]['note'][0] if isinstance(m[0]['note'],list) else m[0]['note'])['t'][:40])
     return (cur, notes)
 F2=catalog.Ctx("F",2); S2=catalog.Ctx("S",2); F3=catalog.Ctx("F",3); F4G=catalog.Ctx("F",4,"Gondor"); S4S=catalog.Ctx("S",4,"Saruman"); S4H=catalog.Ctx("S",4,"Hexenkoenig"); S3H=catalog.Ctx("S",3,"Hexenkoenig")
 A=["Aktionswürfel einsetzen"]

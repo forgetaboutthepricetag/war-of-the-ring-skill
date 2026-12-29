@@ -1,0 +1,134 @@
+24 • La Guerra dell’Anello — Seconda Edizione
+
+C A P I TO L O V I :
+
+ESERCITI E
+B AT TA G L I E
+
+Ad ogni modo, un gruppo di Compagni nella stessa regione
+può essere mosso verso una comune destinazione per una
+distanza pari o inferiore al più alto Livello nel gruppo.
+Il giocatore dei Popoli Liberi può creare in una stessa regione
+più di un gruppo di Compagni, i quali possono poi muoversi
+autonomamente verso diverse destinazioni.
+Quando i Compagni si muovono seguono le seguenti regole:
+
+L
+
+e immense orde dell’Oscuro Signore e i tenaci difensori
+dell’Ovest giocano un ruolo centrale ne La Guerra
+dell’Anello, la loro mobilitazione e il loro impiego sono
+di cruciale importanza. Dalle loro posizioni di partenza
+(descritte nella sezione Preparazione del Gioco), entrambi i
+giocatori ingrosseranno le fila dei loro Eserciti e partiranno
+per la battaglia seguendo le regole di queste pagine.
+
+PERSONAGGI
+
+—
+
+Non sono influenzati dagli Eserciti del nemico. Quando
+si muovono da soli o con altri Compagni, possono
+entrare o uscire da una regione che contiene unità
+dell’Ombra, ma devono fermarsi non appena entrano in
+una regione con una Fortezza controllata dal giocatore
+dell’Ombra.
+
+—
+
+Non possono mai lasciare o entrare in una regione con
+una Fortezza amica assediata da un Esercito nemico (se
+non tramite l’effetto di talune Carte Evento).
+
+—
+
+Non possono attraversare terreni impervi (questi sono
+delimitati sulla mappa da confini neri).
+
+GIOCARE I PERSONAGGI DEI POPOLI LIBERI
+—
+
+—
+
+I Compagni entrano in gioco quando vengono separati
+dalla Compagnia (vedi Separare i Compagni dalla
+Compagnia, pag. 39);
+Gandalf il Bianco e Aragorn – Erede di Isildur,
+entrano in gioco usando un dado con risultato Volere
+dell’Ovest. Riferitevi alle regole descritte nella loro
+Carta Personaggio.
+
+GIOCARE I PERSONAGGI DELL’OMBRA
+
+I personaggi dell’Ombra (i Servi) entrano in gioco con un
+Dado Mobilitazione. Questo uso del dado Mobilitazione non
+segue le normali regole per il reclutamento, ma segue quelle
+descritte sulla Carta Personaggio di ogni Servo.
+
+MUOVERE I PERSONAGGI
+
+I personaggi possono essere mossi sul tabellone durante la
+fase di Risoluzione delle Azioni usando un Dado Azione
+con risultato Personaggio (rappresentato dall’icona della
+Spada), oppure giocando una Carta Evento che consenta il
+movimento dei Personaggi.
+Un risultato “Personaggio” di un Dado Azione può essere usato:
+—
+
+Per muovere tutti i Compagni che non sono nella
+Compagnia (solo il giocatore dei Popoli Liberi).
+
+—
+
+Per muovere tutti i Nazgûl e i Servi (solo il giocatore
+dell’Ombra).
+Nota: un Personaggio di Livello 0 non può
+muoversi, anche se assegnato ad un Esercito.
+
+Muovere i Compagni
+
+Quando il giocatore dei Popoli Liberi usa un Dado Azione
+con risultato Personaggio per muovere i suoi Personaggi, tutti
+i Compagni sulla mappa possono muoversi di un numero di
+regioni pari o inferiore al loro Livello (vedi più avanti).
+
+Muovere i Nazgûl e i Servi
+
+Quando il giocatore dell’Ombra usa un Dado Azione
+con risultato Personaggio per muovere i suoi Personaggi,
+ciascun Nazgûl (incluso il Re Stregone) può essere mosso,
+con una singola mossa, in qualsiasi regione del tabellone. In
+questo modo, usando un singolo Dado Azione con risultato
+Personaggio, possono essere mossi uno, alcuni, o tutti i Nazgûl.
+L’unica restrizione imposta al movimento di un Nazgûl è quella
+di non poterlo spostare in una regione comprendente una
+Fortezza controllata dal giocatore dei Popoli Liberi, a meno che
+questa non sia a sua volta assediata da un Esercito dell’Ombra.
+Notare che ne La Guerra dell’Anello, ai fini delle regole del
+gioco, il Re Stregone è considerato un Nazgûl (anche in
+riguardo a tutti i riferimenti ai “Nazgûl” presenti sulle Carte
+Evento, a meno che non venga esplicitamente indicato nella
+descrizione della carta, facendo riferimento al suo nome o al
+termine “Servo”).
+La Bocca di Sauron e Saruman non possiedono le illimitate
+capacità di movimento dei Nazgûl, inoltre sono soggetti alle
+seguenti regole:
+—
+
+Saruman non può mai lasciare la regione di Orthanc.
+
+—
+
+La Bocca di Sauron può muoversi di 3 regioni se si
+muove da solo, ovvero non a capo di un Esercito.
+Come per i Compagni, non può attraversare territori
+impervi, ignora gli Eserciti nemici e non può lasciare
+o entrare in una regione che ospiti una Fortezza amica
+assediata da un Esercito nemico.
+
+Come per i Nazgûl, anche qualsiasi Servo senza un Esercito
+non può essere mosso in una Fortezza controllata dai Popoli
+Liberi, a meno che questa non sia a sua volta assediata da un
+Esercito dell’Ombra.
+
+

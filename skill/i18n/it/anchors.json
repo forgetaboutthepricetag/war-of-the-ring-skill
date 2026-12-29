@@ -1,0 +1,826 @@
+{
+"8|Anführer können nicht alleine bewegt werden": {
+"p": 8,
+"a": "I Comandanti non possono muoversi da soli e devono sempre far parte di un Esercito amico."
+},
+"8|wird seine Figur sofort vom Brett genommen": {
+"p": 8,
+"a": "Se, in un qualsiasi momento, un Comandante si ritrova sulla mappa privo di Esercito, deve essere immediatament"
+},
+"10|Eine Region gilt für einen Spieler als": {
+"p": 10,
+"a": "Una regione è libera per un giocatore quando questa non ospita un Esercito nemico e/o un Insediamento controll"
+},
+"10|Seen und Meere sind keine Regionen und können nicht betreten oder passiert werden.": {
+"p": 10,
+"a": "Questi sono mari o laghi;"
+},
+"10|ist eine unpassierbare Grenze, die nicht überschritten werden kann": {
+"p": 10,
+"a": "Una spessa linea nera rappresenta un confine in corrispondenza di una catena montuosa, non può mai essere oltr"
+},
+"18|Dann legt der Schatten-Spieler sofort alle": {
+"p": 18,
+"a": "Quindi il giocatore dell’Ombra pone immediatamente tutti i dadi che mostrano il risultato “Occhio” nel Riquadr"
+},
+"18|Der Schatten-Spieler beginnt das Spiel mit 7 Würfeln": {
+"p": 18,
+"a": "Il giocatore dell’Ombra comincia il gioco con 7 dadi nella sua riserva, ma può guadagnare dadi aggiuntivi più "
+},
+"18|Der Schatten-Spieler kann jetzt Aktionswürfel auf das": {
+"p": 18,
+"a": "Il giocatore dell’Ombra può ora piazzare dei Dadi Azione nel Riquadro della Caccia posto sul tabellone."
+},
+"18|Der Spieler der Freien Völker führt die erste Aktion aus": {
+"p": 19,
+"a": "A partire dai Popoli Liberi, i giocatori alternano lo svolgersi delle azioni scegliendo uno dei loro Dadi Azio"
+},
+"18|Er muss mindestens 1 Aktionswürfel": {
+"p": 18,
+"a": "Il giocatore dell’Ombra deve piazzare almeno 1 Dado Azione se il giocatore dei Popoli Liberi ha ripreso almeno"
+},
+"18|Hier prüfen die Spieler, ob einer der beiden einen": {
+"p": 18,
+"a": "In questa fase i giocatori devono verificare se qualcuno fra loro sia riuscito a soddisfare le Condizioni di V"
+},
+"18|Jeder Spieler legt die Würfel bereit": {
+"p": 18,
+"a": "Ogni giocatore recupera i Dadi Azione che ha usato nel turno"
+},
+"18|Jeder Spieler wirft seine Aktionswürfel": {
+"p": 18,
+"a": "I giocatori tirano i loro Dadi Azione (eccetto quelli posti nel Riquadro della Caccia)."
+},
+"18|auch den Ratgeber der Gemeinschaft austauschen": {
+"p": 18,
+"a": "Inoltre in questa fase il giocatore dei Popoli Liberi può cambiare la Guida della Compagnia."
+},
+"18|taucht nur in Kombination mit dem": {
+"p": 18,
+"a": "i Dadi Azione dei Popoli Liberi hanno due facce in cui appare l’azione “Personaggio”, mentre l’azione “Esercit"
+},
+"19|Die Aktionswürfel der Freien Völker haben auf zwei Seiten": {
+"p": 19,
+"a": "i Dadi Azione dei Popoli Liberi hanno due facce in cui appare l’azione “Personaggio”."
+},
+"19|Ein Spieler, der weniger unbenutzte Aktionswürfel hat als": {
+"p": 19,
+"a": "Se un giocatore, rispetto al suo avversario, ha meno Dadi Azione inutilizzati (solitamente è il giocatore dei "
+},
+"19|Ein Spieler, der weniger unbenutzte Aktionswürfel hat als sein Gegner": {
+"p": 19,
+"a": "Se un giocatore, rispetto al suo avversario, ha meno Dadi Azione inutilizzati (solitamente è il giocatore dei "
+},
+"19|Er kann höchstens so viele Aktionswürfel der": {
+"p": 19,
+"a": "Il massimo numero di dadi che può piazzare nel Riquadro della Caccia è invece pari al numero di Compagni prese"
+},
+"19|Er kann höchstens so viele Aktionswürfel der Jagd": {
+"p": 19,
+"a": "Il massimo numero di dadi che può piazzare nel Riquadro della Caccia è invece pari al numero di Compagni prese"
+},
+"19|darf passen anstatt eine Aktion auszuführen": {
+"p": 19,
+"a": "Se un giocatore, rispetto al suo avversario, ha meno Dadi Azione inutilizzati (solitamente è il giocatore dei "
+},
+"19|legt er den entsprechenden Aktionswürfel für die nächste Runde": {
+"p": 19,
+"a": "Quando una azione è stata completata, il dado corrispondente si dice “usato” e viene messo da parte fino al pr"
+},
+"20|Den Gemeinschaftsmarker ein Feld auf der": {
+"p": 20,
+"a": "Muovi il segnalino Avanzamento Compagnia una casella in avanti sul Cammino della Compagnia."
+},
+"20|Saurons Mund (sofern im": {
+"p": 20,
+"a": "Muovi la Bocca di Sauron (se in gioco) fino ad un massimo di 3 regioni"
+},
+"20|eigenen Siedlung einer freien Region": {
+"p": 20,
+"a": "1 unità Elite in un qualsiasi Insediamento amico, purché libero, oppure"
+},
+"21|Alle Würfel, die nach dem Wurf das Symbol": {
+"p": 21,
+"a": "OCCHIO DI SAURON Tutti i dadi che mostrano l’Occhio devono essere piazzati nel Riquadro della Caccia."
+},
+"21|Danach führt er ganz normal eine Aktion aus": {
+"p": 21,
+"a": "Ciò non conta come un’azione, per cui può scegliere una azione come di norma"
+},
+"21|Der Schatten-Spieler darf einen Würfel auch auf das": {
+"p": 21,
+"a": "Il giocatore dell’Ombra può usare un Anello Elfico per modificare il risultato di un dado in un risultato “Occ"
+},
+"21|Der Spieler der Freien Völker darf einen Würfel nicht auf das Symbol „Wille des Westens“ drehen.": {
+"p": 21,
+"a": "Il giocatore dei Popoli Liberi non può usare un Anello Elfico per cambiare il risultato di un Dado Azione in u"
+},
+"21|Die Marker liegen so lange (mit der „Ring“-Seite nach oben)": {
+"p": 21,
+"a": "Quando il Giocatore dei Popoli Liberi usa un Anello Elfico, mette a faccia in giù il segnalino in modo che si "
+},
+"21|Dies gilt nicht als Aktion": {
+"p": 21,
+"a": "Ciò non conta come un’azione, per cui può scegliere una azione come di norma."
+},
+"21|Eine Ereigniskarte von": {
+"p": 21,
+"a": "Pescare una Carta Evento."
+},
+"21|Eine beliebige Aktion ausführen, die unter": {
+"p": 21,
+"a": "MOBILITAZIONE/ ESERCITO Scegli una tra le azioni possibili elencate alle voci “Mobilitazione” e “Esercito”."
+},
+"21|Er darf jedoch nicht einen Aktionswürfel, der bereits ein „Auge“ zeigt": {
+"p": 21,
+"a": "Tuttavia, non può fare il contrario, cioè usare un Anello Elfico per modificare il risultato di un Dado Azione"
+},
+"21|Man darf auch eine Aktion verfallen lassen": {
+"p": 21,
+"a": "Un giocatore può sempre scegliere di saltare un’azione e scartare uno dei suoi Dadi Azione senza sfruttarne gl"
+},
+"21|Pro Runde darf jeder Spieler höchstens einen Elbenring": {
+"p": 21,
+"a": "Un giocatore può utilizzare un solo Anello Elfico durante il corso di un singolo turno."
+},
+"21|Pro Runde darf jeder Spieler höchstens einen Elbenring einsetzen.": {
+"p": 21,
+"a": "Un giocatore può utilizzare un solo Anello Elfico durante il corso di un singolo turno."
+},
+"21|darf der Gegner seine verbleibenden unbenutzten Aktions": {
+"p": 21,
+"a": "Se un giocatore termina le azioni a sua disposizione prima dell’altro, l’avversario può intraprendere le sue r"
+},
+"21|dreht er einen der Marker": {
+"p": 21,
+"a": "Quando il Giocatore dei Popoli Liberi usa un Anello Elfico, mette a faccia in giù il segnalino in modo che si "
+},
+"21|gemäß den Regeln auf": {
+"p": 21,
+"a": "Il risultato “Volere dell’Ovest” può anche essere usato per mettere in gioco Gandalf il Bianco o Aragorn – Ere"
+},
+"21|kann er einen Elbenring einsetzen, um einen": {
+"p": 21,
+"a": "Quando un giocatore sta per compiere un’azione durante la fase di Risoluzione delle Azioni, può usare 1 Anello"
+},
+"21|können sobald sie eingesetzt werden auf eine": {
+"p": 21,
+"a": "Prima di compiere un’azione, un risultato “Volere dell’Ovest” può essere modificato in qualsiasi altro risulta"
+},
+"22|Aller Text einer Aktionskarte muss ausgeführt werden": {
+"p": 22,
+"a": "Le azioni indicate da una Carta Evento sono obbligatorie."
+},
+"22|Der Spieler kann einfach keine weiteren Karten von diesem Stapel ziehen": {
+"p": 22,
+"a": "Da quel momento in poi non sarà più possibile pescare carte da quel mazzo (e quindi durante la fase di Recuper"
+},
+"22|Die meisten Karten erlauben einem Spieler Dinge": {
+"p": 22,
+"a": "Solitamente, una carta consente al giocatore di compiere un’azione che infrange le normali regole;"
+},
+"22|Wenn die Bedingung nicht vollständig erfüllt ist, kann die Karte nicht gespielt werden.": {
+"p": 22,
+"a": "se il requisito non è pienamente soddisfatto, la carta non può essere giocata."
+},
+"22|muss sofort überzählige Karten abwerfen": {
+"p": 22,
+"a": "In qualsiasi momento, i giocatori possono avere in mano un massimo di 6 carte, e devono scartare immediatament"
+},
+"22|müssen beide Spieler je eine Karte von jedem": {
+"p": 22,
+"a": "Durante la prima fase di ciascun turno di gioco (incluso il primo turno) entrambi i giocatori devono pescare 1"
+},
+"22|werden die abgeworfenen Karten nicht neu gemischt": {
+"p": 22,
+"a": "Se, durante la partita, un mazzo è esaurito, le carte scartate non vengono rimescolate."
+},
+"22|über ein gewürfeltes Symbol, das mit dem Symbol in": {
+"p": 22,
+"a": "Usando un Risultato Dado Azione la cui icona raffiguri il simbolo presente nell’angolo superiore destro della "
+},
+"22|über ein gewürfeltes Symbol, das mit dem Symbol in der oberen rechten Kartenecke übereinstimmt": {
+"p": 22,
+"a": "Usando un Risultato Dado Azione la cui icona raffiguri il simbolo presente nell’angolo superiore destro della "
+},
+"24|Alle Gefährten bewegen, die nicht Teil der Gemeinschaft sind.": {
+"p": 24,
+"a": "Per muovere tutti i Compagni che non sono nella Compagnia (solo il giocatore dei Popoli Liberi)."
+},
+"24|Die einzige Einschränkung ist, dass Nazg": {
+"p": 24,
+"a": "L’unica restrizione imposta al movimento di un Nazgûl è quella di non poterlo spostare in una regione comprend"
+},
+"24|Die einzige Einschränkung ist, dass Nazgül auf diese Weise nie in eine Region mit Festung bewegt werden dürfen": {
+"p": 24,
+"a": "L’unica restrizione imposta al movimento di un Nazgûl è quella di non poterlo spostare in una regione comprend"
+},
+"24|Ein Charakter mit Stufe 0 kann nicht bewegt werden": {
+"p": 24,
+"a": "un Personaggio di Livello 0 non può muoversi, anche se assegnato ad un Esercito."
+},
+"24|Ein Charakterwürfel kann wie folgt eingesetzt werden": {
+"p": 24,
+"a": "Un risultato “Personaggio” di un Dado Azione può essere usato:"
+},
+"24|Es müssen nicht alle Nazgûl bewegt werden": {
+"p": 24,
+"a": "In questo modo, usando un singolo Dado Azione con risultato Personaggio, possono essere mossi uno, alcuni, o t"
+},
+"24|Für diesen Einsatz dieses": {
+"p": 24,
+"a": "Questo uso del dado Mobilitazione non segue le normali regole per il reclutamento, ma segue quelle descritte s"
+},
+"24|Saruman kann die Region „Orthanc“ nie verlassen.": {
+"p": 24,
+"a": "Saruman non può mai lasciare la regione di Orthanc."
+},
+"24|Saurons Mund kann alleine bis zu 3 Regionen": {
+"p": 24,
+"a": "La Bocca di Sauron può muoversi di 3 regioni se si muove da solo, ovvero non a capo di un Esercito."
+},
+"24|Sie können eine Region mit eigener Festung, die vom": {
+"p": 24,
+"a": "Non possono mai lasciare o entrare in una regione con una Fortezza amica assediata da un Esercito nemico (se n"
+},
+"24|Sie können eine Region mit eigener Festung, die vom Gegner belagert wird, nicht betreten oder verlassen": {
+"p": 24,
+"a": "Non possono mai lasciare o entrare in una regione con una Fortezza amica assediata da un Esercito nemico (se n"
+},
+"24|bewegt werden, wie ihre Stufe angibt": {
+"p": 24,
+"a": "Quando il giocatore dei Popoli Liberi usa un Dado Azione con risultato Personaggio per muovere i suoi Personag"
+},
+"24|kann keine Region mit Festung betreten oder verlassen, die vom Gegner belagert wird": {
+"p": 24,
+"a": "Come per i Compagni, non può attraversare territori impervi, ignora gli Eserciti nemici e non può lasciare o e"
+},
+"24|müssen jedoch anhalten": {
+"p": 24,
+"a": "Quando si muovono da soli o con altri Compagni, possono entrare o uscire da una regione che contiene unità del"
+},
+"24|nicht in Regionen mit Festung, welche die Freien Völker halten": {
+"p": 24,
+"a": "Come per i Nazgûl, anche qualsiasi Servo senza un Esercito non può essere mosso in una Fortezza controllata da"
+},
+"24|um bis zu so viele Regionen": {
+"p": 24,
+"a": "Quando il giocatore dei Popoli Liberi usa un Dado Azione con risultato Personaggio per muovere i suoi Personag"
+},
+"26|Es können nur so viele Figuren rekrutiert werden, wie im Spiel vorhanden sind.": {
+"p": 26,
+"a": "I Rinforzi sono limitati dalle miniature disponibili."
+},
+"26|In Festungen, die vom Gegner belagert werden (siehe Seite 31-32), können Figuren nur über Ereigniskarten rekrutiert werden.": {
+"p": 26,
+"a": "Non potete reclutare truppe in una Fortezza assediata dal nemico (vedi pag."
+},
+"26|In Siedlungen, die der Gegner erobert hat": {
+"p": 26,
+"a": "Non potete reclutare truppe in un Insediamento catturato dal nemico (cioè al momento occupato da unità nemiche"
+},
+"26|In jeder Region können höchstens 10 Einheiten": {
+"p": 26,
+"a": "Una singola regione può contenere un massimo di 10 unità dell’Esercito."
+},
+"26|Nazgül werden immer in Festungen Saurons rekrutiert.": {
+"p": 26,
+"a": "I Nazgûl sono sempre reclutati nelle Fortezze della Nazione di Sauron."
+},
+"26|mehr als 10 eigene Einheiten in derselben": {
+"p": 26,
+"a": "Se, alla fine di un’azione (per esempio, dopo aver mosso o mobilitato delle truppe), più di 10 unità si trovan"
+},
+"26|muss er alle überzähligen vom Spielplan": {
+"p": 26,
+"a": "Se, alla fine di un’azione (per esempio, dopo aver mosso o mobilitato delle truppe), più di 10 unità si trovan"
+},
+"26|müssen diese immer in zwei unterschiedliche": {
+"p": 26,
+"a": "Due miniature (unità e/o Comandanti) che vengono reclutate usando un risultato Mobilitazione di un Dado Azione"
+},
+"26|müssen diese immer in zwei unterschiedliche Siedlungen gestellt werden.": {
+"p": 26,
+"a": "Due miniature (unità e/o Comandanti) che vengono reclutate usando un risultato Mobilitazione di un Dado Azione"
+},
+"26|nimmt er sie von seinen verfügbaren Verstärkungen": {
+"p": 26,
+"a": "Tutte le unità e i Comandanti così reclutati dal giocatore sono presi dai suoi rinforzi"
+},
+"26|stellt sie in eine Stadt, ein Dorf oder eine Festung der Nation, zu der die Figur gehört.": {
+"p": 26,
+"a": "Tutte le unità e i Comandanti così reclutati dal giocatore sono presi dai suoi rinforzi"
+},
+"26|Über einen Rekrutierungswürfel kann ein Spieler die": {
+"p": 26,
+"a": "Le unità dell’Esercito e i Comandanti aggiuntivi entrano in gioco durante la fase di Risoluzione delle Azioni "
+},
+"26|Über einen Rekrutierungswürfel können nur solche Verstärkungen ins Spiel gebracht werden, deren Nation „Im Krieg“ ist.": {
+"p": 26,
+"a": "Quando si usa un Dado Azione con risultato Mobilitazione per portare dei rinforzi sul tabellone, le nuove unit"
+},
+"27|Eine Armee kann nicht in eine Region bewegt werden, in der gegnerische Einheiten stehen.": {
+"p": 27,
+"a": "Se una regione è occupata da unità nemiche non può essere eletta a destinazione di un Esercito, può però esser"
+},
+"27|Eine Armee kann nur in eine freie Region": {
+"p": 27,
+"a": "Un Esercito può muoversi solo in una regione libera"
+},
+"27|diese Armee muss mindestens einen Anführer oder Charakter beinhalten": {
+"p": 27,
+"a": "Un giocatore che usa un Dado Azione con risultato Personaggio può muovere un singolo Esercito comprendente alm"
+},
+"27|kann er zwei verschiedene Armeen bewegen": {
+"p": 27,
+"a": "Un giocatore che usa un Dado Azione Esercito può muovere fino a 2 diversi Eserciti"
+},
+"27|muss mindestens ein Anführer oder Charakter mit bewegt werden": {
+"p": 27,
+"a": "Quando un giocatore usa un Dado Azione con risultato Personaggio per muovere un Esercito e l’Esercito si divid"
+},
+"27|solange keine Figur zweimal mit derselben Aktion bewegt wird": {
+"p": 27,
+"a": "fintanto che nessuna di esse venga mossa due volte usando la stessa azione"
+},
+"27|weil so die Figuren der ersten Armee zweimal": {
+"p": 27,
+"a": "Quindi, durante la stessa azione, non è mai possibile muovere un Esercito in una regione occupata da un altro "
+},
+"28|Eine Belagerung oder einen Ausfall gegen eine gegnerische Armee in derselben Region starten": {
+"p": 28,
+"a": "Iniziare un Assedio o una Sortita contro un nemico nella stessa regione (vedi pag."
+},
+"28|Eine gegnerische Armee in einer angrenzenden Region angreifen.": {
+"p": 28,
+"a": "Attaccare un Esercito nemico in una regione adiacente, oppure"
+},
+"28|Nur Armeen aus Einheiten von Nationen": {
+"p": 28,
+"a": "Solo gli Eserciti appartenenti a una Nazione “In Guerra” sulla Tabella Politica possono intraprendere una Batt"
+},
+"28|Sowohl die angreifende Armee als auch die Nachhut müssen mindestens eine Einheit beinhalten.": {
+"p": 28,
+"a": "Ognuno dei due Eserciti così creati deve comprendere almeno 1 unità, mentre Comandanti, Compagni o Servi posso"
+},
+"28|bewegt sie sich": {
+"p": 28,
+"a": "quando una battaglia inizia, le unità attaccanti non si muovono fisicamente nella regione che stanno attaccand"
+},
+"28|muss die Armee geteilt werden": {
+"p": 28,
+"a": "Se l’Esercito attaccante include una o più unità appartenenti a una Nazione non “In Guerra”, allora è obbligat"
+},
+"28|muss die Armee, mit der er angreifen will, mindestens einen Anführer oder Charakter beinhalten": {
+"p": 28,
+"a": "se il giocatore ricorre a un Dado Azione con risultato Personaggio per attaccare, l’Esercito attaccante appena creato"
+},
+"29|Am Anfang jeder Kampfrunde kann jeder Spieler eine": {
+"p": 29,
+"a": "All’inizio di ogni Round di Combattimento, ogni giocatore può giocare una Carta Evento dalla sua mano consider"
+},
+"29|Eine Kampfkarte spielen (optional)": {
+"p": 29,
+"a": "Giocare una Carta Combattimento (opzionale);"
+},
+"29|Einige Kampfkarten haben bestimmte Bedingungen": {
+"p": 29,
+"a": "Alcune Carte Combattimento mostrano specifici requisiti (indicati in grassetto sotto al Nome della Carta Comba"
+},
+"29|Falls beide Karten die gleiche Initiativzahl haben": {
+"p": 29,
+"a": "Se due carte hanno la stessa Iniziativa, gli effetti della carta del difensore vengono risolti per primi."
+},
+"30|Für je zwei Treffer kann ein Spieler auch einfach eine": {
+"p": 30,
+"a": "Per ogni due colpi subiti, il giocatore può compiere due volte una delle scelte appena elencate oppure, più se"
+},
+"30|Jede gewürfelte 5 oder 6 ist ein Treffer": {
+"p": 30,
+"a": "Ogni dado colpisce con un risultato di “5” o “6”"
+},
+"30|muss (auch bei nur": {
+"p": 30,
+"a": "Se non sono disponibili unità Regolari né tra le perdite né tra i rinforzi, l’unità Elite viene direttamente e"
+},
+"30|werden alle Anführer (auch Charaktere)": {
+"p": 31,
+"a": "Eliminare i Comandanti e i Personaggi Se tutte le unità dell’Esercito coinvolte in una battaglia vengono elimi"
+},
+"31|Ein Kampf endet, wenn der Angreifer den Kampf abbricht": {
+"p": 31,
+"a": "Una battaglia finisce quando l’attaccante cessa l’attacco"
+},
+"31|Eine Feldschlacht wird wie ein normaler Kampf ausgetragen": {
+"p": 31,
+"a": "La Battaglia Campale è risolta come descritto precedentemente."
+},
+"31|Feldschlacht oder für den Rückzug in die Festung": {
+"p": 31,
+"a": "Prima di ogni Round di Combattimento contro un giocatore in difesa di una regione dotata di una Fortezza, il d"
+},
+"31|Wenn der Angreifer in die Region vorrückt": {
+"p": 31,
+"a": "Se l’Esercito attaccante sceglie di avanzare, la Fortezza è considerata assediata e la battaglia termina."
+},
+"31|Zieht sich der Verteidiger zurück, muss er seine Armee": {
+"p": 31,
+"a": "Se invece il giocatore in difesa si ritira, il suo Esercito deve immediatamente indietreggiare"
+},
+"31|bleiben seine": {
+"p": 31,
+"a": "Se l’Esercito attaccante cessa l’attacco, le sue unità sopravvissute rimangono dove erano all’inizio della bat"
+},
+"31|bleibt dieser Charakter in der": {
+"p": 31,
+"a": "Se l’Esercito in ritirata contiene un Personaggio di livello 0, quel Personaggio è lasciato indietro nella reg"
+},
+"31|darf der Angreifer sofort beliebig viele der": {
+"p": 31,
+"a": "Se l’Esercito in difesa è eliminato o costretto a ritirarsi, l’attaccante può immediatamente muovere tutte le "
+},
+"31|muss er seine Armee in eine angrenzende freie Region bewegen": {
+"p": 31,
+"a": "Se invece il giocatore in difesa si ritira, il suo Esercito deve immediatamente indietreggiare"
+},
+"31|trifft der Angreifer in der ersten Kampfrunde": {
+"p": 31,
+"a": "Solamente per il primo round di combattimento contro un giocatore in difesa di una regione dotata di una Citta"
+},
+"31|werden überzählige": {
+"p": 31,
+"a": "qualsiasi unità oltre la quinta deve essere immediatamente rimossa dal tabellone"
+},
+"32|Die Armee in der Festung nimmt an diesem Kampf nicht": {
+"p": 32,
+"a": "L’Esercito dentro la Fortezza non parteciperà alla battaglia."
+},
+"32|Ein Ausfall ist eine Feldschlacht": {
+"p": 32,
+"a": "In una Sortita, l’Esercito sotto assedio combatte una Battaglia Campale per almeno un round, rinunciando però "
+},
+"32|Eine Armee in einer belagerten Festung kann nur von einer Armee in derselben Region angegriffen werden.": {
+"p": 32,
+"a": "Quando una Fortezza è sotto assedio, le truppe al suo interno possono essere attaccate solo da un Esercito pre"
+},
+"32|Eine Siedlung gilt als erobert": {
+"p": 32,
+"a": "Un Insediamento si considera catturato quando:"
+},
+"32|Eine Siedlung gilt als erobert, wenn": {
+"p": 32,
+"a": "Un Insediamento si considera catturato quando:"
+},
+"32|Eine belagerte Armee kann in Phase 5": {
+"p": 32,
+"a": "Un Esercito dentro una Fortezza assediata può attaccare l’armata assediante"
+},
+"32|Eine belagerte Armee kann in Phase 5 (Aktionen ausführen) über einen Aktionswürfel die belagernde Armee angreifen.": {
+"p": 32,
+"a": "Un Esercito dentro una Fortezza assediata può attaccare l’armata assediante"
+},
+"32|Für einen Ausfall gelten die normalen Kampfregeln": {
+"p": 32,
+"a": "quando l’attaccante decide di terminare la battaglia, il suo Esercito ritorna dentro la Fortezza"
+},
+"32|In einer Belagerungsschlacht trifft der Angreifer nur": {
+"p": 32,
+"a": "In una Battaglia d’Assedio, l’attaccante colpisce solamente con un risultato di “6” o superiore, mentre il dif"
+},
+"32|Spieler weitere Truppen in die Region bewegen": {
+"p": 32,
+"a": "Quando una Fortezza è sotto assedio, il giocatore assediante può muovere nuove truppe nella regione (è conside"
+},
+"32|Wenn der Angreifer den Ausfall gewinnt": {
+"p": 32,
+"a": "Se l’Esercito attaccante vince la Sortita, non potrà avanzare oltre la regione in cui già si trova."
+},
+"32|dessen Gegner eine Siedlung zurückerobert": {
+"p": 32,
+"a": "Se l’originario possessore della regione riesce a riconquistarla, il Segnalino Controllo Insediamento è rimoss"
+},
+"32|die Armee, die eine Festung verteidigt, vollständig": {
+"p": 32,
+"a": "Tutte le unità in difesa di una Fortezza sono eliminate e l’Esercito assediante ha ancora almeno 1 unità nella"
+},
+"32|gilt die verteidigende Armee": {
+"p": 32,
+"a": "Se una Battaglia d’Assedio termina, ma ci sono ancora delle unità in difesa e delle unità in attacco, i difens"
+},
+"32|kehrt seine Armee in die Festung": {
+"p": 32,
+"a": "quando l’attaccante decide di terminare la battaglia, il suo Esercito ritorna dentro la Fortezza"
+},
+"32|legt einen seiner Eroberungsmarker": {
+"p": 32,
+"a": "Il giocatore che cattura un Insediamento deve piazzare un Segnalino Controllo Insediamento sulla regione, in m"
+},
+"32|rückt er seinen Marker auf der Siegpunktleiste ein Feld vor": {
+"p": 32,
+"a": "Fate avanzare il Segnalino Punti Vittoria del giocatore che ha conquistato l’Insediamento sulla Traccia dei Pu"
+},
+"34|Eine Armee mit Einheiten dieser Nation wird angegriffen": {
+"p": 34,
+"a": "Un Esercito contenente unità di quella Nazione è attaccato;"
+},
+"34|Eine Nation wird in jedem der folgenden Fälle aktiviert": {
+"p": 34,
+"a": "Il lato attivo del Segnalino Politica di una Nazione dei Popoli Liberi è rivolto verso l’alto (il suo lato blu"
+},
+"34|Eine gegnerische Armee betritt eine Region dieser Nation": {
+"p": 34,
+"a": "Una regione di quella Nazione è occupata da un Esercito nemico;"
+},
+"34|Solange eine Nation passiv ist, kann ihr Marker nicht": {
+"p": 34,
+"a": "Fintanto che una Nazione rimane passiva, non può mai essere spostata sull’ultima casella della tabella (“In Gu"
+},
+"34|automatisch ein Feld nach unten bewegt": {
+"p": 34,
+"a": "Inoltre, il segnalino di una Nazione avanza automaticamente se si verifica qualsiasi delle seguenti condizioni"
+},
+"34|beendet seine Bewegung in einer Stadt oder Festung dieser Nation": {
+"p": 34,
+"a": "Un Compagno (capace di attivare quella Nazione) termina il suo movimento in una Cittadella o Fortezza della Na"
+},
+"34|ein Feld nach unten (in Richtung des Felds": {
+"p": 34,
+"a": "Il Segnalino Politica della Nazione avanza sulla Tabella Politica (muovendosi di un passo verso la casella “In"
+},
+"34|wobei jeder Kampf als ein Angriff": {
+"p": 34,
+"a": "Ogni volta che un Esercito composto da unità di quella Nazione è attaccato (ogni battaglia conta come un singo"
+},
+"35|Beim Rückzug vom Kampf": {
+"p": 35,
+"a": "le unità non belligeranti possono attraversare i confini di un’altra Nazione quando si ritirano da una battagl"
+},
+"35|Für Einheiten und Anführer friedlicher Nationen gelten": {
+"p": 35,
+"a": "Nello specifico, le unità dell’Esercito e i Comandanti di una Nazione non belligerante devono sottostare alle "
+},
+"35|Im Prinzip gelten sie von Anfang an als": {
+"p": 35,
+"a": "In sostanza, sono considerati sempre “In Guerra”"
+},
+"35|Sie können nicht angreifen (wohl aber verteidigen).": {
+"p": 35,
+"a": "Non possono attaccare Eserciti nemici (ma possono difendersi se attaccate);"
+},
+"35|aber keine Region einer anderen Nation betreten (auch nicht einer befreundeten)": {
+"p": 35,
+"a": "Possono uscire dai loro confini nazionali, ma non possono mai attraversare il confine di un’altra Nazione"
+},
+"35|auf dem untersten Feld der Politikleiste liegt": {
+"p": 35,
+"a": "Quando un Segnalino Politica delle Nazioni si sposta sull’ultima casella della Tabella Politica, quella Nazion"
+},
+"35|lösen auch eine politische Reaktion aus": {
+"p": 35,
+"a": "Tutte le carte che consentono di attaccare con un Esercito innescano una reazione politica (un’attivazione o u"
+},
+"37|Die Charakterkarte des Ratgebers liegt immer offen": {
+"p": 37,
+"a": "La Carta Personaggio del Compagno alla Guida è sempre posta in cima al Mazzo della Compagnia, in modo tale che"
+},
+"37|Jedes Mal, wenn die Gemeinschaft bewegt wird": {
+"p": 37,
+"a": "Ogni volta che la Compagnia si muove, il Segnalino Avanzamento Compagnia avanza di 1 spazio"
+},
+"37|Ratgeber der Gemeinschaft ist immer der Gefährte mit der": {
+"p": 37,
+"a": "Si elegge come Guida il Compagno, fra quelli nella Compagnia, con il Livello più alto."
+},
+"37|muss der neue Ratgeber (mit) die höchste": {
+"p": 37,
+"a": "Ad ogni modo, quando viene cambiata Guida durante la Fase della Compagnia, può essere nominato come Guida solo"
+},
+"37|wird der eingesetzte Aktionswürfel auf das Jagdfeld gelegt": {
+"p": 37,
+"a": "La Caccia diventa sempre più pericolosa a seconda di quanto si muove la compagnia:"
+},
+"38|darf der Spieler der": {
+"p": 38,
+"a": "Quando la Compagnia è dichiarata, il giocatore dei Popoli Liberi deve immediatamente muovere la miniatura dei "
+},
+"38|darf der Spieler der Freien Völker die Ringträgerfigur um so viele": {
+"p": 38,
+"a": "Quando la Compagnia è dichiarata, il giocatore dei Popoli Liberi deve immediatamente muovere la miniatura dei "
+},
+"38|darf die Gemeinschaft ihre Bewegung aber nicht in": {
+"p": 38,
+"a": "poi, il giocatore dei Popoli Liberi muove la miniatura dei Portatori dell’Anello come descritto nella sezione "
+},
+"38|entscheiden, dass die Gemeinschaft sich zeigt": {
+"p": 38,
+"a": "Se la Compagnia è Nascosta (il Segnalino Avanzamento mostra il lato Nascosto), la sua posizione può essere dic"
+},
+"39|Die Gemeinschaft kann nur bewegt werden, wenn sie versteckt ist.": {
+"p": 39,
+"a": "Ricordate sempre che la Compagnia deve essere Nascosta prima di potersi muovere"
+},
+"39|Die Gemeinschaft wird bei dieser Aktion nur versteckt": {
+"p": 39,
+"a": "Notare che usare un Dado Azione con risultato Personaggio per nascondere la Compagnia non consente anche di mu"
+},
+"39|außer die Gemeinschaft ist auf der Mordorleiste": {
+"p": 39,
+"a": "Durante la fase di Risoluzione delle Azioni, ad ogni modo, il giocatore dei Popoli Liberi può separare un Comp"
+},
+"39|bleiben diese Gefährten in der Festung": {
+"p": 39,
+"a": "Notate che se la miniatura dei Portatori dell’Anello si trova in una regione ospitante una Fortezza assediata "
+},
+"39|die nicht vom Schatten gehalten": {
+"p": 39,
+"a": "Se durante la Fase della Compagnia la Compagnia è dichiarata in una regione che ospiti una Cittadella o una Fo"
+},
+"39|kann er sich ihr nie wieder anschließen": {
+"p": 39,
+"a": "Una volta che un Compagno lascia la Compagnia, non può più rientrarvi"
+},
+"39|plus so viele Regionen, wie seine Stufe angibt": {
+"p": 39,
+"a": "Il Compagno può muoversi di un numero di regioni pari o inferiore al numero dello spazio del Cammino della Com"
+},
+"39|um den Gemeinschaftsmarker von der „Entdeckt“-Seite wieder auf die „Versteckt“-Seite zu drehen.": {
+"p": 39,
+"a": "Il giocatore dei Popoli Liberi può usare un Dado Azione con risultato Personaggio durante la fase di Risoluzio"
+},
+"39|wird sofort ein Jagdplättchen gezogen": {
+"p": 39,
+"a": "Se il cammino è tracciato attraverso più di una Fortezza dell’Ombra, viene pescata una Tessera Caccia per ogni"
+},
+"39|wird sofort einer der verbleibenden Gefährten": {
+"p": 39,
+"a": "Se viene separato il Compagno alla Guida della Compagnia, il suo posto viene preso da uno dei Compagni di più "
+},
+"40|Rings um die angegebene Zahl": {
+"p": 40,
+"a": "Un valore negativo (-2 o -1) indica che non viene inflitto alcun Danno della Caccia e che il valore mostrato v"
+},
+"40|wirft einen Kampfwürfel": {
+"p": 40,
+"a": "indica che il Danno della Caccia Un’icona Dado è pari al risultato del tiro di un dado (lanciate solo dopo che"
+},
+"41|Im Jagdwurf können höchstens 5 Würfel": {
+"p": 41,
+"a": "Non possono essere lanciati più di 5 dadi per un Tiro per la Caccia"
+},
+"41|Pro Aktionswürfel der Freien Völker auf dem Jagdfeld": {
+"p": 41,
+"a": "Per ogni Dado Azione che il giocatore dei Popoli Liberi ha messo nel Riquadro della Caccia (1 Dado Azione dei "
+},
+"41|entspricht der Jagdschaden der Zahl der im Jagdwurf": {
+"p": 41,
+"a": "Se la tessera mostra un Occhio, il Danno della Caccia è pari al numero di successi ottenuti nel Tiro della Cac"
+},
+"41|gibt die Zahl den": {
+"p": 41,
+"a": "Se la tessera è numerata, il suo valore rappresenta il Danno della Caccia inflitto alla Compagnia;"
+},
+"41|ist die Jagd erfolgreich": {
+"p": 41,
+"a": "Se il giocatore dell’Ombra ottiene almeno un successo con il suo Tiro per la Caccia (inclusi i Ritiri), la Cac"
+},
+"41|nachdem alle anderen": {
+"p": 41,
+"a": "Se la tessera mostra l’icona Rivelazione, la Compagnia è Rivelata dopo la risoluzione di qualsiasi altro effet"
+},
+"41|pro zutreffender Aussage einen Würfel": {
+"p": 41,
+"a": "allora il giocatore dell’Ombra può, dopo il Tiro per la Caccia, ritirare 1 dado del Tiro per la Caccia fallito"
+},
+"41|zieht ein Plättchen aus dem": {
+"p": 41,
+"a": "Se il giocatore dell’Ombra ottiene almeno un successo con il suo Tiro per la Caccia (inclusi i Ritiri), la Cac"
+},
+"42|Eine erfolgreiche Jagd wird wie folgt abgehandelt": {
+"p": 41,
+"a": "Per determinare gli effetti di una Caccia riuscita, seguite, in ordine, i seguenti passi:"
+},
+"42|erhöht er damit die Macht des Rings um so viele Felder": {
+"p": 42,
+"a": "Quando il giocatore dei Popoli Liberi usa l’Anello, fa avanzare il Segnalino Corruzione sul Cammino della Comp"
+},
+"42|muss er einen Gefährten entfernen": {
+"p": 42,
+"a": "Se il giocatore dei Popoli Liberi subisce una perdita, deve eliminare un Compagno."
+},
+"43|Auch um sich auf der Mordorleiste zu bewegen": {
+"p": 43,
+"a": "Alla Compagnia è richiesto di essere Nascosta per avanzare sul Cammino di Mordor."
+},
+"43|Die Ringträgerfigur wird auf das erste Feld der Mordorleiste": {
+"p": 43,
+"a": "Piazzate la miniature dei Portatori dell’Anello sul primo spazio del Cammino di Mordor (indicato col numero El"
+},
+"43|Jagdschaden gleich der Anzahl der Würfel auf": {
+"p": 43,
+"a": "Se la tessera pescata mostra un Occhio, il Danno della Caccia è pari al numero di dadi nel Riquadro della Cacc"
+},
+"43|Sobald dieser Marker das Feld mit der 12 erreicht": {
+"p": 43,
+"a": "Non appena il Segnalino Corruzione raggiunge i 12 punti Corruzione sul Cammino della Compagnia, il giocatore d"
+},
+"43|Wenn die Gemeinschaft das letzte Feld der": {
+"p": 43,
+"a": "Quando la Compagnia ha attraversato tutti e cinque i passi sul Cammino di Mordor, raggiunge la Voragine del Fa"
+},
+"43|auf das nächste Feld der Mordorleiste gestellt": {
+"p": 43,
+"a": "Se una tessera mostra l’icona Stop, la Compagnia rimane sullo spazio in cui si trova e non procede."
+},
+"43|bleibt die Ringträgerfigur auf dem bisherigen": {
+"p": 43,
+"a": "Se una tessera mostra l’icona Stop, la Compagnia rimane sullo spazio in cui si trova e non procede."
+},
+"43|erfolgt kein Jagdwurf": {
+"p": 43,
+"a": "Pescate, invece, automaticamente una tessera dalla Riserva della Caccia."
+},
+"43|in Minas Morgul oder Morannon": {
+"p": 43,
+"a": "Se la Compagnia è a Minas Morgul o nel Morannon durante la Fase della Compagnia, il giocatore dei Popoli Liber"
+},
+"43|nicht versucht hat, die Gemeinschaft zu bewegen": {
+"p": 43,
+"a": "Se alla fine della Fase di Risoluzione delle Azioni il giocatore dei Popoli Liberi non ha cercato di muovere o"
+},
+"44|Der Schatten unterwirft Mittelerde": {
+"p": 44,
+"a": "L’Ombra conquista la Terra di Mezzo:"
+},
+"44|Die Ringträger erliegen der Macht des Rings": {
+"p": 44,
+"a": "Corruzione dei Portatori dell’Anello;"
+},
+"44|Wenn zwei oder mehr Siegbedingungen gleichzeitig": {
+"p": 44,
+"a": "Notate che nell’eventualità in cui, nel medesimo turno, si verifichino due o più Condizioni di Vittoria, quell"
+},
+"45|Der Startspieler der Freien Völker entscheidet": {
+"p": 45,
+"a": "Il Giocatore Principale dei Popoli Liberi decide se dichiarare o meno la Compagnia e chi ne sia alla Guida."
+},
+"45|Handkartenlimit 4": {
+"p": 45,
+"a": "In una partita a quattro giocatori, un giocatore non può avere più di 4 carte in mano (invece di 6 come di nor"
+},
+"45|Im Spiel zu viert teilen sich die Spieler wie folgt auf": {
+"p": 45,
+"a": "PARTITA A 4 GIOCATORI In una partita a quattro giocatori, i ruoli vengono divisi nel modo seguente:"
+},
+"45|In den folgenden Runden zieht jeder Spieler eine Karte von": {
+"p": 45,
+"a": "Nei turni successivi, ogni giocatore pesca 1 carta da un Mazzo Evento a sua scelta."
+},
+"45|Jeder Spieler kann Aktionswürfel und Ereigniskarten": {
+"p": 45,
+"a": "Ogni giocatore controlla solo certe Nazioni e per reclutare, muovere o combattere con Eserciti delle Nazioni c"
+},
+"45|Jeder Spieler kann Aktionswürfel und Ereigniskarten nur für Figuren seiner eigenen Nationen einsetzen": {
+"p": 45,
+"a": "Ogni giocatore controlla solo certe Nazioni e per reclutare, muovere o combattere con Eserciti delle Nazioni c"
+},
+"45|Wenn ein Spieler passt, ist er": {
+"p": 45,
+"a": "Se un giocatore decide di passare un’azione, può comunque effettuare l’azione del suo turno successivo, ovviam"
+},
+"45|beträgt das Handkartenlimit 4": {
+"p": 45,
+"a": "In una partita a quattro giocatori, un giocatore non può avere più di 4 carte in mano (invece di 6 come di nor"
+},
+"46|Das Symbol in der rechten unteren Ecke der oberen Kartenhälfte zeigt an, welcher Spieler diese Ereigniskarte spielen kann.": {
+"p": 46,
+"a": "L’icona nell’angolo inferiore destro della porzione Evento di una carta indica quale giocatore può usare quell"
+},
+"46|Der Spieler der Freien Völker darf keine zwei aufeinander folgenden Aktionen für dieselbe Nation ausführen": {
+"p": 46,
+"a": "Il giocatore dei Popoli Liberi non può usare 2 azioni consecutive per la stessa Nazione (ad esempio, non può p"
+},
+"46|Der Spieler, der die meisten Einheiten beisteuert": {
+"p": 46,
+"a": "Il giocatore col più alto numero di sue unità nella regione controlla l’Esercito Misto appena formato."
+},
+"46|Nur der Spieler, der die Armee führt, darf sie bewegen und mit ihr angreifen.": {
+"p": 46,
+"a": "Solo il giocatore che controlla un Esercito Misto può usare azioni per muoverlo o farlo attaccare."
+},
+"46|aber nur der Hexenkönig-Spieler darf neue Nazgül rekrutieren": {
+"p": 46,
+"a": "Entrambi i giocatori possono muovere i Nazgûl, ma solo il giocatore del Re Stregone può reclutare nuovi Nazgûl"
+},
+"46|darf keine zwei": {
+"p": 46,
+"a": "Il giocatore dei Popoli Liberi non può usare 2 azioni consecutive per la stessa Nazione (ad esempio, non può p"
+},
+"46|gelten nicht nur die Elite-Einheiten Isengarts": {
+"p": 46,
+"a": "In una partita a più giocatori e quando Saruman è in gioco, ogni unità Elite dei Sudroni e Esterling, così com"
+},
+"46|seinen Teil einer gemischten Armee aus der Region": {
+"p": 46,
+"a": "Un giocatore può riguadagnare il controllo sulle proprie unità facenti parti di un Esercito Misto"
+}
+}

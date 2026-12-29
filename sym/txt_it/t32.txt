@@ -1,0 +1,125 @@
+32 • La Guerra dell’Anello — Seconda Edizione
+
+CONDURRE UN ASSEDIO
+
+Quando una Fortezza è sotto assedio, le truppe al suo interno
+possono essere attaccate solo da un Esercito presente nella
+stessa regione che durante la Fase di Risoluzione delle Azioni
+ricorra a un Dado Azione per attaccare.
+Qualsiasi battaglia che cominci con un Esercito che assedia è
+chiamata Battaglia d’Assedio.
+In una Battaglia d’Assedio, l’attaccante colpisce solamente con
+un risultato di “6” o superiore, mentre il difensore colpisce
+normalmente con un risultato di “5” o superiore.
+Inoltre, diversamente da un normale combattimento,
+una Battaglia d’Assedio dura un solo Round di
+Combattimento, a meno che l’attaccante non decida
+volontariamente di sostituire 1 delle sue unità Elite che
+partecipano allo scontro con 1 unità Regolare. Se l’attaccante
+decide di farlo, la Battaglia d’Assedio dura 1 round aggiuntivo.
+È possibile prolungare una Battaglia d’Assedio fintanto che
+l’attaccante dispone di unità Elite da sacrificare.
+Se una Battaglia d’Assedio termina, ma ci sono ancora delle
+unità in difesa e delle unità in attacco, i difensori sono ancora
+considerati sotto assedio.
+
+ALLENTARE UN ASSEDIO
+
+Un Esercito di una regione adiacente può attaccare un Esercito
+assediante una Fortezza amica limitandosi a seguire le normali
+regole del Combattimento.
+L’Esercito dentro la Fortezza non parteciperà alla battaglia.
+L’Esercito attaccante non può avanzare nella regione che
+comprende la Fortezza, a meno che l’Esercito assediante non
+venga eliminato oppure costretto alla ritirata.
+
+RINFORZARE UN ASSEDIO
+
+Quando una Fortezza è sotto assedio, il giocatore assediante
+può muovere nuove truppe nella regione (è considerata regione
+libera). Quest’azione è considerata come un movimento, e
+non un attacco.
+
+CATTURARE UN INSEDIAMENTO
+All’inizio del gioco, tutti gli Insediamenti sono di proprietà
+della Nazione in cui si trovano.
+Un Insediamento si considera catturato quando:
+
+Limitazioni
+
+—
+
+—
+
+Un Esercito sotto assedio (difensore) non può mai
+scegliere di ritirarsi in una regione adiacente;
+
+Un Esercito nemico entra in una regione contenente
+una Città, una Cittadella o una Fortezza non occupata,
+oppure
+
+—
+
+Un Esercito assediante (attaccante) è libero di spostarsi
+dalla regione. Se con questo movimento non viene
+lasciata indietro alcuna unità dell’Esercito, allora la
+Fortezza non è più assediata.
+
+—
+
+Tutte le unità in difesa di una Fortezza sono eliminate
+e l’Esercito assediante ha ancora almeno 1 unità nella
+regione.
+
+SORTITA
+
+Un Esercito dentro una Fortezza assediata può attaccare
+l’armata assediante durante la Fase di Risoluzione delle Azioni,
+usando un Dado Azione che consenta d’attaccare.
+
+Il giocatore che cattura un Insediamento deve piazzare un
+Segnalino Controllo Insediamento sulla regione, in modo da
+ricordare che ne ha il controllo.
+Città, Cittadelle, o Fortezze conquistate non possono essere
+usate per mobilitare truppe o per far avanzare la Tabella Politica.
+
+In una Sortita, l’Esercito sotto assedio combatte una Battaglia
+Campale per almeno un round, rinunciando però ai vantaggi
+dati dal trovarsi protetto dentro la Fortezza.
+
+Le Cittadelle e le Fortezze catturate premiano il giocatore
+che le ha conquistate con Punti Vittoria, utili a guadagnare
+la Vittoria Militare (vedi pag. 44). Fate avanzare il Segnalino
+Punti Vittoria del giocatore che ha conquistato l’Insediamento
+sulla Traccia dei Punti Vittoria di 1 punto per ogni Cittadella
+conquistata, e di 2 punti per ogni Fortezza conquistata.
+
+Quando si intraprende una Sortita, si può formare una
+retroguardia da lasciare nella Fortezza (vedi Dividere un
+Esercito Attaccante, pag. 28).
+
+Se l’originario possessore della regione riesce a riconquistarla,
+il Segnalino Controllo Insediamento è rimosso e qualunque
+Punto Vittoria ottenuto dalla conquista viene perduto.
+
+Una battaglia in cui l’attaccante è assediato è chiamata Sortita.
+
+Il Combattimento si risolve normalmente (entrambe le armate
+colpiscono con un “5” o superiore), ma quando l’attaccante
+decide di terminare la battaglia, il suo Esercito ritorna dentro
+la Fortezza.
+
+Segnalini Controllo Insediamento
+
+L’Esercito assediante che deve difendersi può comunque
+sempre ritirarsi in una regione libera adiacente.
+Se l’Esercito attaccante vince la Sortita, non potrà avanzare
+oltre la regione in cui già si trova.
+
+Segnalino
+dei Popoli Liberi
+
+Segnalino
+dell’Ombra
+
+

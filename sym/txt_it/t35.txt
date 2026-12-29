@@ -1,0 +1,123 @@
+Capitolo VII: La Politica della Terra di Mezzo • 35
+
+Cittadella appena conquistata e piazza un Segnalino
+Controllo su di essa. Conseguentemente viene attivata
+la Nazione del Nord e il suo Segnalino Politica si
+sposta di 2 posizioni sulla Tabella Politica (1 Esercito
+del Nord è stato attaccato e 1 Cittadella del Nord è
+stata catturata dall’Ombra).
+
+CARTE EVENTO CHE INFLUISCONO SULLA
+TABELLA POLITICA
+
+Tutte le carte che consentono di attaccare con un Esercito
+innescano una reazione politica (un’attivazione o un
+avanzamento sulla Tabella Politica), così come le Carte
+Evento “Ent” e “Uomini Morti di Dunclivo”. Gli effetti di
+queste carte sono considerati come delle battaglie nelle quali
+l’Esercito nemico non può rispondere ai colpi dell’avversario.
+Tutte le altre carte che innescano una reazione politica
+esplicitano il loro effetto nella relativa descrizione.
+
+ENTRARE IN GUERRA
+
+Una Nazione che non è “In Guerra” è detta non belligerante.
+Una Nazione non belligerante soffre di alcune limitazioni alle
+capacità delle sue truppe.
+
+Tutte le restrizioni di cui sopra si applicano anche nel caso
+vengano incorporate le unità di una Nazione non belligerante
+con quella di una “In Guerra”.
+Eccezione: le unità non belligeranti possono attraversare
+i confini di un’altra Nazione quando si ritirano da una
+battaglia. Se ciò avviene, la volta successiva in cui muovono
+devono uscire da quella Nazione (ovviamente a meno che, nel
+frattempo, non siano entrate “In Guerra”).
+Esempio: 2 unità del Nord si ritirano da una
+battaglia nella Valle. Sebbene il Nord non sia “In
+Guerra”, le unità possono ritirarsi nell’Erebor (che
+appartiene alla Nazione dei Nani). Normalmente
+non potrebbero compiere questo movimento, ma gli
+è concesso farlo poiché si stanno ritirando da un
+combattimento.
+Quando un Segnalino Politica delle Nazioni si sposta
+sull’ultima casella della Tabella Politica, quella Nazione
+entra “In Guerra”.
+Una Nazione “In Guerra” è libera dalle precedenti costrizioni.
+I suoi Eserciti possono muoversi liberamente attraverso tutti i
+confini delle Nazioni, nonché attaccare gli Eserciti nemici. Le
+sue truppe possono essere normalmente reclutate ricorrendo a
+un Dado Azione con risultato Mobilitazione.
+
+Nello specifico, le unità dell’Esercito e i Comandanti di una
+Nazione non belligerante devono sottostare alle seguenti
+restrizioni:
+
+Come già detto, una Nazione dei Popoli Liberi non può mai
+entrare “In Guerra” se prima non viene attivata.
+
+—
+
+PERSONAGGI IN GUERRA
+
+Possono uscire dai loro confini nazionali, ma non
+possono mai attraversare il confine di un’altra Nazione
+(incluse quelle amiche);
+
+—
+
+Non possono attaccare Eserciti nemici (ma possono
+difendersi se attaccate);
+
+—
+
+Non possono essere reclutate ricorrendo a un risultato
+Mobilitazione di un Dado Azione.
+
+Compagni, Servi e Nazgûl possono muoversi liberamente ed
+essere coinvolti nelle battaglie a prescindere dalla posizione
+politica della Nazione a cui appartengono. In sostanza, sono
+considerati sempre “In Guerra”.
+Esempio: i Nazgûl possono partecipare ad un attacco
+anche se Sauron non è ancora “In Guerra”.
+
+I SEGNALINI POLITICA DELLE NAZIONI
+Nani
+
+Fronte:
+attivo
+
+Gondor
+
+Retro:
+passivo
+Elfi
+
+Fronte:
+attivo
+
+Retro:
+passivo
+
+Isengard
+
+Il Nord
+
+Fronte:
+attivo
+Sauron
+
+Retro:
+passivo
+
+Rohan
+
+Fronte:
+attivo
+
+Retro:
+passivo
+
+Sudroni e Esterling
+
+

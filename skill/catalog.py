@@ -21,6 +21,27 @@ def knote(t, src): return dict(t=t, p=None, a=None, src=src)
 POLIT = "Auch Karten, die einen Angriff auslösen, lösen eine politische Reaktion aus."
 
 def note(text, page, anchor): return dict(t=text, p=page, a=anchor)
+FAQSRC = "Offizielle FAQ v1.2 (Ares Games, 09.09.2014, Englisch)"
+def faq(t, fp, sect, quote): return dict(t=t, p=None, a=None, src=f"{FAQSRC}, S. {fp}: „{sect}“", q=quote)
+FAQ = {
+ "27": faq("Eine Armee darf pro Runde mehrmals bewegt werden, solange für jede Bewegung ein anderer Aktionswürfel eingesetzt wird.", 1, "Rulebook Clarifications – Page 27 – Army Movement",
+           "An Army can move several times per turn, as long as it uses a different Action die for each movement."),
+ "41": faq("Muss beim Zeigen der Gemeinschaft wegen einer Fähigkeit oder eines Ereignisses ein Jagdplättchen gezogen werden, wird ein „Entdeckt“-Symbol auf dem Plättchen ignoriert, wenn sich die Gemeinschaft in einer Festung oder Stadt der Freien Völker zeigt, die die Freien Völker halten.", 1, "Rulebook Errata – Page 41 – Hunt Effects when Declaring or Revealing the Fellowship",
+           "When this happens, ignore any reveal icon on the drawn tile if the Fellowship has been declared in a Free Peoples Stronghold or City controlled by the Free Peoples."),
+ "39": faq("Führt der Weg der Ringträgerfigur beim Entdecken durch mehr als eine Schatten-Festung, die der Schatten noch hält, wird für jede dieser Festungen ein Jagdplättchen gezogen.", 2, "Rulebook Clarifications – Page 39 – The Fellowship in Shadow Strongholds",
+           "If the Fellowship’s path is traced through more than one Shadow Stronghold (still controlled by the Shadow player) when it is revealed one Hunt Tile is drawn for each such Stronghold."),
+ "22": faq("Erst werden alle Karten gezogen, dann wird auf das Handkartenlimit von 6 abgeworfen. Beispiel: Wer zu Beginn der Phase mit dem Ziehen der Ereigniskarten 6 Karten hält, zieht beide Karten und wirft dann von 8 auf 6 Karten ab.", 1, "Rulebook Clarifications – Page 22 – Drawing Event Cards",
+           "All draws are completed before a player needs to discard Event card from his hand, down to the hand limit of six cards"),
+ "29": faq("Hat eine Kampfkarte mehr als einen Effekt (z. B. „Mûmakil“), hat sie für jeden Effekt mit anderem Zeitpunkt eine eigene Initiativzahl.", 1, "Rulebook Clarifications – Page 29 – Timing of Combat Cards",
+           "If a Combat Card has more than one effect (e.g. “Mûmakil”) it has one initiative number for each effect with a different timing."),
+ "34": faq("Ein Gefährte mit dem passenden Nationssymbol aktiviert diese Nation auch dann, wenn er in einer Stadt oder Festung dieser Nation ins Spiel kommt.", 2, "Rulebook Clarifications – Page 34 – Activating Free Peoples Nations",
+           "A Companion with the appropriate Nation icon can activate that Nation both when he ends his movement in a City or Stronghold of that Nation and if he enters play in a City or Stronghold of that Nation."),
+ "11": faq("„Stadt/Festung/Siedlung der Freien Völker“ (bzw. „des Schattens“) meint auf Charakter- und Ereigniskarten jede Siedlung, die ursprünglich den Freien Völkern (bzw. dem Schatten) gehört, egal wer sie gerade hält, außer die Karte nennt die Kontrolle ausdrücklich.", 1, "Rulebook Clarifications – Page 11 – Settlements",
+           "The term “Free Peoples City/Stronghold/Settlement” (or “Shadow City/Stronghold/Settlement”) is used, on Character and Event cards, to refer to any City/Stronghold/Settlement originally belonging to the Free Peoples (or Shadow) player, regardless of which player currently controls it (unless control is explicitly mentioned)."),
+ "toten": faq("Mit dieser Karte darf in der Zielregion (Erech, Lamedon oder Pelargir) auch dann rekrutiert werden, wenn der Schatten sie noch hält; die rekrutierten Gondor-Einheiten übernehmen dann die Kontrolle über die Region. Am Ende des Kartentexts ist „falls nötig unter Übernahme der Kontrolle“ zu ergänzen.", 2, "Event Card Clarifications – Dead Men of Dunharrow",
+           "Using this card, it is possible to recruit in the target region (Erech, Lamedon or Pelargir), even if the region is still controlled by the Shadow; then, the recruited Gondor units will take control of that region. To clarify, add “taking control if necessary” at the end of the card text."),
+}
+FAQ_KARTEN = {"Die Toten von Dunharg": ["toten"]}
 
 class Ctx:
     def __init__(s, side, players, role=None): s.side, s.players, s.role = side, players, role
@@ -269,7 +290,7 @@ def build(c):
     def build_draw():
         setdie("Ereignis")
         lim = 4 if c.multi else 6
-        q("KZ_H", f"Hast du danach mehr als {lim} Handkarten?", [o("Nein", "E:DRAW_FIN"), o("Ja", "E:DRAW_FIN", note(f"Überzählige Karten sofort verdeckt abwerfen (Handkartenlimit {lim}).", 22 if lim == 6 else 45, "muss sofort überzählige Karten abwerfen" if lim == 6 else "Handkartenlimit 4"))])
+        q("KZ_H", f"Hast du danach mehr als {lim} Handkarten?", [o("Nein", "E:DRAW_FIN"), o("Ja", "E:DRAW_FIN", (lambda n: [n, FAQ["22"]] if lim == 6 else n)(note(f"Überzählige Karten sofort verdeckt abwerfen (Handkartenlimit {lim}).", 22 if lim == 6 else 45, "muss sofort überzählige Karten abwerfen" if lim == 6 else "Handkartenlimit 4")))])
         q("KZ_L", "Ist der Stapel leer?", [o("Nein", "KZ_H"), o("Ja", "X:stapel_leer")])
         q("KZ_0", "Von welchem Stapel ziehst du?", [o("Charakterstapel", "KZ_L"), o("Strategiestapel", "KZ_L")])
         return "KZ_0"
@@ -293,7 +314,7 @@ def build(c):
             auge_n = note("Der Jagdschaden entspricht der Zahl der Erfolge im Jagdwurf und -Neuwurf.", 41, "entspricht der Jagdschaden der Zahl der im Jagdwurf")
             jtail("FJ", "E:FJ_FIN", auge_n)
             jtail("FJD", "FJD_R1", auge_n)
-            q("FJD_R2", "Wird die Ringträgerfigur durch, aus oder in eine Festung bewegt, die der Schatten hält, oder bleibt sie in einer stehen?", [o("Ja", "E:FJ_FIN", note("Sofort ein weiteres Jagdplättchen ziehen, als ob die Jagd erfolgreich gewesen wäre.", 39, "wird sofort ein Jagdplättchen gezogen")), o("Nein", "E:FJ_FIN")])
+            q("FJD_R2", "Wird die Ringträgerfigur durch, aus oder in eine Festung bewegt, die der Schatten hält, oder bleibt sie in einer stehen?", [o("Ja", "E:FJ_FIN", [note("Sofort ein weiteres Jagdplättchen ziehen, als ob die Jagd erfolgreich gewesen wäre.", 39, "wird sofort ein Jagdplättchen gezogen"), FAQ["39"]]), o("Nein", "E:FJ_FIN")])
             q("FJD_R1", "Entdeckt: Die Ringträgerfigur wird bis zur Zahl des Gemeinschaftsmarkers bewegt. Endet sie in einer Region, in der die Freien Völker eine Stadt oder Festung halten?", [o("Nein", "FJD_R2"), o("Ja", "X:entdeckt_stadt")])
             # Mordorleiste
             jtail("FM", "E:FJ_FIN", note("Auf der Mordorleiste ist der Jagdschaden gleich der Anzahl der Würfel auf dem Jagdfeld (inklusive Würfel der Freien Völker).", 43, "Jagdschaden gleich der Anzahl der Würfel auf"))
@@ -456,7 +477,7 @@ def build(c):
             q(f"{p}_FV", "Angreifer: Rückst du in die Region um die Festung vor?", [o("Ja", "E:K_FEST"), o("Nein", "E:K_FEST_NV")])
             q(f"{p}_F5", "Verteidiger: Hast du mehr als fünf Einheiten?", [o("Nein", f"{p}_FV"), o("Ja", f"{p}_FV", note("Überzählige Einheiten werden sofort entfernt und kommen zurück zu den Verstärkungen.", 31, "werden überzählige"))])
             q(f"{p}_0", "Verteidiger: Feldschlacht oder Rückzug in die Festung?", [o("Feldschlacht", f"{p}_K0"), o("Rückzug in die Festung", f"{p}_F5")])
-        q(f"{p}_K0", "Spielt mindestens eine Seite eine Kampfkarte?", [o("Nein", f"{p}_W"), o("Ja", f"{p}_KA", note("Der Angreifer sagt zuerst an, dann der Verteidiger; die Karten werden gleichzeitig aufgedeckt. Die niedrigere Initiativzahl wirkt zuerst, bei Gleichstand die Karte des Verteidigers.", 29, "Falls beide Karten die gleiche Initiativzahl haben"))])
+        q(f"{p}_K0", "Spielt mindestens eine Seite eine Kampfkarte?", [o("Nein", f"{p}_W"), o("Ja", f"{p}_KA", [note("Der Angreifer sagt zuerst an, dann der Verteidiger; die Karten werden gleichzeitig aufgedeckt. Die niedrigere Initiativzahl wirkt zuerst, bei Gleichstand die Karte des Verteidigers.", 29, "Falls beide Karten die gleiche Initiativzahl haben"), FAQ["29"]])])
         kliste(f"{p}_KA", "Angreifer", aside, f"{p}_KV")
         kliste(f"{p}_KV", "Verteidiger", vside, f"{p}_W")
         mod = note(TREF[T]["t"] + " Modifikatoren werden zu den Würfeln addiert; eine 1 trifft nie, eine 6 immer.", TREF[T]["p"], TREF[T]["a"])
@@ -591,6 +612,16 @@ def ends(c):
     e("K_EROB",N_("Die angreifenden Figuren stehen jetzt in der umkämpften Region.",31,"darf der Angreifer sofort beliebig viele der"),EROB,ZEHN,POLK)
     for _k, _v in spielhilfe.THEMEN.items():
         E[f"SH_{_k}"] = [N_(t, pg, a) for t, pg, a in _v[1]]
+    # --- Offizielle FAQ v1.2 (nur, was das deutsche Regelheft bzw. der deutsche Kartentext nicht regelt)
+    E["MOVE_FIN"].append(FAQ["27"]); E["PH2"].append(FAQ["41"])
+    if not m: E["PH1"].append(FAQ["22"])
+    if F: E["WG_G"].append(FAQ["34"]); E["WG_A"].append(FAQ["34"])
+    import re as _re
+    for _x in cards_for(c):
+        _t = " ".join(_x["lines"])
+        _k = list(FAQ_KARTEN.get(_x["title"], []))
+        if _re.search(r"(Stadt|Festung|Siedlung)[^.]{0,15}(der Freien Völker|des Schattens)", _t): _k.append("11")
+        for _f in _k: E[f"KE_{cid(_x)}"].append(FAQ[_f])
     e("FIN")
     return E
 

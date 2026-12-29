@@ -1,0 +1,127 @@
+28 • La Guerra dell’Anello — Seconda Edizione
+
+USARE UNA CARTA EVENTO PER MUOVERE
+GLI ESERCITI
+
+Quando viene usata una Carta Evento i cui effetti permettono
+a un giocatore di muovere degli Eserciti, bisogna comunque
+rispettare tutte le normali limitazioni al movimento. Alcune
+Carte Evento permettono al giocatore di muovere uno o più
+Eserciti attraverso più di una regione; in questi casi si applicano
+le seguenti regole addizionali:
+—
+
+Ogni Esercito da muovere deve essere scelto all’inizio
+del suo movimento (è possibile dividere l’Esercito prima
+di muoverlo). L’Esercito non può lasciare indietro o
+raccogliere unità lungo il suo percorso.
+
+—
+
+Se un Esercito si muove attraverso un Insediamento
+controllato dal nemico, cattura quell’Insediamento.
+
+—
+
+Se un Esercito si muove attraverso delle regioni
+ospitanti altri Eserciti amici, i limiti di ammassamento
+delle unità vengono controllati solo dopo che i
+movimenti di tutti gli Eserciti siano stati completati.
+
+RISOLUZIONE DELLE BATTAGLIE
+ATTACCARE CON GLI ESERCITI
+
+Un Esercito può attaccare un Esercito nemico durante
+la fase di Risoluzione delle Azioni usando un risultato
+Dado Azione con risultato Esercito o Personaggio, oppure
+giocando una Carta Evento che consenta un attacco.
+Solo gli Eserciti appartenenti a una Nazione “In Guerra” sulla
+Tabella Politica possono intraprendere una Battaglia.
+Un giocatore può usare un Dado Azione con risultato Esercito
+o con risultato Personaggio (se l’Esercito col quale intende
+agire comprende almeno un Comandante o un Personaggio)
+per i seguenti scopi:
+—
+
+Attaccare un Esercito nemico in una regione adiacente,
+oppure
+
+—
+
+Iniziare un Assedio o una Sortita contro un nemico
+nella stessa regione (vedi pag. 32).
+
+Dividere un Esercito Attaccante
+
+Non è obbligatorio partecipare alla battaglia con tutte le unità
+che compongono l’Esercito prescelto.
+Quando un giocatore sta per attaccare, può suddividere in 2
+l’Esercito, separando le miniature presenti nella regione tra un
+Esercito d’Attacco e un Esercito di Retroguardia, il quale
+non prenderà parte alla battaglia in preparazione.
+Ognuno dei due Eserciti così creati deve comprendere almeno
+1 unità, mentre Comandanti, Compagni o Servi possono
+essere distribuiti tra i due eserciti come il giocatore preferisce.
+Nota: se il giocatore ricorre a un Dado Azione
+con risultato Personaggio per attaccare,
+l’Esercito attaccante appena creato deve
+comprendere almeno un Personaggio o un
+Comandante.
+L’Esercito scelto come retroguardia non viene più considerato:
+non influisce in alcun modo sulla battaglia, non può essere
+bersaglio degli effetti delle Carte Combattimento, le sue
+miniature non possono essere indicate come perdite e non può
+avanzare nella regione contesa se la battaglia viene vinta.
+Se l’Esercito attaccante include una o più unità appartenenti a
+una Nazione non “In Guerra”, allora è obbligatorio dividere
+l’Esercito (lasciando in retroguardia qualsiasi unità non “In
+Guerra”).
+Notare che tutte le unità in difesa, inclusi i Personaggi e i
+Comandanti, sono sempre considerate in battaglia.
+
+Potenza e Comando
+
+Le unità dell’Esercito in attacco e in difesa, i Comandanti, e
+i Personaggi partecipano tutti nel determinare la Potenza e il
+Comando degli Eserciti in battaglia.
+—
+
+Diversamente dall’impiego che se ne fa per il movimento,
+un Dado Azione con risultato Esercito, usato per portare un
+attacco, può attivare solo un singolo Esercito.
+Un Esercito che compie un attacco ricorrendo a un Dado
+Azione con risultato Personaggio deve contenere almeno un
+Comandante o un Personaggio.
+Nota: quando una battaglia inizia, le unità
+attaccanti non si muovono fisicamente nella
+regione che stanno attaccando, bensì rimangono
+per tutta la durata dell’attacco nella loro attuale
+regione. Solo se la battaglia termina ed è vinta,
+l’attaccante può muovere le sue unità nella
+regione contesa (vedi Fine della Battaglia, pag.
+31).
+
+La Potenza di un Esercito è pari al numero totale delle
+sue unità Regolari ed Elite. La Potenza determina il
+numero di dadi da lanciare nel Tiro di Combattimento,
+mai superiore a 5. Questo significa che le unità oltre
+la quinta non concorrono a formare la potenza di
+un Esercito, però un Esercito con più di 5 unità è
+generalmente in grado di mantenere la sua piena
+Potenza per un periodo più lungo (vedi Rimuovere le
+Perdite, pag. 30).
+Esempio: un Esercito che comprende 3 unità Regolari
+e 1 Elite ha una Potenza pari a 4. Un Esercito
+comprendente 6 unità Regolari e 2 Elite ha una
+Potenza pari a 8, ma tira comunque 5 dadi.
+
+—
+
+Il Comando di un Esercito è pari al suo numero di
+Comandanti/Nazgûl sommato al valore di Comando di
+tutti i Personaggi che lo compongono (valore riportato
+sopra ogni Carta Personaggio). Il Comando determina
+il numero di dadi che possono essere rilanciati nel Tiro
+Comando, mai superiore a 5.
+
+

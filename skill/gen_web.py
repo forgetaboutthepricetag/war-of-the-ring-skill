@@ -30,7 +30,7 @@ def main():
     enden = {}
     for f in glob.glob(f"{SK}/data/katalog_*.json") + glob.glob(f"{SK}/data/karten_*.json") + glob.glob(f"{SK}/data/kampf_*.json"):
         d = json.load(open(f, encoding="utf8"))
-        hints = [o[2] for n in d["nodes"].values() for o in n["o"] if len(o) > 2]
+        hints = [h for n in d["nodes"].values() for o in n["o"] if len(o) > 2 for h in (o[2] if isinstance(o[2], list) else [o[2]])]
         for hs in list(d.get("ends", {}).values()) + [hints]:
             for h in hs:
                 if h.get("p") and h.get("a"):

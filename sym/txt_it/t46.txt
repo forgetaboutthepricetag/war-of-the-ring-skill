@@ -1,0 +1,132 @@
+46 • La Guerra dell’Anello — Seconda Edizione
+
+L’Ombra
+—
+
+Il giocatore del Re Stregone controlla la Nazione di
+Sauron, il Re Stregone, e la Bocca di Sauron.
+
+—
+
+Il giocatore di Saruman e degli Alleati di Sauron
+controlla le Nazioni di Saruman e dei Sudroni e
+Esterling, nonché Saruman stesso.
+
+—
+
+Entrambi i giocatori possono dare la Caccia alla
+Compagnia.
+
+—
+
+Entrambi i giocatori possono muovere i Nazgûl, ma
+solo il giocatore del Re Stregone può reclutare nuovi
+Nazgûl.
+
+—
+
+Il numero di Dadi Azione piazzati nel Riquadro della
+Caccia prima del tiro dei Dadi Azione è deciso dal
+Giocatore Principale.
+
+EVENTI
+
+Le Carte Evento possono essere usate da un giocatore solo se
+gli effetti di queste si applicano alle Nazioni o ai Personaggi
+che controlla.
+L’icona nell’angolo inferiore destro della porzione Evento di
+una carta indica quale giocatore può usare quella carta.
+Le carte che non presentano alcuna icona possono essere usate
+da qualsiasi giocatore.
+
+Icone dei Giocatori
+
+Giocatore
+di Gondor
+
+Giocatore
+di Rohan
+
+Giocatore
+del Re
+Stregone
+
+ESERCITI MISTI
+
+Se, dopo un’azione, delle unità o Comandanti controllati da
+giocatori diversi si trovano in una stessa regione, essi possono
+rimanere in 2 Eserciti o convergere in un Esercito Misto.
+Se gli Eserciti restano separati, ogni giocatore mantiene il
+controllo sulle proprie unità e sui propri Comandanti. Se
+il numero totale di unità dei due Eserciti eccede il limite di
+ammassamento, i giocatori devono togliere 1 unità ciascuno,
+uno per volta, a partire dal Giocatore non Principale, fin
+quando i due Eserciti non rientrano nel limite.
+Le truppe di due giocatori possono formare un Esercito Misto
+solo se entrambi i giocatori sono d’accordo, ma esse devono
+convergere in un Esercito Misto se la regione è attaccata.
+Il giocatore col più alto numero di sue unità nella regione
+controlla l’Esercito Misto appena formato. In caso di pareggio,
+lo controlla il giocatore con il più alto numero di unità Elite.
+Se sussiste parità, l’attuale Giocatore Principale controlla
+l’Esercito.
+
+UNITÀ ELITE DI SUDRONI E DI ESTERLING
+
+In una partita a più giocatori e quando Saruman è in gioco,
+ogni unità Elite dei Sudroni e Esterling, così come ogni unità
+Elite di Isengard, è considerata come un Comandante e al
+contempo un’unità dell’Esercito, sia ai fini del movimento che
+del combattimento.
+
+PARTITA A 3 GIOCATORI
+Una partita a tre giocatori usa le stesse regole di una partita a
+quattro giocatori, ma c’è un solo giocatore dei Popoli Liberi,
+che gioca esattamente come si fa in una classica partita a due
+giocatori. Vanno osservate le seguenti eccezioni:
+—
+
+Solo il giocatore che controlla un Esercito Misto può usare
+azioni per muoverlo o farlo attaccare. Se la composizione delle
+sue unità cambia, il suo controllo può essere passato all’altro
+giocatore.
+Un giocatore può riguadagnare il controllo sulle proprie
+unità facenti parti di un Esercito Misto usando un’azione per
+muovere tali unità fuori dalla regione che ospita tale Esercito.
+Un Esercito Misto è sempre soggetto alle restrizioni politiche
+di una qualsiasi Nazione non belligerante che faccia parte di un
+Esercito Misto (come l’impossibilità di attraversare i confini).
+
+Giocatore di
+Saruman e
+degli Alleati
+di Sauron
+
+Il giocatore dei Popoli Liberi non può usare 2 azioni
+consecutive per la stessa Nazione (ad esempio, non può
+prima reclutare e poi muovere truppe di Gondor). Può
+usare 2 azioni consecutive sugli Eserciti misti, ma non
+può farlo per uno stesso Esercito (cioè, può muovere
+un Esercito di Gondor e poi uno Misto di Gondor/
+Rohan, ma non può usare 2 volte un’azione sullo stesso
+Esercito di Gondor o Rohan).
+
+CONDIZIONI DI VITTORIA
+Le Condizioni di Vittoria per ciascuna squadra sono le stesse
+di una partita classica. Il vincitore individuale di una singola
+squadra viene invece decretato in questo modo:
+—
+
+Se la squadra dell’Ombra vince, contate i Punti Vittoria
+delle Fortezze e delle Cittadelle catturate dalle Nazioni
+di ciascun giocatore dell’Ombra e sottraete il valore in
+Punti Vittoria di Fortezze e Cittadelle che hanno perso.
+Il giocatore col punteggio più alto, vince.
+
+—
+
+Se la squadra dei Popoli Liberi vince, il giocatore che
+ha perso meno Punti Vittoria a causa di Fortezze e
+Cittadelle conquistate dall’Ombra, vince.
+
+

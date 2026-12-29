@@ -1,0 +1,117 @@
+Capitolo VIII: La Compagnia dell’Anello • 37
+
+CARTE DEI COMPAGNI
+Ogni Compagno possiede una relativa Carta Personaggio in
+cui sono descritte le sue abilità (vedi a pag. 25).
+All’inizio del gioco tutti i Compagni sono nella Compagnia e
+le loro carte sono raccolte in unico mazzo detto Mazzo della
+Compagnia (mettete da parte le carte di Gollum, Aragorn –
+Erede di Isildur e Gandalf il Bianco).
+Il mazzo è piazzato sul tabellone nel Riquadro della Guida
+della Compagnia. Fintanto che un Compagno fa parte della
+compagnia, la sua carta corrispondente rimane nel mazzo.
+Quando un compagno lascia la Compagnia, la sua carta è
+rimossa dal mazzo e posta sul tavolo, di fronte al giocatore dei
+Popoli Liberi.
+Ogni Carta Personaggio fornisce le seguenti informazioni a
+proposito del Compagno che rappresenta:
+—
+
+Il suo Livello, un valore utilizzato durante la Caccia per
+l’Anello (vedi Effetti della Caccia, pag. 41) e quando il
+Compagno si muove;
+
+—
+
+La sua icona Nazione, che indica quale Nazione il
+Compagno è capace di attivare;
+
+—
+
+La sua Abilità Speciale, che ha effetto solo quando il
+Compagno è alla Guida della Compagnia (vedi più
+avanti);
+
+—
+
+L’Abilità Speciale, che ha effetto solo dopo che il
+Personaggio lascia la Compagnia;
+
+—
+
+Il suo Valore di Comando, da utilizzare se il
+Compagno è coinvolto in una battaglia.
+
+LA GUIDA DELLA COMPAGNIA
+Nel corso della missione, uno dei Compagni assumerà il ruolo
+di Guida.
+All’inizio di ogni partita de La Guerra dell’Anello il Compagno
+alla Guida è sempre Gandalf il Grigio.
+Si elegge come Guida il Compagno, fra quelli nella Compagnia,
+con il Livello più alto. In caso di pareggio, il giocatore dei
+Popoli Liberi può scegliere a chi dare la precedenza.
+Esempio: durante il primo turno di gioco, il
+giocatore della Compagnia può scegliere come Guida
+Grampasso, al posto di Gandalf, poiché entrambi sono
+di Livello 3.
+Il giocatore dei Popoli Liberi può nominare una nuova Guida al
+termine di ogni Fase della Compagnia oppure quando, durante
+il corso di un turno, la composizione della Compagnia cambia
+(perché un Personaggio viene eliminato o si separa).
+Ad ogni modo, quando viene cambiata Guida durante la Fase
+della Compagnia, può essere nominato come Guida solo il
+Personaggio che, fra tutti, possieda il Livello più alto.
+
+La Carta Personaggio del Compagno alla Guida è sempre posta
+in cima al Mazzo della Compagnia, in modo tale che la sua
+abilità speciale sia sempre facilmente consultabile.
+Quando un Compagno fa da Guida, può essere impiegata
+solo la sua abilità speciale preceduta dalla voce “Guida:” (se
+presente). Qualsiasi altra abilità speciale elencata sulla carta
+non è disponibile, poiché saranno disponibili solo dopo che il
+Compagno lascerà la Compagnia.
+
+Gollum come Guida
+
+Se tutti i Compagni hanno lasciato la Compagnia, i Portatori
+dell’Anello si trovano soli e Gollum diventa la nuova Guida
+della Compagnia. Quando ciò accade, la Carta Personaggio
+Gollum viene posta nel Riquadro della Compagnia.
+
+IL CAMMINO DELLA COMPAGNIA
+Per tenere traccia dei movimenti segreti dei Portatori
+dell’Anello, i giocatori adoperano Il Cammino della
+Compagnia.
+La miniatura dei Portatori dell’Anello è usata sul tabellone
+come promemoria dell’ultima posizione nota della Compagnia,
+ma solo il Segnalino Avanzamento Compagnia avanza sul
+Cammino della Compagnia ogni volta che la Compagnia si
+muove.
+Più è alto il numero raggiunto sul Cammino della Compagnia,
+più lontano si è spostata la Compagnia dalla sua ultima
+posizione nota.
+
+MUOVERE LA COMPAGNIA
+
+Durante la fase di Risoluzione delle Azioni, il giocatore dei
+Popoli Liberi può far avanzare il Segnalino Avanzamento
+Compagnia usando un Dado Azione con risultato
+Personaggio oppure ricorrendo a delle Carte Evento.
+Ogni volta che la Compagnia si muove, il Segnalino
+Avanzamento Compagnia avanza di 1 spazio sul Cammino
+della Compagnia (mantenendosi sul lato Nascosto).
+Dopo ogni movimento del Segnalino Avanzamento
+Compagnia, il giocatore dell’Ombra ha la possibilità di dare la
+Caccia alla Compagnia in movimento (vedi più avanti).
+L’Oscuro Signore di Mordor spera di riguadagnare il suo
+prezioso Anello corrompendo i Portatori dell’Anello,
+uccidendone i Compagni, e cercando di scoprire in tutti i modi
+la posizione della Compagnia.
+La Caccia diventa sempre più pericolosa a seconda di quanto
+si muove la compagnia: ogni volta che un Dado Azione viene
+usato per muovere la Compagnia, quel dado è aggiunto al
+Riquadro della Caccia, dopo che la Caccia è stata completata
+(ogni dado garantisce un bonus di +1 al Tiro per la Caccia, così
+come spiegato a pag. 41).
+
+

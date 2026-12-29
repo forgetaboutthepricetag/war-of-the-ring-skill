@@ -1,0 +1,135 @@
+{
+ "strings": "it/strings.json",
+ "anchors": "it/anchors.json",
+ "kartenzeilen": "it/kartenzeilen.json",
+ "karten": "it/karten.json",
+ "txt": "/home/claude/sym/txt_it",
+ "card_src": [
+  "Carta Evento",
+  "Carta Servo",
+  "Carta Compagno",
+  "Carta Combattimento"
+ ],
+ "faq_quote_only": false,
+ "faq_src": "FAQ ufficiale v1.2 (Ares Games, 09/09/2014, solo in inglese), pag. {n}: “{s}”",
+ "ex_repl": [
+  [
+   "Regelheft, Seite ",
+   "Regolamento, pag. "
+  ],
+  [
+   ", S. ",
+   ", pag. "
+  ],
+  [
+   "Zusatz: Almanach (Roy & Ivar), Abschnitt",
+   "Aggiunta: Almanacco delle carte (Roy & Ivar), sezione"
+  ],
+  [
+   "Zusatz: Almanach (Roy &amp; Ivar), Abschnitt",
+   "Aggiunta: Almanacco delle carte (Roy &amp; Ivar), sezione"
+  ]
+ ],
+ "ex_sect_re": "sezione „(.*?)“",
+ "ex_sect_sub": "sezione “\\1”",
+ "alm_ed": "Almanacco delle carte v98 (Roy & Ivar, in inglese), regola aggiuntiva, non presente nel regolamento",
+ "alm_url": "War of the Ring Card Almanac v98 (file del progetto)",
+ "alm_note": " (carta “Through a Day and a Night” A 12: un Esercito assediato non può lasciare la Fortezza)",
+ "q_sub": "“\\1”",
+ "hilfe": {
+  "typ": {
+   "Charakter": "Personaggio",
+   "Armee": "Esercito",
+   "Rekrutierung": "Mobilitazione"
+  },
+  "sp": {
+   "B": "entrambi",
+   "G": "Gondor",
+   "R": "Rohan",
+   "H": "Re Stregone",
+   "Sa": "Saruman"
+  },
+  "strat": "Carte Strategia",
+  "char": "Carte Personaggio",
+  "combat": "Combattimento: ",
+  "mark": " *",
+  "no": "N.",
+  "title": "Titolo",
+  "type": "Tipo<br><small>Giocatore 3/4</small>",
+  "names_src": "Nomi delle carte: ufficiali dalle Errata alle carte italiane (2023) e dal regolamento; * = nome tradotto dal tedesco, non ufficiale; tipi di carta: Regolamento pag. 23",
+  "none": "nessuno",
+  "fv": "Popoli Liberi",
+  "sh": "Ombra",
+  "eff": "Effetto",
+  "cond": "Prerequisito",
+  "cards": "Carte",
+  "kampf_note": "<p><small>* = nome tradotto, non ufficiale. Prerequisiti ufficiali dove presenti nelle Errata italiane, altrimenti tradotti dalle carte tedesche.</small></p>",
+  "kampf_src": "Effetti di combattimento delle Carte Evento; regole: Regolamento pag. 29",
+  "nat": {
+   "Zwerge": "Nani",
+   "Elben": "Elfi",
+   "Gondor": "Gondor",
+   "Der Norden": "Il Nord",
+   "Rohan": "Rohan",
+   "Isengart": "Isengard",
+   "Sauron": "Sauron",
+   "Südländer & Ostlinge": "Sudroni e Esterling"
+  },
+  "regular": "Regolari",
+  "elite": "Elite",
+  "leader": "Comandanti",
+  "reinf": "Rinforzi",
+  "setup_src": "Regolamento Capitolo III, Schieramento degli Eserciti pag. 16/17",
+  "source": "Fonte: ",
+  "rulebook": "Regolamento ",
+  "p": "pag. ",
+  "fix_re": [
+   [
+    "\\b1 Reguläre",
+    "1 Regolare"
+   ],
+   [
+    "\\b1 Anführer",
+    "1 Comandante"
+   ]
+  ]
+ },
+ "reg": {
+  "Erebor": "Erebor",
+  "Ered Luin": "Ered Luin",
+  "Eisenberge": "Colli Ferrosi",
+  "Graue Anfurten": "Rifugi Oscuri",
+  "Bruchtal": "Gran Burrone",
+  "Waldlandreich": "Reame Boscoso",
+  "Lórien": "Lórien",
+  "Minas Tirith": "Minas Tirith",
+  "Dol Amroth": "Dol Amroth",
+  "Osgiliath": "Osgiliath",
+  "Pelargir": "Pelargir",
+  "Bree": "Brea",
+  "Carrock": "Carroccia",
+  "Thal": "Valle",
+  "Nordhöhen": "Lande del Nord",
+  "Auenland": "La Contea",
+  "Edoras": "Edoras",
+  "Furten des Isen": "Guadi di Isen",
+  "Helms Klamm": "Fosso di Helm",
+  "Orthanc": "Orthanc",
+  "Nördliches Dunland": "Dunland del Nord",
+  "Südliches Dunland": "Dunland del Sud",
+  "Barad-Dûr": "Barad-Dûr",
+  "Dol Guldur": "Dol Guldur",
+  "Gorgoroth": "Gorgoroth",
+  "Minas Morgul": "Minas Morgul",
+  "Moria": "Moria",
+  "Gundabadberg": "Monte Gundabad",
+  "Nurn": "Nurn",
+  "Morannon": "Morannon",
+  "Weit-Harad": "Estremo Harad",
+  "Nah-Harad": "Vicino Harad",
+  "Nördliches Rhûn": "Rhûn del Nord",
+  "Südliches Rhûn": "Rhûn del Sud",
+  "Umbar": "Umbar"
+ },
+ "official_file": "it/official_de.json"
+}

@@ -1,0 +1,120 @@
+38 • La Guerra dell’Anello — Seconda Edizione
+
+Eccezione: quando il giocatore dei Popoli Liberi muove la
+compagnia con una Carta Evento, il Dado Azione usato per
+giocare la carta non viene aggiunto al Riquadro della Caccia.
+Ogni Dado Azione che il giocatore dei Popoli Liberi piazza
+nel Riquadro della Caccia ritorna a quel giocatore all’inizio del
+successivo turno.
+
+SCOVARE LA COMPAGNIA
+
+Gli spazi sul Cammino della Compagnia rappresentano la
+distanza (misurata in regioni) percorsa dalla Compagnia dalla
+sua ultima posizione nota (ovvero la regione in cui è posizionata
+la miniatura dei Portatori dell’Anello).
+L’effettiva posizione della Compagnia è determinata solo
+quando una delle due sottostanti condizioni si verifica:
+1)
+
+Il giocatore dei Popoli Liberi decide di dichiarare la
+posizione della Compagnia, oppure
+
+2)
+
+Una Caccia all’Anello ha successo e rivela la Compagnia.
+
+Entrambe le circostanze fanno in modo che la miniatura dei
+Portatori dell’Anello si muova verso una nuova posizione sul
+tabellone e che il Segnalino Avanzamento Compagnia torni
+sullo spazio “0”.
+Ricordate che quando la miniatura dei Portatori dell’Anello si
+muove sul tabellone, non può attraversare i confini neri.
+Se il Segnalino Avanzamento della Compagnia è sullo spazio
+“0” del Cammino della Compagnia quando la Compagnia viene
+dichiarata o rivelata, la Compagnia deve rimanere nella stessa
+regione (perché, di fatto, non si è mossa).
+Ci sono delle importanti differenze fra “dichiarare” e
+“rivelare” la Compagnia, e necessitano di ulteriori spiegazioni.
+
+La Compagnia Dichiara la Propria Posizione
+
+Se la Compagnia è Nascosta (il Segnalino Avanzamento
+mostra il lato Nascosto), la sua posizione può essere
+dichiarata dal giocatore dei Popoli Liberi durante la Fase
+della Compagnia.
+La dichiarazione si fa, in genere, o perché il giocatore dei
+Popoli Liberi vuole che i Portatori dell’Anello si curino dalla
+Corruzione in una Cittadella o in una Fortezza, o perché vuole
+attivare una Nazione, o perché vuole usare una Carta Evento
+che richieda la presenza in un luogo specifico dei Portatori
+dell’Anello.
+Quando la Compagnia è dichiarata, il giocatore dei Popoli
+Liberi deve immediatamente muovere la miniatura dei Portatori
+dell’Anello di un numero di regioni (a partire dall’ultima
+posizione nota) pari o inferiore al numero indicato sul Cammino
+della Compagnia dal Segnalino Avanzamento (se vuole può
+anche scegliere di lasciare i Portatori dell’Anello nella loro
+attuale posizione).
+Quindi il giocatore dei Popoli Liberi azzera il Segnalino
+Avanzamento, riportandolo sullo spazio “0” del Cammino della
+Compagnia. Il Segnalino Avanzamento Compagnia rimane con
+il suo lato Nascosto rivolto verso l’alto.
+
+Esempio: il giocatore dei Popoli Liberi, durante la fase
+della Compagnia del quarto turno di gioco, decide di
+dichiarare la posizione della Compagnia. L’ultima
+posizione nota della Compagnia, e quindi dei
+Portatori dell’Anello, è Gran Burrone. Il Segnalino
+Avanzamento è sullo spazio “5”.
+Il giocatore muove i Portatori dell’Anello attraverso
+i Guadi del Bruinen, Agrifogliere, Moria, Valle dei
+Rivi Tenebrosi e Lórien. Il Segnalino Progresso della
+Compagnia ritorna sullo spazio “0” del Cammino
+della Compagnia. La Compagnia è ancora Nascosta,
+al sicuro nel bosco dorato di Lórien. Se i Portatori
+dell’Anello avessero sofferto della Corruzione, sarebbe
+stato possibile curare qui 1 punto Corruzione, in
+quanto la Compagnia è in una Fortezza dei Popoli
+Liberi.
+Nota: La Compagnia può liberamente entrare o
+uscire da una Fortezza assediata.
+
+La Compagnia è Rivelata da una Caccia all’Anello
+Se la Compagnia è Nascosta, la sua posizione può essere
+Rivelata dal giocatore dell’Ombra come risultato di una
+Caccia riuscita, oppure giocando certe Carte Evento.
+
+Quando la Compagnia è rivelata, girate il Segnalino
+Avanzamento Compagnia dal lato Rivelato; poi, il giocatore
+dei Popoli Liberi muove la miniatura dei Portatori dell’Anello
+come descritto nella sezione precedente, eccetto che questo
+spostamento non può mai terminare in una regione con
+una Cittadella o una Fortezza controllata dai Popoli
+Liberi.
+IMPORTANTE: una volta che la Compagnia è stata
+Rivelata e fino a quando non torna Nascosta, non
+può più essere mossa dal giocatore dei Popoli Liberi
+usando un Dado Azione con risultato Personaggio.
+Una Compagnia Rivelata è più vulnerabile a certe Carte
+Evento dell’Ombra, mirate a danneggiare i Portatori
+dell’Anello o a rallentare i progressi della Compagnia.
+Esempio: durante il secondo turno di gioco, una
+Caccia riuscita rivela la posizione della Compagnia.
+L’ultima posizione nota era Gran Burrone, ma ora
+il Cammino della Compagnia indica che essa si è
+spostata di “3” spazi.
+Il giocatore dei Popoli Liberi può muovere i Portatori
+dell’Anello attraverso i Guadi del Bruinen,
+Agrifogliere e Moria; attraversare Moria (che
+comprende una Fortezza dell’Ombra), significherebbe
+però pescare 1 Tessera Caccia in più (vedi pag.
+39). Il giocatore dei Popoli Liberi decide invece di
+muovere i Portatori dell’Anello attraverso i Guadi
+del Bruinen, Alto Passo e Via dei Goblin. Il Segnalino
+Avanzamento Compagnia è riportato allo spazio
+“0” del Cammino della Compagnia e girato sul lato
+Rivelato. La Compagnia deve essere nuovamente
+Nascosta prima di poterla muovere.
+
+

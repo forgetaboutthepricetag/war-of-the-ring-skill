@@ -1,0 +1,110 @@
+Capitolo IV: Il Turno di Gioco • 19
+
+ICONE DEI DADI AZIONE
+Popoli Liberi
+
+Volere dell’Ovest
+
+Azione
+Personaggio*
+
+Azione
+Esercito*
+
+Azione
+Mobilitazione
+
+Azione Evento
+
+Azione
+Mobilitazione/
+Esercito
+
+Azioni Speciali
+
+Ombra
+
+Occhio
+
+Azione
+Personaggio
+
+Azione Esercito
+
+Azione
+Mobilitazione
+
+Azione Evento
+
+Azione
+Mobilitazione/
+Esercito
+
+Azioni Speciali
+
+* Nota: i Dadi Azione dei Popoli Liberi hanno due facce in cui appare l’azione “Personaggio”.
+Su questi dadi, l’azione “Esercito” appare solo su una faccia, in combinazione con l’azione “Mobilitazione”.
+
+Sia l’Ombra che i Popoli Liberi perdono il dado aggiuntivo se
+il Personaggio che lo ha fornito viene eliminato dal gioco.
+
+Il giocatore dei Popoli Liberi, invece, tira la sua intera Riserva
+di Dadi Azione.
+
+Quando un giocatore guadagna (o perde) un Dado Azione, tale
+modifica alla sua riserva è applicata nel turno successivo: il dado è
+aggiunto alla riserva (o sottratto da questa) nella Fase di Recupero
+Dadi Azione e Pesca Carte Evento del turno successivo.
+
+USARE I DADI AZIONE
+
+PREPARAZIONE DELLA CACCIA E TIRO
+AZIONE
+
+Durante la Fase di Preparazione della Caccia il giocatore
+dell’Ombra piazza i dadi che desidera dedicare alla Caccia
+all’Anello nel Riquadro della Caccia.
+Se 1 o più Dadi Azione della Compagnia sono stati messi
+nel Riquadro della Caccia alla fine del turno precedente,
+l’Ombra deve piazzare un minimo di 1 dado nel Riquadro
+della Caccia.
+Il massimo numero di dadi che può piazzare nel Riquadro
+della Caccia è invece pari al numero di Compagni presenti
+nella Compagnia (notare che i Portatori dell’Anello non
+sono considerati Compagni e, quindi, non devono essere
+considerati).
+Il giocatore dell’Ombra può comunque sempre piazzare
+almeno 1 dado nel Riquadro della Caccia, anche se tutti i
+Compagni hanno lasciato la Compagnia.
+I dadi piazzati nel Riquadro della Caccia non vengono tirati,
+ma quando il giocatore dell’Ombra lancia quelli della sua
+riserva, tutti i dadi che danno come risultato un “Occhio” sono
+anch’essi immediatamente aggiunti al Riquadro della Caccia.
+
+A partire dai Popoli Liberi, i giocatori alternano lo
+svolgersi delle azioni scegliendo uno dei loro Dadi Azione
+ed effettuando l’azione resa disponibile dal risultato dello
+stesso.
+Ogni Dado Azione presenta una specifica combinazione di
+icone, ciascuna corrispondente ad una differente azione.
+Queste sono spiegate dettagliatamente più avanti nel
+Regolamento e riassunte nella Legenda dei Dadi Azione
+(vedi pag. 20; identica tabella è inoltre inclusa nelle Schede
+Riassuntive per i giocatori).
+Quando una azione è stata completata, il dado corrispondente
+si dice “usato” e viene messo da parte fino al prossimo turno,
+quando sarà nuovamente disponibile.
+Unica eccezione alla regola: ogni volta che il giocatore dei
+Popoli Liberi usa un Dado Azione per muovere la Compagnia,
+dopo aver completato l’azione deve piazzare quel dado nel
+Riquadro della Caccia, invece di metterlo da parte (notare
+che il dado ritorna al giocatore dei Popoli Liberi durante la
+Fase di Recupero Dadi Azione e Pesca Carte Evento del turno
+successivo).
+Se un giocatore, rispetto al suo avversario, ha meno Dadi
+Azione inutilizzati (solitamente è il giocatore dei Popoli Liberi
+a ritrovarsi in questa condizione), allora invece di effettuare
+una azione può decidere di passare, permettendo quindi
+all’avversario di compiere la sua azione successiva.
+
+

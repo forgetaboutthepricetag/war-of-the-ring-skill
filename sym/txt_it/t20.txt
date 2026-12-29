@@ -1,0 +1,139 @@
+20 • La Guerra dell’Anello — Seconda Edizione
+
+LEGENDA DEI DADI AZIONE
+Questa tabella offre un breve sommario delle azioni che ogni
+giocatore può intraprendere con un Dado Azione.
+
+PERSONAGGIO
+Il risultato “Personaggio” di un Dado Azione può essere
+usato per compiere una delle seguenti azioni:
+—
+
+—
+
+Muovere Comandante/Attaccare con Eserciti.
+Muovi un Esercito con un Comandante in una
+regione adiacente libera (vedi Regioni Libere,
+pag. 10); oppure attacca un Esercito nemico in
+una regione adiacente usando un Esercito con un
+Comandante.
+
+ESERCITO
+Il risultato “Esercito” di un Dado Azione può essere usato
+per compiere una delle seguenti azioni:
+—
+
+Muovere Eserciti. Muove fino a 2 diversi Eserciti
+dalla loro regione a una regione libera adiacente.
+
+—
+
+Attaccare un Esercito Nemico. Attacca un Esercito
+nemico in una regione adiacente con uno dei propri
+Eserciti (oppure conduce un Assedio oppure ancora
+una Sortita).
+
+—
+
+Giocare una Carta Evento. Gioca una Carta Evento
+Esercito dalla mano.
+
+Giocare una Carta Evento. Gioca una Carta Evento
+Personaggio dalla mano.
+
+MOBILITAZIONE
+
+Solo per i Popoli Liberi
+—
+
+Far Avanzare la Compagnia. Muovi il segnalino
+Avanzamento Compagnia una casella in avanti sul
+Cammino della Compagnia. Risolvi la Caccia per
+l’Anello e piazza i Dadi Azione usati nel Riquadro
+della Caccia.
+
+—
+
+Nascondere la Compagnia. Se la Compagnia è stata
+precedentemente Rivelata, ricorrendo a questa azione
+ora è nuovamente Nascosta.
+
+—
+
+Separare i Compagni. Separa un Compagno o
+un gruppo di Compagni dalla Compagnia. Le
+Miniature dei Compagni sono rimosse dal Riquadro
+della Compagnia e devono muoversi sulla mappa,
+percorrendo una distanza massima dalla Compagnia
+pari al numero di caselle attraversate sul Cammino
+della Compagnia sommata al più alto Livello del
+Compagno nel gruppo.
+
+—
+
+Il risultato “Mobilitazione” di un Dado Azione può essere
+usato per compiere una delle seguenti azioni:
+—
+
+Azione Diplomatica. Muovi il segnalino Politica
+delle Nazioni di una Nazione amica di una casella
+avanti sulla Tabella Politica (le Nazioni dei Popoli
+Liberi possono raggiungere la casella “In Guerra”
+solo se sono Attive).
+
+—
+
+Giocare una Carta Evento. Gioca una Carta Evento
+Mobilitazione dalla mano.
+
+Solo per le Nazioni “In Guerra”
+—
+
+Muovere Compagni. Muovi tutti i Compagni o un
+gruppo di Compagni sulla mappa, ciascuno di un
+numero di regioni pari o inferiore al più alto Livello
+del Compagno nel gruppo.
+
+Reclutare Rinforzi. Piazza rinforzi in gioco:
+—
+
+1 unità Elite in un qualsiasi Insediamento
+amico, purché libero,
+oppure
+
+—
+
+2 Comandanti in due qualsiasi diversi
+Insediamenti amici, purché liberi,
+oppure
+
+—
+
+2 unità Regolari in due qualsiasi diversi
+Insediamenti amici, purché liberi,
+oppure
+
+—
+
+1 Comandante e 1 unità Regolare in due
+qualsiasi diversi Insediamenti amici, purché
+liberi.
+
+Solo per l’Ombra
+—
+
+Muovere i Servi. Muovi tutti i Nazgûl (incluso il
+Re Stregone, se in gioco) ovunque sulla mappa (ad
+eccezione delle regioni che contengono una Fortezza
+controllata dai Popoli Liberi, a meno che questa non
+sia assediata da un Esercito dell’Ombra). Muovi la
+Bocca di Sauron (se in gioco) fino ad un massimo di 3
+regioni.
+
+Solo per l’Ombra
+—
+
+Mettere un Personaggio in gioco secondo le regole
+descritte dalla relativa Carta Personaggio.
+
+

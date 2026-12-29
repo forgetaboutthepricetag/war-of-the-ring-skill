@@ -1,0 +1,134 @@
+Capitolo VI: Eserciti e Battaglie • 27
+
+permanentemente rimossi dal gioco; non potranno
+più essere reclutati e dovrebbero essere posti in un’area
+scelta appositamente per contenere le perdite (ad
+esempio, la scatola del gioco).
+
+USARE UNA CARTA EVENTO PER RECLUTARE
+TRUPPE
+Quando si gioca una Carta Evento i cui effetti permettono
+a un giocatore di reclutare unità, tutte le normali limitazioni
+al reclutamento devono essere rispettate, con le seguenti
+eccezioni:
+—
+
+Se una carta permette al giocatore di reclutare truppe
+di una Nazione che non è ancora “In Guerra”, quel
+giocatore potrà effettivamente reclutare tali truppe.
+
+—
+
+Se la carta permette al giocatore di reclutare truppe
+in una regione con una Fortezza, l’unità potrà essere
+messa in gioco anche se la Fortezza è sotto assedio.
+A parte questo caso, una Carta Evento che permette
+di reclutare nuove unità in una specifica regione (o in
+più regioni) è soggetta al normale limite secondo cui
+un reclutamento non può essere fatto se la regione in
+questione non è libera.
+
+I Comandanti dei Popoli Liberi non possono mai stare in una
+regione senza unità dell’Esercito, quindi se un intero Esercito
+in marcia abbandona una regione, tutti i Comandanti di
+quell’Esercito devono seguire il resto delle truppe. Quando
+l’Esercito si divide, il Comandante può scegliere se seguirlo
+oppure restare indietro. Quando un giocatore usa un Dado
+Azione con risultato Personaggio per muovere un Esercito
+e l’Esercito si divide, almeno un Comandante oppure un
+Personaggio devono unirsi alle unità in movimento.
+Notare che i Personaggi (Compagni e Servi) e i Nazgûl non
+sono obbligati a muoversi con un Esercito, dato che possono
+occupare da soli una regione, ad eccezione dei casi in cui lo
+spostamento dell’Esercito venga eseguito attraverso un Dado
+Azione con risultato Personaggio.
+
+Limitazioni al Movimento
+—
+
+Esempio: la Carta Evento “I Cavalieri di Théoden”
+consente a un giocatore di reclutare truppe in una
+regione di Rohan avente un Compagno. Se c’è un
+Compagno nell’Ovestfalda, ma quella regione ospita
+anche un Esercito nemico, non è possibile reclutare lì.
+
+Nota: Un Esercito può muoversi più volte in un
+singolo turno, fin quando usi un diverso Dado
+Azione per ogni movimento.
+
+MOVIMENTO DEGLI ESERCITI
+MUOVERE UN ESERCITO
+
+Gli eserciti si muovono sul tabellone durante la fase di
+risoluzione delle azioni, usando un Dado Azione con
+risultato Esercito, oppure con risultato Personaggio se
+l’Esercito da muovere include un Personaggio o un
+Comandante, oppure ancora con una Carta Evento che
+consenta lo spostamento di Eserciti.
+Un giocatore che usa un Dado Azione Esercito può muovere
+fino a 2 diversi Eserciti, ma non può muovere lo stesso
+Esercito 2 volte.
+Un giocatore che usa un Dado Azione con risultato
+Personaggio può muovere un singolo Esercito comprendente
+almeno un Comandante o un Personaggio.
+
+—
+
+Un Esercito può muoversi solo in una regione libera
+(vedi Regioni Libere, pag. 10) o in un Insediamento
+controllato da un nemico, ma libero da unità
+dell’Esercito nemiche. Queste regioni sono definite
+“libere ai fini del movimento di un Esercito”.
+
+—
+
+Se una regione è occupata da unità nemiche non può
+essere eletta a destinazione di un Esercito, può però
+essere attaccata (vedi pag. 28).
+
+—
+
+Dopo aver mosso un Esercito in una regione, non
+potete superare il limite di ammassamento di 10 unità
+dell’Esercito.
+
+—
+
+Se l’Esercito in movimento include unità appartenenti
+a Nazioni non “In Guerra” sulla Tabella Politica (vedi
+pag. 35), questo non può entrare in una regione
+compresa entro i confini di un’altra Nazione (pur se
+amica).
+
+—
+
+Un Esercito non può mai muoversi da una regione
+all’altra oltrepassando una linea nera (indicante un
+territorio non attraversabile). Identico limite lo hanno
+Personaggi (vedi pag. 24) e Compagnia (vedi pag. 38).
+
+Un Esercito si muove semplicemente spostando le sue unità in
+una regione adiacente.
+
+Dividere un Esercito
+
+Non è obbligatorio muovere tutte le unità di un Esercito. Un
+Esercito può essere diviso in due differenti Eserciti muovendo
+in una regione adiacente solo una parte delle sue unità.
+
+Le unità da muovere, così come i Comandanti e i
+Personaggi, possono essere scelte liberamente, fintanto
+che nessuna di esse venga mossa due volte usando la
+stessa azione (incluso i movimenti effettuati grazie a
+una Carta Evento, a meno che la carta non lo vieti).
+Quindi, durante la stessa azione, non è mai possibile
+muovere un Esercito in una regione occupata da
+un altro Esercito Amico (unendo i 2 Eserciti in
+1 solo) per poi muovere il nuovo Esercito con il
+secondo movimento disponibile, poiché questa azione
+sposterebbe le unità del primo Esercito due volte. Per
+evitare di incorrere in errori, questi Eserciti dovrebbero
+restare separati fino a quando entrambi i movimenti
+non siano stati eseguiti.
+
+

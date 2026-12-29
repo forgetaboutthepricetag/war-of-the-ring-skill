@@ -1,0 +1,328 @@
+Capitolo V: Le Carte Evento • 23
+
+sono giocate durante una battaglia (per ulteriori dettagli vedi
+Risolvere una Battaglia, pag. 29).
+
+CARTE COMBATTIMENTO
+
+In aggiunta al loro specifico ruolo, tutte le Carte Evento
+contengono un testo aggiuntivo (posto in fondo alla carta)
+che descrive il loro impiego quando usate come Carte
+Combattimento.
+
+Esattamente come gli effetti delle Carte Evento, gli effetti delle
+Carte Combattimento alterano le normali regole del gioco,
+e il testo della carta ha sempre la precedenza sulle regole. Le
+Carte Evento usate come Carte Combattimento devono essere
+sempre immediamente scartate dopo l’uso.
+
+Giocare una Carta Evento come Carta Combattimento
+non richiede di intraprendere un’azione, diversamente
+dal giocarla come Carta Evento. Le Carte Combattimento
+
+L E C A RT E E V E N TO
+Carte Evento dei Popoli Liberi
+
+1
+
+Nome dell’Evento
+
+1
+
+Tipo della Carta
+
+2
+
+Prerequisito
+dell’Evento (se
+presente)
+
+3
+
+Carte Evento dell’Ombra
+
+BASTONE
+
+1
+
+2
+
+DELLO
+
+VERMILINGUO
+
+STREGONE
+
+4
+
+Condizione per
+Scartare l’Evento (se
+presente)
+
+5
+
+Informazioni per
+Partite a Più Giocatori
+(se presente)
+
+7
+
+Nome della Carta
+Combattimento
+
+8
+
+Prerequisito del
+Combattimento (se
+presente)
+
+9
+
+Testo del
+Combattimento
+
+3 Mettila in gioco sul tavolo se
+
+Saruman è in gioco.
+
+3 Mettila in gioco sul tavolo se
+
+4 Quando “Vermilinguo” è in gioco,
+
+Gandalf il Grigio si trova nella
+Compagnia.
+4 Puoi scartare “Bastone dello
+Stregone” per impedire al
+giocatore dell'Ombra di pescare
+una Tessera Caccia.
+5 Devi immediatamente scartare
+questa carta se Gandalf il Grigio
+lascia la Compagnia.
+
+la Nazione di Rohan non può
+essere attivata eccetto che da una
+abilità speciale di un Compagno,
+dalla dichiarazione della
+Compagnia a Edoras o al Fosso di
+Helm, o da un attacco a Edoras o
+al Fosso di Helm.
+5 Devi scartare questa carta dal tavolo
+non appena Rohan viene attivata
+o Saruman viene eliminato.
+6
+
+6
+
+Descrizione
+dell’Evento
+
+6
+2
+
+SERVITORE DEL
+FUOCO SEGRETO
+
+FETORE IMMONDO
+
+7
+
+7
+
+Giocala se il Comando 8
+totale dei Nazgûl è pari o
+superiore a 1.
+Se il totale del Comando dei 9
+Nazgûl è pari o superiore al totale
+del Comando dei Popoli Liberi,
+il Tiro Comando di questi ultimi
+viene annullato.
+10 3
+
+Giocala se Gandalf partecipa 8
+alla battaglia.
+Aggiungi 1 al tuo Tiro 9
+Combattimento.
+10 3
+11 8/24
+
+11 22/24
+
+Tipi di Carte Evento dei Popoli Liberi
+
+10 Numero Iniziativa
+11 Numero della Carta
+
+Tipi di Carte Evento dell’Ombra
+
+MANTELLI
+ELFICI
+
+L’ULTIMA
+BATTAGLIA
+
+LIBRO DI
+MAZARBUL
+
+LA TANA DI
+SHELOB
+
+RITORNO A
+VALINOR
+
+MINACCE E
+PROMESSE
+
+La Tessera Caccia Speciale
+“Mantelli Elfici” è ora in gioco.
+Aggiungi la tessera alla Riserva
+della Caccia quando la Compagnia
+è sul Cammino di Mordor.
+
+Mettila in gioco sul tavolo se
+Aragorn è con un Esercito dei
+Popoli Liberi in una regione
+fuori dai confini di una Nazione
+dei Popoli Liberi.
+Quando questa carta è in gioco, i
+Dadi Azione usati per muovere la
+Compagnia non sono aggiunti al
+Riquadro della Caccia.
+Devi scartare questa carta dal
+tavolo non appena la Compagnia
+viene dichiarata o rivelata.
+
+Muovi tutti i Compagni che non
+sono nella Compagnia, o parte di
+essi.
+Quindi, se un Compagno si trova
+nell'Erebeor o sugli Ered Luin,
+attiva la Nazione dei Nani e
+spostala sullo spazio “In Guerra”
+della Tabella Politica.
+
+La Tessera Caccia Speciale “La
+Tana di Shelob” è ora in gioco.
+Aggiungi la tessera alla Riserva
+della Caccia quando la Compagnia
+è sul Cammino di Mordor.
+
+Giocala se controlli almeno una
+Fortezza degli Elfi.
+Per ogni regione con una
+Fortezza Elfica che non è
+assediata, tira un numero di dadi
+pari al numero di unità d'Esercito
+degli Elfi presenti in quella
+regione (fino a un massimo di 5);
+per ogni risultato di “6” infliggi
+1 colpo contro gli Eserciti nemici
+presenti in quelle regioni.
+
+Mettila in gioco sul tavolo.
+Quando “Minacce e Promesse”
+è in gioco, il giocatore dei Popoli
+Liberi non può far avanzare una
+Nazione sulla Tabella Politica
+usando un Dado Azione con
+risultato Mobilitazione.
+Devi scartare questa carta dal
+tavolo quando una Nazione dei
+Popoli Liberi avanza sulla Tabella
+Politica o per via di un attacco o
+per via di un'abilita speciale di
+un Compagno.
+
+Personaggio
+
+Esercito
+
+Mobilitazione
+
+Personaggio
+
+Retro delle Carte Evento dei Popoli Liberi
+
+Esercito
+
+Mobilitazione
+
+Retro delle Carte Evento dell’Ombra
+
+POSIZIONE
+
+VANTAGGIOSA
+E’ UN DONO
+Il giocatore dell'Ombra tira
+un massimo di 3 dadi al suo Tiro
+Combattimento.
+
+3
+
+3
+1/24
+
+Personaggio
+
+UNO PER L’OSCURO
+SIRE
+
+Giocala se l'Esercito in difesa è
+entro i confini di una Nazione
+dei Popoli Liberi.
+Sottrai 1 da tutti i dadi del Tiro
+Combattimento del giocatore
+dell'Ombra (un “6” colpisce
+sempre).
+
+LUCE DEL GIORNO
+
+Giocala se l'Esercito in
+difesa è nella stessa Regione
+della Compagnia.
+Aggiungi 1 al tuo Tiro
+Combattimento e al tuo Tiro
+Comando.
+
+3
+1/24
+
+3
+4/24
+
+Strategia
+
+SCONTRO MORTALE
+
+DIAVOLERIA DI
+
+ORTHANC
+Giocala se un unità d'Esercito
+di Isengard è in battaglia e se
+l'esercito in difesa è in una Fortezza.
+Aggiungi 1 al tuo Tiro
+Combattimento.
+
+Entrambi gli Eserciti
+aggiungono 2 al loro Tiro
+Combattimento e al loro Tiro
+Comando.
+
+Giocala se l'Esercito in
+difesa è nella stessa regione della
+Compagnia.
+Aggiungi 1 al tuo Tiro
+Combattimento e al tuo Tiro
+Comando.
+3
+1/24
+
+Personaggio
+
+3
+1/24
+
+5/24
+
+Strategia
+
+

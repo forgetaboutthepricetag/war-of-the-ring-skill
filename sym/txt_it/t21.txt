@@ -1,0 +1,108 @@
+Capitolo IV: Il Turno di Gioco • 21
+
+Un giocatore può sempre scegliere di saltare un’azione e
+scartare uno dei suoi Dadi Azione senza sfruttarne gli effetti,
+invece di usare quel dado per compiere un’Azione.
+
+EVENTO
+Il risultato “Evento” di un Dado Azione può essere usato
+per compiere una delle seguenti azioni:
+—
+
+Pescare una Carta Evento. Pesca una Carta Evento
+da un Mazzo Evento a scelta.
+
+—
+
+Giocare una Carta Evento. Gioca una qualsiasi
+Carta Evento dalla mano, indipendentemente dal
+suo tipo (Strategia o Personaggio).
+
+MOBILITAZIONE/
+ESERCITO
+Scegli una tra le azioni possibili elencate alle voci
+“Mobilitazione” e “Esercito”.
+
+SPECIALE
+Il risultato “Speciale” dei dadi dell’Ombra e di quelli dei
+Popoli Liberi si risolvono differentemente:
+
+OCCHIO DI SAURON
+Tutti i dadi che mostrano l’Occhio devono essere piazzati
+nel Riquadro della Caccia.
+
+VOLERE DELL’OVEST
+—
+
+—
+
+Prima di compiere un’azione, un risultato “Volere
+dell’Ovest” può essere modificato in qualsiasi altro
+risultato, a scelta del giocatore dei Popoli Liberi, e
+può essere poi usato per produrre gli stessi effetti
+del risultato scelto.
+Il risultato “Volere dell’Ovest” può anche essere
+usato per mettere in gioco Gandalf il Bianco o
+Aragorn – Erede di Isildur, secondo le regole
+descritte dalla relativa Carta Personaggio.
+
+Se un giocatore termina le azioni a sua disposizione prima
+dell’altro, l’avversario può intraprendere le sue rimanenti
+azioni una dopo l’altra.
+
+GLI ANELLI ELFICI
+
+All’inizio del gioco, il giocatore dei Popoli Liberi riceve 3
+segnalini rappresentanti i 3 Anelli Elfici del Potere.
+Questi deve conservare ciascun segnalino nel Riquadro degli
+Anelli Elfici sul tabellone, con il lato “Anello” rivolto verso l’alto,
+fino a quando non decide di usarlo.
+Quando il Giocatore dei Popoli Liberi usa un Anello Elfico, mette
+a faccia in giù il segnalino in modo che si mostri il lato “Occhio
+Fiammeggiante”, e lo passa quindi al giocatore dell’Ombra.
+Quando il giocatore dell’Ombra userà quello stesso segnalino,
+questo verrà eliminato dal gioco.
+Ogni segnalino Anello Elfico/Occhio può essere quindi usato dal
+suo possessore solo una volta, nel seguente modo:
+Quando un giocatore sta per compiere un’azione durante
+la fase di Risoluzione delle Azioni, può usare 1 Anello
+Elfico per cambiare il risultato di 1 dei suoi Dadi Azione
+inutilizzati in un altro risultato a sua scelta.
+Dopo che un giocatore ha usato un Anello Elfico per
+modificare il risultato di un dado, risolve poi le azioni da
+intraprendere come di consueto, ovvero scegliendo di usare
+il risultato di uno qualsiasi dei suoi Dadi Azione (e non
+necessariamente quello che è stato modificato per mezzo
+dell’Anello Elfico).
+L’uso degli Anelli Elfici è soggetto alle seguenti restrizioni:
+—
+
+Un giocatore può utilizzare un solo Anello Elfico
+durante il corso di un singolo turno.
+
+—
+
+Il giocatore dei Popoli Liberi non può usare un Anello
+Elfico per cambiare il risultato di un Dado Azione in un
+risultato “Volere dell’Ovest”.
+
+—
+
+Il giocatore dell’Ombra può usare un Anello Elfico
+per modificare il risultato di un dado in un risultato
+“Occhio” (quel dado è immediatamente posizionato
+nel Riquadro della Caccia). Ciò non conta come
+un’azione, per cui può scegliere una azione come di
+norma. Tuttavia, non può fare il contrario, cioè usare
+un Anello Elfico per modificare il risultato di un Dado
+Azione che mostri il risultato “Occhio”.
+
+Segnalini degli Anelli Elfici
+
+Fronte: controllato dal
+giocatore dei Popoli Liberi
+
+Retro: controllato dal
+giocatore dell’Ombra
+
+

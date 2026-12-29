@@ -1,0 +1,127 @@
+40 • La Guerra dell’Anello — Seconda Edizione
+
+C A P I TO L O I X :
+
+Alcune Tessere Caccia presentano delle icone speciali:
+
+LA CACCIA
+A L L’ A N E L L O
+
+—
+
+L’icona dell’Occhio
+rappresenta un valore numerico
+variabile (vedi Determinare il Danno della Caccia, pag. 41).
+
+—
+
+L’icona Rivelazione
+stata scovata da Sauron.
+
+M
+
+TESSERE CACCIA SPECIALI
+
+entre la Compagnia è in viaggio per raggiungere
+in gran segreto Monte Fato, Sauron cerca senza
+sosta i Portatori dell’Anello e i loro Compagni.
+L’Oscuro Signore presta orecchio alle dicerie e invia le sue
+spie nella speranza di reclamare, alfine, il suo Tesoro da
+tempo perduto. In La Guerra dell’Anello, questi sforzi sono
+rappresentati dalla Caccia all’Anello.
+
+LA RISERVA DELLA CACCIA
+La Riserva della Caccia è un insieme di tessere di cartone,
+ognuna rappresentante gli effetti di una Caccia riuscita. Queste,
+all’inizio della partita, dovrebbero essere poste in un contenitore
+opaco (come una tazza), dato che bisogna pescare una tessera a
+caso ogni volta che una Caccia ha successo.
+Se in un qualsiasi momento tutte le tessere nella Riserva della
+Caccia sono state usate, rimettete tutte le Tessere Standard
+(beige) nella Riserva; non rimetteteci, però, quelle Speciali (blu
+e rosse) o qualsiasi altra tessera che sia stata “permanentemente
+rimossa” dal gioco per effetto di qualche Carta Evento.
+
+Le Tessere Caccia Speciali (blu per la Compagnia e rosso per
+l’Ombra) sono messe da parte all’inizio della partita, ed
+entrano in gioco solo per mezzo di una Carta Evento.
+Quando queste Carte Evento sono giocate, la Tessera Caccia
+Speciale in questione è messa al sicuro fino a quando la
+Compagnia non entri a Mordor (vedi pag. 43); quando ciò
+accade, tali tessere vengono aggiunte alla Riserva della Caccia.
+Se la Compagnia si trova già sul Cammino di Mordor quando
+una Tessera Speciale entra in gioco, aggiungete immediatamente
+tale tessera alla Riserva della Caccia.
+Alcune delle Tessere Caccia Speciali indicano un valore negativo
+o un valore casuale, descritto come segue:
+—
+
+Un valore negativo (-2 o -1) indica che non viene
+inflitto alcun Danno della Caccia e che il valore mostrato
+va sottratto dagli attuali punti Corruzione dei Portatori
+dell’Anello sul Cammino della Compagnia (fino a un
+minimo di 0).
+
+—
+
+indica che il Danno della Caccia
+Un’icona Dado
+è pari al risultato del tiro di un dado (lanciate solo
+dopo che la tessera è stata rivelata). Una simile Tessera
+è considerata essere una tessera numerata per tutti gli
+effetti di una carta Evento.
+
+—
+
+Tutte le Tessere Caccia Speciali dell’Ombra mostrano
+al loro angolo inferiore destro
+una piccola icona Stop
+(vedi più avanti).
+
+TESSERE CACCIA STANDARD
+
+Molte delle Tessere Caccia Standard (beige) riportano un
+valore numerico variabile da 0 a 3. Questo valore rappresenta
+l’efficacia di una Caccia riuscita e viene detto Danno della
+Caccia.
+
+DARE LA CACCIA ALLA
+COMPAGNIA
+
+LE TESSERE CACCIA
+
+2
+1
+
+IL TIRO PER LA CACCIA
+3
+
+Il colore dello sfondo indica il tipo di tessera:
+beige=Standard blu=Compagnia rosso=Ombra
+1
+
+Icona Rivelazione (se presente)
+
+2
+
+Danno della Caccia
+
+3
+
+Icona Stop (se presente)
+
+indica che la Compagnia è
+
+Ogni volta che il giocatore dei Popoli Liberi muove
+la Compagnia, il giocatore dell’Ombra tira i dadi per
+determinare l’effetto della Caccia.
+L’effetto della Caccia è determinato come segue:
+Per prima cosa, il giocatore dell’Ombra determina il Livello
+di Caccia. Il Livello di Caccia è pari al numero totale di Dadi
+Azione dell’Ombra nel Riquadro della Caccia.
+Nota: questi dadi sono stati piazzati nel Riquadro
+della Caccia dal giocatore dell’Ombra durante la fase di
+Preparazione della Caccia, e a questi si sono aggiunti quelli
+con risultato Occhio lanciati durante la fase Tiro Azione.
+
+

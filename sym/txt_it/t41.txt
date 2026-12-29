@@ -1,0 +1,136 @@
+Capitolo IX: La Caccia all’Anello • 41
+
+Poi, il giocatore dell’Ombra esegue un Tiro per la Caccia,
+lanciando, cioè, un numero di Dadi Combattimento pari al
+suo Livello di Caccia. Per ogni risultato pari a “6” ottiene un
+successo.
+
+EFFETTI DELLA CACCIA QUANDO SI
+DICHIARA O SI RIVELA LA COMPAGNIA
+Quando il giocatore dei Popoli Liberi dichiara la
+Compagnia, certe abilità ed eventi possono costringerlo
+a pescare una Tessera Caccia. Quando ciò accade,
+ignorate l’eventuale icona Rivelazione presente sulla
+tessera pescata se la Compagnia è stata dichiarata in una
+Cittadella o Fortezza dei Popoli Liberi.
+
+Non possono essere lanciati più di 5 dadi per un Tiro per
+la Caccia: un Livello di Caccia superiore a 5 non aggiunge
+ulteriori dadi al tiro.
+
+Modificatori al Tiro per la Caccia
+
+Se la Compagnia si è mossa più di una volta in un turno, la
+Caccia diventa più facile.
+
+Quando la Compagnia è rivelata, se il giocatore dei
+Popoli Liberi è costretto a pescare più Tessere Caccia
+a causa della presenza di una Fortezza dell’Ombra,
+eventi o abilità, l’effetto di ciascuna tessera viene risolto
+completamente prima di applicare quello della successiva.
+Prima il giocatore risolve l’effetto della tessera che ha fatto
+sì che la Compagnia venisse rivelata, poi risolve tutte le
+tessere relative ad eventi ed abilità. Infine, risolve le tessere
+pescate a causa delle Fortezze dell’Ombra.
+
+Per ogni Dado Azione che il giocatore dei Popoli Liberi
+ha messo nel Riquadro della Caccia (1 Dado Azione dei
+Popoli Liberi è messo in questo riquadro dopo ogni
+movimento della Compagnia, vedi Muovere la Compagnia,
+pag. 37), il giocatore dell’Ombra aggiunge +1 al risultato
+di ciascun dado del suo Tiro per la Caccia.
+Se il risultato di un dado è pari o superiore a “6”, ottiene un
+successo.
+
+Esempio: una Tessera Caccia rivela la
+Compagnia a Moria, e la carta “Balrog di
+Moria” entra in gioco. Vengono pescate 3
+Tessere Caccia (1 per la Caccia, 1 per il Balrog,
+e 1 per la Fortezza dell’Ombra). Prima di
+tutto, il giocatore applica tutti gli effetti dovuti
+alla prima Tessera Caccia (quella che ha
+permesso di rivelare la Compagnia), poi passa
+agli effetti della tessera pescata a causa della
+carta Balrog, infine risolve gli effetti della
+tessera pescata per via della Fortezza.
+
+Esempio: quando la Compagnia si muove per la
+prima volta nel corso di un turno, il giocatore
+dell’Ombra deve ottenere almeno un “6” per riuscire
+in una Caccia. Se la Compagnia si muove una
+seconda volta (dopo che il giocatore dei Popoli Liberi
+ha usato un Dado Azione per il primo movimento
+piazzandolo, dunque, nel Riquadro della Caccia),
+al giocatore dell’Ombra basta un “5” o un “6” per
+riuscire nella Caccia.
+Nota: un risultato di “1” è sempre un
+fallimento, indipendentemente dai modificatori.
+
+Ritirare per la Caccia
+
+La presenza dei Servi di Sauron e delle sue Fortezze rende i
+movimenti della Compagnia sempre più pericolosi.
+Se, durante la Caccia, i Portatori dell’Anello sono in una
+regione che include:
+
+Anche i dadi ritirati beneficiano del bonus +1 per ogni
+dado dei Popoli Liberi presente nel Riquadro della Caccia.
+
+DETERMINARE IL DANNO DELLA CACCIA
+
+—
+
+Una Fortezza controllata dal giocatore dell’Ombra;
+
+—
+
+Una o più unità dell’Esercito dell’Ombra;
+
+Se il giocatore dell’Ombra ottiene almeno un successo con
+il suo Tiro per la Caccia (inclusi i Ritiri), la Caccia è riuscita
+e il giocatore dell’Ombra pesca una tessera dalla Riserva della
+Caccia:
+
+—
+
+Uno o più Nazgûl;
+
+—
+
+Se la tessera è numerata, il suo valore rappresenta il
+Danno della Caccia inflitto alla Compagnia;
+
+—
+
+Se la tessera mostra un Occhio, il Danno della Caccia è
+pari al numero di successi ottenuti nel Tiro della Caccia
+(se questa tessera è stata pescata per via dell’ingresso
+o dell’abbandono di una Fortezza dell’Ombra da
+parte della Compagnia, o a causa di una Carta Evento,
+l’Occhio vale 0);
+
+—
+
+Se la tessera mostra l’icona Rivelazione, la Compagnia
+è Rivelata dopo la risoluzione di qualsiasi altro effetto.
+
+allora il giocatore dell’Ombra può, dopo il Tiro per la Caccia,
+ritirare 1 dado del Tiro per la Caccia fallito per ognuna delle
+sopracitate condizioni verificatesi.
+Esempio (a): 3 unità dell’Esercito e 2 Nazgûl si
+trovano in una regione che ospita la miniatura della
+Compagnia, per cui il giocatore dell’Ombra può
+ritirare 2 dadi (1 per via della presenza delle unità
+dell’Esercito e 1 per via dei Nazgûl).
+Esempio (b): vi sono 1 Nazgûl, 4 unità dell’Esercito
+e 1 Fortezza dell’Ombra nella stessa regione dove
+si trova la miniatura della Compagnia, per cui il
+giocatore dell’Ombra può ritirare 3 dadi (tutte le
+condizioni elencate prima sono verificate).
+
+EFFETTI DELLA CACCIA
+
+Per determinare gli effetti di una Caccia riuscita, seguite, in
+ordine, i seguenti passi:
+
+

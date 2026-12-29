@@ -1,3 +1,4 @@
+import re
 """Baut die englische Fassung von web/data als web/data/en (nach gen_web.py).
 Quellen: i18n/en_strings.json (DE→EN je Skill-Text), i18n/anchors_en.json (DE-Anker→EN-Seite/Anker im offiziellen EN-Regelheft),
 i18n/kartenzeilen_en.json (Kartentextzeilen), i18n/karten_de_en.json (offizielle EN-Karten- und Kampfkartennamen laut Almanach),
@@ -6,12 +7,17 @@ import copy, glob, html, json, os, re, shutil, sys
 sys.path.insert(0, "/home/claude/skill")
 import aufbau, cards, excerpts, pages, rules, spielhilfe
 
-SK = "/home/claude/skill"; I = f"{SK}/i18n"; SRC = f"{SK}/web/data"; OUT = f"{SK}/web/data/en"
-ENTXT = "/home/claude/sym/ocr_en"
-T = json.load(open(f"{I}/en_strings.json", encoding="utf8"))
-A = json.load(open(f"{I}/anchors_en.json", encoding="utf8"))
-KZ = json.load(open(f"{I}/kartenzeilen_en.json", encoding="utf8"))
-KN = json.load(open(f"{I}/karten_de_en.json", encoding="utf8"))
+import i18n_conf
+SK = "/home/claude/skill"; I = f"{SK}/i18n"; SRC = f"{SK}/web/data"
+LANG = sys.argv[1] if len(sys.argv) > 1 and not sys.argv[1].startswith("-") else "en"
+CF = i18n_conf.CONF[LANG]
+OUT = f"{SK}/web/data/{LANG}"
+ENTXT = CF["txt"]
+T = json.load(open(f"{I}/{CF['strings']}", encoding="utf8"))
+A = json.load(open(f"{I}/{CF['anchors']}", encoding="utf8"))
+KZ = json.load(open(f"{I}/{CF['kartenzeilen']}", encoding="utf8"))
+KN = json.load(open(f"{I}/{CF['karten']}", encoding="utf8"))
+OFF = set(CF.get("official_lines", [])) | (set(json.load(open(f"{I}/{CF['official_file']}", encoding="utf8"))) if CF.get("official_file") else set())  # DE-Kartenzeilen mit offiziellem Wortlaut in dieser Sprache
 MISS = []
 
 def tr(s):
@@ -20,13 +26,19 @@ def tr(s):
     if s in KZ: return KZ[s]
     MISS.append(s); return s
 
-CARD_SRC = ("Event card", "Minion card", "Companion card", "Combat card")
+CARD_SRC = CF["card_src"]
+FAQ_RE = re.compile(r"^Offizielle FAQ v1\.2 \(Ares Games, 09\.09\.2014, Englisch\), S\. (\d+): „(.+)“$")
 def hint(h):
-    h = dict(h); de_p, de_a = h.get("p"), h.get("a")
+    if isinstance(h, list): return [hint(x) for x in h]
+    h0 = h; h = dict(h); de_p, de_a = h.get("p"), h.get("a")
+    if h.get("q"):
+        m = FAQ_RE.match(h["src"]); assert m, h["src"]
+        if CF["faq_quote_only"]: return dict(t=h["q"], p=None, a=None, src=CF["faq_src"].format(n=m.group(1), s=m.group(2)))
+        return dict(t=tr(h["t"]), p=None, a=None, q=h["q"], src=CF["faq_src"].format(n=m.group(1), s=m.group(2)))
     h["t"] = tr(h.get("t")); h["src"] = tr(h.get("src")) if h.get("src") else h.get("src")
     if de_p and de_a:
         x = A[f"{de_p}|{de_a}"]; h["p"], h["a"] = x["p"], x["a"]
-    if h.get("src") and h["src"].startswith(CARD_SRC): h["tr"] = 1
+    if h.get("src") and h["src"].startswith(CARD_SRC) and not (OFF and all(l in OFF for l in (h0.get("t") or "").split("\n"))): h["tr"] = 1
     return h
 
 def node_tr(n):
@@ -54,11 +66,11 @@ def en_excerpt(page, kap, anchors, karte=None, faq=None):
     if h is None: return None
     h = re.sub(r"<style>.*?</style>", "", h, flags=re.S)
     h = trim_ctx(h)
-    h = h.replace("Regelheft, Seite ", "Rulebook, page ").replace(", S. ", ", p. ").replace("Zusatz: Almanach (Roy & Ivar), Abschnitt", "Addition: Card Almanac, section")
-    h = re.sub(r"section „(.*?)“", r"section “\1”", h)
+    for a, b in CF["ex_repl"]: h = h.replace(a, b)
+    h = re.sub(CF["ex_sect_re"], CF["ex_sect_sub"], h)
     return h
 
-SENT = re.compile(r"(?<=[.!?:])\s+(?=[A-Z“(])")
+SENT = re.compile(r"(?<=[.!?:])\s+(?=[A-ZÀ-ÝĄĆĘŁŃÓŚŹŻ“«¿¡(])")
 def trim_ctx(h):
     """EN-Textfassung hat lange Absätze: vor und nach der Markierung nur je einen Satz zeigen."""
     def fix(m):
@@ -72,13 +84,12 @@ def trim_ctx(h):
         return "[…]<br>" + head + pre2 + mark + post2 + "<br>[…]"
     return re.sub(r"\[…\]<br>(.*?)(<mark[^>]*>.*?</mark>)(.*?)<br>\[…\]", fix, h, flags=re.S)
 
-ALM_ED = "Card Almanac v98 (Roy & Ivar, English), additional rule, not in the rulebook"
 def faq_en(f):
-    f = dict(f); f["edition"] = ALM_ED; f["url"] = "War of the Ring Card Almanac v98 (project file)"
+    f = dict(f); f["edition"] = CF["alm_ed"]; f["url"] = CF["alm_url"]
     t = f.get("text", "")
-    t = t.replace(" (Karte „Through a Day and a Night“ A 12: eine belagerte Armee kann die Festung nicht verlassen)", " (card “Through a Day and a Night” A 12: a besieged Army cannot leave the Stronghold)")
-    t = re.sub(r"„(.*?)“", r"“\1”", t)
-    f["text"] = t.replace("(Karte „Through a Day and a Night“ A 12: eine belagerte Armee kann die Festung nicht verlassen)", "(card “Through a Day and a Night” A 12: a besieged Army cannot leave the Stronghold)")
+    t = t.replace(" (Karte „Through a Day and a Night“ A 12: eine belagerte Armee kann die Festung nicht verlassen)", CF["alm_note"])
+    t = re.sub(r"„(.*?)“", CF["q_sub"], t)
+    f["text"] = t
     return f
 
 def main():
@@ -115,7 +126,7 @@ def main():
         h = en_excerpt(page, kap_en(page) if anchors else x["kap"], anchors, karte, faq)
         if h is None: nofx.append(rid)
         else: open(f"{OUT}/auszug/{rid}.html", "w", encoding="utf8").write(h)
-        if karte: x["tr"] = 1
+        if karte and not (OFF and all(l in OFF for l in r["karte"]["lines"])): x["tr"] = 1
         if faq: x["faq"] = faq
         RE[rid] = x
     json.dump(RE, open(f"{OUT}/regeln.json", "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))
@@ -140,17 +151,19 @@ def main():
     M["hilfe"] = [[tr(l), k] for l, k in M["hilfe"]]
     M["aufbau"] = {n: [dict(t=tr(s["t"]), q=tr(s["q"])) for s in st] for n, st in M["aufbau"].items()}
     M["img"] = {s: {tr(l): f for l, f in m.items()} for s, m in M["img"].items()}
-    M["lang"] = "en"
+    M["lang"] = LANG
     json.dump(M, open(f"{OUT}/manifest.json", "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))
     miss = sorted(set(MISS))
     n = sum(len(fs) for _, _, fs in os.walk(OUT))
-    print(f"EN: {n} Dateien | fehlende Übersetzungen {len(miss)} | Auszüge ohne Anker {len(nofx)} {nofx[:5]}")
+    print(f"{LANG.upper()}: {n} Dateien | fehlende Übersetzungen {len(miss)} | Auszüge ohne Anker {len(nofx)} {nofx[:5]}")
     for s in miss[:10]: print("  FEHLT:", s[:100])
     return not miss and not nofx
 
-REG={'Erebor':'Erebor','Ered Luin':'Ered Luin','Eisenberge':'Iron Hills','Graue Anfurten':'Grey Havens','Bruchtal':'Rivendell','Waldlandreich':'Woodland Realm','Lórien':'Lórien','Minas Tirith':'Minas Tirith','Dol Amroth':'Dol Amroth','Osgiliath':'Osgiliath','Pelargir':'Pelargir','Bree':'Bree','Carrock':'Carrock','Thal':'Dale','Nordhöhen':'North Downs','Auenland':'The Shire','Edoras':'Edoras','Furten des Isen':'Fords of Isen','Helms Klamm':'Helm’s Deep','Orthanc':'Orthanc','Nördliches Dunland':'North Dunland','Südliches Dunland':'South Dunland','Barad-Dûr':'Barad-Dûr','Dol Guldur':'Dol Guldur','Gorgoroth':'Gorgoroth','Minas Morgul':'Minas Morgul','Moria':'Moria','Gundabadberg':'Mount Gundabad','Nurn':'Nurn','Morannon':'Morannon','Weit-Harad':'Far Harad','Nah-Harad':'Near Harad','Nördliches Rhûn':'North Rhûn','Südliches Rhûn':'South Rhûn','Umbar':'Umbar'}
-TYP = {"Charakter": "Character", "Armee": "Army", "Rekrutierung": "Muster"}
-SP_EN = {"B": "both", "G": "Gondor", "R": "Rohan", "H": "Witch-king", "Sa": "Saruman"}
+REG_EN={'Erebor':'Erebor','Ered Luin':'Ered Luin','Eisenberge':'Iron Hills','Graue Anfurten':'Grey Havens','Bruchtal':'Rivendell','Waldlandreich':'Woodland Realm','Lórien':'Lórien','Minas Tirith':'Minas Tirith','Dol Amroth':'Dol Amroth','Osgiliath':'Osgiliath','Pelargir':'Pelargir','Bree':'Bree','Carrock':'Carrock','Thal':'Dale','Nordhöhen':'North Downs','Auenland':'The Shire','Edoras':'Edoras','Furten des Isen':'Fords of Isen','Helms Klamm':'Helm’s Deep','Orthanc':'Orthanc','Nördliches Dunland':'North Dunland','Südliches Dunland':'South Dunland','Barad-Dûr':'Barad-Dûr','Dol Guldur':'Dol Guldur','Gorgoroth':'Gorgoroth','Minas Morgul':'Minas Morgul','Moria':'Moria','Gundabadberg':'Mount Gundabad','Nurn':'Nurn','Morannon':'Morannon','Weit-Harad':'Far Harad','Nah-Harad':'Near Harad','Nördliches Rhûn':'North Rhûn','Südliches Rhûn':'South Rhûn','Umbar':'Umbar'}
+REG = CF.get("reg") or REG_EN
+H = CF["hilfe"]
+TYP = H["typ"]
+SP_EN = H["sp"]
 STYLE_CLASS = "x"
 def hilfe_en(k):
     e = html.escape
@@ -160,29 +173,31 @@ def hilfe_en(k):
             side = k[-1]; out = []
             for d, info in cards.DECKINFO.items():
                 if info["side"] != side: continue
-                stapel = "Strategy cards" if any(c["typ"] != "Charakter" for c in cards.DECKS[d]) else "Character cards"
-                rows = "".join(f"<tr><td>{c['n']}</td><td>{e(KN['karten'][c['title']])}<br><small>Combat: {e(KN['kampf'][c['kname']])}</small></td><td>{TYP[c['typ']]}<br><small>{SP_EN.get(c['sp'], c['sp'])}</small></td></tr>" for c in cards.DECKS[d])
-                out.append(f"<h4>{stapel} ({len(cards.DECKS[d])})</h4><table><tr><th>No.</th><th>Title</th><th>Type<br><small>Player 3/4</small></th></tr>{rows}</table>")
-            inhalt, quelle = "".join(out), "Card names: official English names (Card Almanac); card types: Rulebook p. 23"
+                stapel = H["strat"] if any(c["typ"] != "Charakter" for c in cards.DECKS[d]) else H["char"]
+                rows = "".join(f"<tr><td>{c['n']}</td><td>{e(KN['karten'][c['title']])}{H['mark'] if c['title'] in KN.get('inoff_karten', []) else ''}<br><small>{H['combat']}{e(KN['kampf'][c['kname']])}{H['mark'] if c['kname'] in KN.get('inoff_kampf', []) else ''}</small></td><td>{TYP[c['typ']]}<br><small>{SP_EN.get(c['sp'], c['sp'])}</small></td></tr>" for c in cards.DECKS[d])
+                out.append(f"<h4>{stapel} ({len(cards.DECKS[d])})</h4><table><tr><th>{H['no']}</th><th>{H['title']}</th><th>{H['type']}</th></tr>{rows}</table>")
+            inhalt, quelle = "".join(out) + H.get("names_note", ""), H["names_src"]
         elif k == "kampfeffekte":
             out = []
             for side in "FS":
                 rows = ""
                 for name, ef in cards.KAMPF[side].items():
                     n = sum(1 for c in cards.alle(side) if c["kname"] == name)
-                    cond = (KZ.get(ef["cond"]) or tr(ef["cond"])) if ef["cond"] else "none"
-                    rows += f"<tr><td>{e(KN['kampf'][name])}</td><td>{e(cond)}</td><td>{n}</td></tr>"
-                out.append(f"<h4>{'Free Peoples' if side == 'F' else 'Shadow'}</h4><table><tr><th>Effect</th><th>Play condition</th><th>Cards</th></tr>{rows}</table>")
-            inhalt, quelle = "".join(out) + '<p><small>Play conditions translated from the German cards, not the official English wording.</small></p>', "Combat card effects of the Event cards; rules: Rulebook p. 29"
+                    cond = (KN.get("conds", {}).get(name) or KZ.get(ef["cond"]) or tr(ef["cond"])) if ef["cond"] else H["none"]
+                    rows += f"<tr><td>{e(KN['kampf'][name])}{H['mark'] if name in KN.get('inoff_kampf', []) else ''}</td><td>{e(cond)}</td><td>{n}</td></tr>"
+                out.append(f"<h4>{H['fv'] if side == 'F' else H['sh']}</h4><table><tr><th>{H['eff']}</th><th>{H['cond']}</th><th>{H['cards']}</th></tr>{rows}</table>")
+            inhalt, quelle = "".join(out) + H["kampf_note"], H["kampf_src"]
         elif k == "startaufstellung":
             rows = {}
-            NAT = {"Zwerge": "Dwarves", "Elben": "Elves", "Gondor": "Gondor", "Der Norden": "The North", "Rohan": "Rohan", "Isengart": "Isengard", "Sauron": "Sauron", "Südländer & Ostlinge": "Southrons & Easterlings"}
-            fix = lambda s: s.replace("Reguläre", "Regular").replace("Anführer", "Leader")
+            NAT = H["nat"]
+            def fix(s):
+                for x, y in H.get("fix_re", []): s = re.sub(x, y, s)
+                return s.replace("Reguläre", H["regular"]).replace("Elite", H["elite"]).replace("Anführer", H["leader"])
             for n_, reg, fig in aufbau.ARMEEN: rows.setdefault(n_, []).append(f"<tr><td>{e(REG[reg])}</td><td>{fix(fig)}</td></tr>")
-            for n_, fig in aufbau.VERST: rows[n_].append(f"<tr><td><i>Reinforcements</i></td><td>{fix(fig)}</td></tr>")
+            for n_, fig in aufbau.VERST: rows[n_].append(f"<tr><td><i>{H['reinf']}</i></td><td>{fix(fig)}</td></tr>")
             inhalt = "".join(f"<h4>{e(NAT[n_])}</h4><table>{''.join(r)}</table>" for n_, r in rows.items())
-            quelle = "Rulebook Chapter III, Army Setup p. 16/17"
-        return f'<div class="x"><h3>{e(titel)}</h3>{inhalt}<div class="q">Source: {e(quelle)}</div></div>'
+            quelle = H["setup_src"]
+        return f'<div class="x"><h3>{e(titel)}</h3>{inhalt}<div class="q">{H["source"]}{e(quelle)}</div></div>'
     label, notes = spielhilfe.THEMEN[k]
     li = "".join(f"<li>{link(tr(t))}</li>" for t, p, a in notes)
     seiten = {}
@@ -193,8 +208,8 @@ def hilfe_en(k):
     for p, anchors in seiten.items():
         h = en_excerpt(p, kap_en(p), anchors)
         ausz += re.search(r"<div>(.*)</div>", h, re.S).group(1) if h else ""
-    q = ", ".join(f"p. {p}" for p in seiten) or "–"
-    return f'<div class="x"><h3>{e(tr(label))}</h3><ul>{li}</ul>{ausz}<div class="q">Source: Rulebook {q}</div></div>'
+    q = ", ".join(f"{H['p']}{p}" for p in seiten) or "–"
+    return f'<div class="x"><h3>{e(tr(label))}</h3><ul>{li}</ul>{ausz}<div class="q">{H["source"]}{H["rulebook"]}{q}</div></div>'
 
 def link(t):
     m = re.search(r"https://\S+", t)

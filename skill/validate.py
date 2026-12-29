@@ -34,7 +34,7 @@ for c in CTX:
         for x in n['opts']:
             tgt_ok(x['to'],f"{i}[{x['l']}]")
             if "(" in x['l'] and x['l']!="Normale Grenze (weiße Linie/Fluss)": bad("Label",f"{tag}:{i} Klammer in Label: {x['l']}")
-            if x['note']: allnotes.append((tag,i,x['note']))
+            for _n in (x['note'] if isinstance(x['note'],list) else [x['note']] if x['note'] else []): allnotes.append((tag,i,_n))
         txt=n['q']+" "+" ".join(labs)
         for w in FORBID:
             if w.lower() in txt.lower(): bad("Begriffe",f"{tag}:{i} verbotener Begriff {w}")

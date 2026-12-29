@@ -1,0 +1,127 @@
+22 • La Guerra dell’Anello — Seconda Edizione
+
+C A P I TO L O V:
+
+Esempio: il giocatore dei Popoli Liberi, per giocare la
+Carta Strategia “I Sentieri degli Woses”, deve usare
+un Dado Azione che mostri il simbolo del Palantir
+(risultato Evento) oppure un Dado Azione che mostri
+uno Stendardo (risultato Esercito).
+
+L E C A RT E E V E N TO
+
+L
+
+e carte Evento rappresentano molti dei fortuiti (o
+malaugurati) episodi de Il Signore degli Anelli, oltre
+che a speciali oggetti, evenienze inaspettate ed ipotetici
+eventi (“e se fosse successo...”).
+In più, ogni Carta Evento può essere alternativamente usata in
+battaglia per utilizzare un effetto speciale di combattimento.
+Quando una Carta Evento è giocata per sfruttare la sua abilità
+di combattimento, ci riferiremo a quella carta come a una
+Carta Combattimento.
+
+MAZZI EVENTO
+
+Ogni giocatore riceve 2 mazzi di Carte Evento: il Mazzo
+Strategia (rappresentato graficamente da uno stendardo) e il
+Mazzo Personaggi (rappresentato graficamente da una spada).
+
+Generalmente le Carte Evento sono scartate non appena il loro
+effetto si risolve.
+Gli effetti delle Carte Evento sono descritti nel loro testo.
+Spesso è necessario soddisfare dei prerequisiti affinché l’effetto
+di una carta possa essere applicato; se il requisito non è
+pienamente soddisfatto, la carta non può essere giocata.
+Solitamente, una carta consente al giocatore di compiere
+un’azione che infrange le normali regole; queste violazioni
+sono intenzionali, ma qualsiasi altra regola che non è
+espressamente modificata dal testo della carta si risolve come di
+consueto.
+Alcune deroghe alle regole generali:
+—
+
+Le Carte nel Mazzo Strategia, in genere, offrono al giocatore
+nuove opzioni militari e politiche. Le Carte nel Mazzo
+Personaggi riguardano perlopiù la Compagnia e le azioni di
+Compagni e Servi sulla mappa.
+
+PESCARE CARTE EVENTO
+
+Durante la prima fase di ciascun turno di gioco (incluso il
+primo turno) entrambi i giocatori devono pescare 1 carta da
+ciascuno dei loro mazzi.
+I giocatori possono pescare altre carte da uno dei due mazzi
+utilizzando il risultato di un Dado Azione durante la fase di
+Risoluzione delle Azioni (vedi pag. 21).
+In qualsiasi momento, i giocatori possono avere in mano
+un massimo di 6 carte, e devono scartare immediatamente
+quelle in eccesso non appena tale limite è superato. Le carte si
+scartano coperte.
+Se, durante la partita, un mazzo è esaurito, le carte scartate
+non vengono rimescolate. Da quel momento in poi non sarà
+più possibile pescare carte da quel mazzo (e quindi durante
+la fase di Recupero Dadi Azione e Pesca Carte Evento il
+giocatore potrà solamente pescare una carta dall’altro mazzo).
+
+GIOCARE CARTE EVENTO
+
+Le Carte Evento possono essere giocate durante la fase di
+Risoluzione delle Azioni in due modi:
+1)
+
+Usando un risultato Evento di un Dado Azione
+(rappresentato dal simbolo del Palantir), oppure
+
+2)
+
+Usando un Risultato Dado Azione la cui icona raffiguri
+il simbolo presente nell’angolo superiore destro della
+carta.
+
+La dicitura “Mettila in gioco sul tavolo” indica che
+la carta in questione non viene scartata dopo essere
+stata giocata: i suoi effetti perdurano fin quando una
+determinata condizione non si verifichi, e solo in quel
+momento la carta verrà scartata. Se scartare una carta
+richiede l’uso di un Dado Azione, allora scartare conta
+come un’azione. Notate che se la condizione richiesta
+per giocare una carta di questo genere viene meno, la
+carta è immediatamente scartata.
+Esempio: “La Follia di Denethor” è scartata se Minas
+Tirith non è più sotto assedio.
+
+—
+
+Se il testo di una carta dice a un giocatore di “reclutare”
+unità o Comandanti, tali unità o Comandanti devono
+essere presi dai rinforzi disponibili di quel giocatore.
+Consultate la sezione Usare una Carta Evento per
+Reclutare Truppe, pag. 27, per conoscere i dettagli sul
+funzionamento delle Carte Evento che permettono il
+reclutamento.
+
+Le azioni indicate da una Carta Evento sono obbligatorie.
+Tuttavia può capitare che l’effetto di una Carta Evento non
+possa essere applicato appieno. In questi casi, la carta potrà
+essere comunque giocata e i suoi effetti saranno applicati per
+quanto possibile.
+Esempio: la carta “i Cavalieri di Dol Amroth”
+permette al giocatore dei Popoli Liberi di reclutare 1
+Comandante e 1 unità Elite o Regolare a Dol Amroth.
+Se non ci sono Comandanti disponibili tra i rinforzi
+dei Popoli Liberi, questa carta recluterà solo l’unità
+Elite o Regolare.
+
+Carte Evento che Causano delle Perdite
+
+Diverse carte descrivono effetti che possono costringere un
+giocatore a rimuovere delle miniature dal gioco. Se tutte le
+unità dell’Esercito in un Esercito sono eliminate per effetto
+di una carta simile, tutti i Comandanti dell’Esercito sono
+immediatamente rimossi; invece i Nazgûl, i Compagni o i Servi
+facenti parte dell’Esercito eliminato rimangono nella regione
+(a meno che la carta non specifichi altrimenti).
+
+

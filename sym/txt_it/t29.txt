@@ -1,0 +1,104 @@
+Capitolo VI: Eserciti e Battaglie • 29
+
+Spesso le Carte Combattimento e le abilità speciali dei
+Personaggi modificano la Potenza e il Comando di un Esercito
+impegnato in battaglia. In ogni caso, il massimo di 5 dadi non
+può mai essere superato, indipendentemente dai modificatori.
+
+RISOLVERE UNA BATTAGLIA
+
+Una battaglia si risolve in una serie di Round di
+Combattimento. Durante ogni round, entrambi i giocatori
+devono effettuare i seguenti passaggi:
+1)
+
+Giocare una Carta Combattimento (opzionale);
+
+2)
+
+Lanciare i Dadi per il Tiro Combattimento;
+
+3)
+
+Lanciare i Dadi per il Tiro Comando;
+
+4)
+
+Rimuovere le Perdite;
+
+5)
+
+Scegliere se Cessare l’Attacco oppure Ritirarsi.
+
+Ognuno di questi punti viene risolto simultaneamente
+(entrambi i giocatori effettuano il punto 1, poi il punto 2, etc.)
+
+Giocare una Carta Combattimento
+
+All’inizio di ogni Round di Combattimento, ogni
+giocatore può giocare una Carta Evento dalla sua mano
+considerandola come una Carta Combattimento.
+Prima l’attaccante dichiara se ha intenzione di usare una Carta
+Combattimento e sceglie una carta.
+Poi il difensore dichiara se anche lui vuole usare una Carta
+Combattimento e sceglie una carta. Il difensore può giocare
+una Carta Combattimento anche se l’attaccante sceglie di non
+farlo.
+
+il normale combattimento inizi (Iniziativa: 2). Il
+giocatore dei Popoli Liberi, tuttavia, ha giocato la
+carta “Esploratori”, che gli permette di ritirare il suo
+Esercito prima che il normale Combattimento abbia
+inizio (Iniziativa: 1). Dato che “Esploratori” è la
+carta dal numero inferiore, questa è risolta per prima.
+Così facendo l’Esercito dei Popoli Liberi si ritira
+prima che il “Flagello di Durin” possa scatenarsi.
+Entrambe le carte vengono poi scartate dal gioco.
+
+Le carte sono scelte in segreto e rivelate contemporaneamente.
+Il retro della carta scelta deve essere sempre visibile
+all’avversario.
+È importante che ciascun giocatore legga con attenzione
+il testo della sua Carta Combattimento prima di usarla,
+prestando particolare attenzione ai requisiti, ai modificatori e
+alla loro applicazione.
+A meno che non sia specificato altrimenti, gli effetti di una
+carta si applicano solo al Round di Combattimento in corso.
+
+Se due carte hanno la stessa Iniziativa, gli effetti della carta del
+difensore vengono risolti per primi.
+Nota: se una Carta Combattimento ha più di
+un effetto (per esempio, la carta “Mûmakil”), ha
+un numero di Iniziativa per ogni effetto con una
+diversa tempistica di applicazione.
+
+Le Carte Combattimento sono sempre scartate non appena il
+Round di Combattimento finisce.
+Precedenza delle Carte Combattimento
+Il testo di una Carta Combattimento dovrebbe stabilire con
+ragionevole chiarezza quando gli effetti di una carta devono
+essere applicati durante una battaglia.
+Tuttavia, nel caso ci sia incertezza su quali effetti debbano
+essere applicati per primi, il numero di Iniziativa nell’angolo
+in basso a sinistra di ciascuna carta ne determina la priorità: la
+carta dal numero inferiore si usa per prima.
+Esempio: il giocatore dell’Ombra, l’attaccante,
+gioca la carta “Flagello di Durin”, che gli consente
+di effettuare uno speciale tiro d’attacco prima che
+
+Requisiti delle Carte Combattimento
+—
+Alcune Carte Combattimento mostrano specifici
+requisiti (indicati in grassetto sotto al Nome della
+Carta Combattimento) che devono essere soddisfatti
+affinchè la carta possa essere giocata. Ad esempio,
+alcune carte possono essere giocate solo se un’unità
+Elite amica è coinvolta nella battaglia.
+—
+
+Molte carte chiedono al personaggio di “rinunciare” al
+Comando: ciò significa che la miniatura (o le miniature)
+scelta non conta come Comandante al fine di
+determinare il punteggio di Comando dell’Esercito per
+
+

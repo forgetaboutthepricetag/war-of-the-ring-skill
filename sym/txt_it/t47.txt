@@ -1,0 +1,213 @@
+INDICE
+
+ESERCITI ED AMMASSAMENTO .  .  .  26
+
+LA GUIDA DELLA COMPAGNIA  .  .  . 37
+
+COMPOSIZIONE DEGLI ESERCITI .  .  .  .  .  .  .  26
+LIMITE D’AMMASSAMENTO .  .  .  .  .  .  .  .  .  26
+RIQUADRI ESERCITO .  .  .  .  .  .  .  .  .  .  .  .  .  26
+
+IL CAMMINO DELLA COMPAGNIA .  37
+
+RECLUTARE TRUPPE  .  .  .  .  .  .  .  .  . 26
+
+CAPITOLO I:
+INTRODUZIONE .  .  .  .  .  .
+
+3
+
+NUMERO DI GIOCATORI .  .  .  .  .  .  .  3
+NOTE SULLA SECONDA EDIZIONE  .  .  3
+
+RECLUTARE NUOVE UNITÀ E COMANDANTI .  26
+LIMITAZIONI AL RECLUTAMENTO .  .  .  .  .  .  26
+USARE UNA CARTA EVENTO PER RECLUTARE
+TRUPPE  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 27
+
+MOVIMENTO DEGLI ESERCITI .  .  .  .  27
+
+CAPITOLO II:
+CONTENUTI DEL GIOCO .  .  4
+
+MUOVERE UN ESERCITO .  .  .  .  .  .  .  .  .  .  .  27
+Dividere un Esercito .  .  .  .  .  .  .  .  .  .  .  .  .  27
+Limitazioni al Movimento .  .  .  .  .  .  .  .  .  .  27
+USARE UNA CARTA EVENTO PER MUOVERE
+GLI ESERCITI .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  28
+
+LISTA DEI COMPONENTI  .  .  .  .  .  .  .  4
+
+RISOLUZIONE DELLE BATTAGLIE .  .  . 28
+
+COMPONENTI  .  .  .  .  .  .  .  .  .  .  .  .  8
+
+ATTACCARE CON GLI ESERCITI .  .  .  .  .  .  . 28
+Dividere un Esercito Attaccante .  .  .  .  .  .  . 28
+Potenza e Comando .  .  .  .  .  .  .  .  .  .  .  .  .  28
+RISOLVERE UNA BATTAGLIA .  .  .  .  .  .  .  .  .  29
+Giocare una Carta Combattimento .  .  .  .  .  .  29
+Lanciare i Dadi per il Tiro Combattimento .  . 30
+Lanciare i Dadi per il Tiro Comando  .  .  .  .  . 30
+Modificatori al Tiro .  .  .  .  .  .  .  .  .  .  .  .  . 30
+Rimuovere le Perdite .  .  .  .  .  .  .  .  .  .  .  . 30
+Scegliere di Cessare l’Attacco, o di Ritirarsi .  .  31
+Fine della Battaglia .  .  .  .  .  .  .  .  .  .  .  .  .  . 31
+
+MINIATURE .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 8
+Eserciti .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .8
+Comandanti dei Popoli Liberi  .  .  .  .  .  .  .  .  .8
+Nazgûl .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .8
+Personaggi .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .8
+
+TABELLONE .  .  .  .  .  .  .  .  .  .  .  .  .  .  9
+REGIONI .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  10
+Regioni Libere .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 10
+NAZIONI  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 10
+FORTIFICAZIONI ED INSEDIAMENTI .  .  .  .  . 10
+Fortificazioni .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  10
+Insediamenti  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  11
+TRACCE E RIQUADRI  .  .  .  .  .  .  .  .  .  .  .  .  . 11
+
+FORTIFICAZIONI, CITTADELLE,
+FORTEZZE, ED ASSEDI .  .  .  .  .  .  .  .  . 31
+
+CAPITOLO IV:
+IL TURNO DI GIOCO .  .  .  . 18
+
+ATTACCARE UNA CITTADELLA O
+UNA FORTIFICAZIONE .  .  .  .  .  .  .  .  .  .  .  .  31
+ATTACCARE UNA FORTEZZA .  .  .  .  .  .  .  .  . 31
+Combattere una Battaglia Campale .  .  .  .  .  .  31
+Ritirarsi in Assedio  .  .  .  .  .  .  .  .  .  .  .  .  .  31
+CONDURRE UN ASSEDIO  .  .  .  .  .  .  .  .  .  . 32
+Limitazioni .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 32
+SORTITA .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 32
+ALLENTARE UN ASSEDIO  .  .  .  .  .  .  .  .  .  . 32
+RINFORZARE UN ASSEDIO .  .  .  .  .  .  .  .  .  . 32
+
+RIASSUNTO DEL TURNO .  .  .  .  .  .  . 18
+
+CATTURARE UN INSEDIAMENTO .  .  32
+
+CAPITOLO III:
+PREPARAZIONE DEL GIOCO .
+
+14
+
+I DADI AZIONE .  .  .  .  .  .  .  .  .  .  .  . 18
+RISERVA DEI DADI AZIONE .  .  .  .  .  .  .  .  .  .  18
+PREPARAZIONE DELLA CACCIA E TIRO AZIONE 19
+USARE I DADI AZIONE .  .  .  .  .  .  .  .  .  .  .  .  19
+GLI ANELLI ELFICI .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 21
+
+CAPITOLO V:
+LE CARTE EVENTO .  .  .  .  . 22
+MAZZI EVENTO  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  22
+PESCARE CARTE EVENTO .  .  .  .  .  .  .  .  .  . 22
+GIOCARE CARTE EVENTO .  .  .  .  .  .  .  .  .  .  22
+Carte Evento che Causano delle Perdite . . . . 22
+CARTE COMBATTIMENTO .  .  .  .  .  .  .  .  .  . 23
+
+CAPITOLO VI:
+ESERCITI E BATTAGLIE  .  .  .
+
+24
+
+PERSONAGGI .  .  .  .  .  .  .  .  .  .  .  .  24
+GIOCARE I PERSONAGGI DEI POPOLI LIBERI . 24
+GIOCARI I PERSONAGGI DELL’OMBRA .  .  .  . 24
+MUOVERE I PERSONAGGI .  .  .  .  .  .  .  .  .  . 24
+Muovere i Compagni  .  .  .  .  .  .  .  .  .  .  .  . 24
+Muovere i Nazgûl e i Servi  .  .  .  .  .  .  .  .  . 24
+
+Gollum come Guida  .  .  .  .  .  .  .  .  .  .  .  .
+
+37
+
+MUOVERE LA COMPAGNIA .  .  .  .  .  .  .  .  .  37
+SCOVARE LA COMPAGNIA  .  .  .  .  .  .  .  .  . 38
+La Compagnia Dichiara la Propria Posizione .  .  38
+La Compagnia è Rivelata da una Caccia all’Anello 38
+La Compagnia nelle Fortezze dell’Ombra .  .  .  39
+NASCONDERE LA COMPAGNIA  .  .  .  .  .  .  .  39
+CURARE I PORTATORI DELL’ANELLO .  .  .  .  .  39
+ENTRARE A MORDOR .  .  .  .  .  .  .  .  .  .  .  .  39
+
+SEPARARE I COMPAGNI  .  .  .  .  .  .  . 39
+
+CAPITOLO IX:
+LA CACCIA ALL’ANELLO .  . 40
+LA RISERVA DELLA CACCIA  .  .  .  .  . 40
+TESSERE CACCIA STANDARD .  .  .  .  .  .  .  .  . 40
+TESSERE CACCIA SPECIALI .  .  .  .  .  .  .  .  .  . 40
+
+DARE LA CACCIA ALLA COMPAGNIA 40
+IL TIRO PER LA CACCIA .  .  .  .  .  .  .  .  .  .  . 40
+Modificatori al Tiro per la Caccia  .  .  .  .  .  .  . 41
+Ritirare per la Caccia  .  .  .  .  .  .  .  .  .  .  .  .  41
+EFFETTI DELLA CACCIA QUANDO SI DICHIARA
+O SI RIVELA LA COMPAGNIA .  .  .  .  .  .  .  .  41
+DETERMINARE IL DANNO DELLA CACCIA .  .  41
+EFFETTI DELLA CACCIA .  .  .  .  .  .  .  .  .  .  .  . 41
+Subire una Perdita  .  .  .  .  .  .  .  .  .  .  .  .  . 42
+Usare l’Anello .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 42
+
+L’UNICO ANELLO E IL VIAGGIO VERSO
+MONTE FATO .  .  .  .  .  .  .  .  .  .  .  .  42
+IL FARDELLO DELL’ANELLO  .  .  .  .  .  .  .  .  . 43
+LA COMPAGNIA A MORDOR .  .  .  .  .  .  .  . 43
+Regole Speciali .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 43
+
+CAPITOLO X:
+VITTORIA  .  .  .  .  .  .  .  .  . 44
+CONDIZIONI DI VITTORIA BASATE
+SULL’ANELLO .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 44
+CONDIZIONI DI VITTORIA MILITARE .  .  .  .  . 44
+
+CAPITOLO VII:
+LA POLITICA DELLA TERRA
+DI MEZZO  .  .  .  .  .  .  .  .  . 34
+
+CAPITOLO XI:
+REGOLE PER PIÙ GIOCATORI 45
+
+LA TABELLA POLITICA  .  .  .  .  .  .  .  34
+
+PARTITA A 4 GIOCATORI .  .  .  .  .  .  45
+
+ATTIVARE LE NAZIONI DEI POPOLI LIBERI .  . 34
+AVANZARE DI POSIZIONE POLITICA .  .  .  .  . 34
+CARTE EVENTO CHE INFLUISCONO SULLA
+TABELLA POLITICA  .  .  .  .  .  .  .  .  .  .  .  .  . 35
+ENTRARE IN GUERRA .  .  .  .  .  .  .  .  .  .  .  .  35
+PERSONAGGI IN GUERRA .  .  .  .  .  .  .  .  .  .  35
+
+CAPITOLO VIII:
+LA COMPAGNIA
+DELL’ANELLO .  .  .  .  .  .  .  . 36
+MINIATURE DELLA COMPAGNIA E
+SEGNALINI .  .  .  .  .  .  .  .  .  .  .  .  .  36
+I PORTATORI DELL’ANELLO .  .  .  .  .  36
+CORRUZIONE  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  36
+
+CARTE DEI COMPAGNI .  .  .  .  .  .  .  37
+
+PESCA DEGLI EVENTI  .  .  .  .  .  .  .  .  .  .  .  . 45
+FASE DELLA COMPAGNIA .  .  .  .  .  .  .  .  .  . 45
+PREPARAZIONE DELLA CACCIA E TIRO AZIONE 45
+RISOLUZIONE DELLE AZIONI .  .  .  .  .  .  .  .  . 45
+RESTRIZIONI ALLE AZIONI .  .  .  .  .  .  .  .  .  . 45
+RIASSUNTO  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 45
+I Popoli Liberi .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 45
+L’Ombra .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 46
+ESERCITI MISTI .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 46
+EVENTI  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 46
+UNITÀ ELITE DI SUDRONI E DI ESTERLING .  . 46
+
+PARTITA A 3 GIOCATORI .  .  .  .  .  .  46
+CONDIZIONI DI VITTORIA  .  .  .  .  .  46
+
+INDICE  .  .  .  .  .  .  .  .  .  .  47
+
+

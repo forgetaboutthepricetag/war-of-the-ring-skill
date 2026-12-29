@@ -1,0 +1,120 @@
+Capitolo VI: Eserciti e Battaglie • 31
+
+Eliminare i Comandanti e i Personaggi
+Se tutte le unità dell’Esercito coinvolte in una battaglia
+vengono eliminate, allora tutti i Comandanti (inclusi i
+Personaggi) che facevano parte di quell’Esercito sono
+immediatamente rimossi dal gioco.
+Similmente alle perdite dell’Esercito, i Comandanti dei Popoli
+Liberi vanno permanentemente fuori dal gioco. I Nazgûl
+possono invece sempre rientrare come rinforzi.
+I Personaggi che sono stati eliminati (inclusi tutti i Servi
+dell’Ombra: Saruman, la Bocca di Sauron e il Re Stregone)
+sono rimossi permanentemente dal gioco, a meno che la loro
+Carta Personaggio non affermi diversamente.
+Notare che i Personaggi in una regione libera da unità
+dell’Esercito amiche non sono mai trascinati in battaglia, poiché
+possono occupare una regione dove stanziano anche unità
+dell’Esercito nemiche. Escludendo gli effetti di alcune Carte
+Evento, i Personaggi (Servi e Compagni) sono vulnerabili
+solo quando accompagnano un Esercito amico in battaglia, e
+possono quindi rivelarsi particolarmente difficili da eliminare.
+
+Scegliere di Cessare l’Attacco, o di Ritirarsi
+
+Alla fine di ciascun Round di Combattimento il giocatore
+attaccante può scegliere di Cessare l’Attacco.
+
+FORTIFICAZIONI, CITTADELLE,
+FORTEZZE, ED ASSEDI
+Molte battaglie de Il Signore degli Anelli sono combattute per
+difendere o per conquistare una fortezza, un guado, una città,
+o simili. Le Fortificazioni, le Cittadelle e le Fortezze sono
+dunque elementi cardine anche de La Guerra dell’Anello.
+
+ATTACCARE UNA CITTADELLA O
+UNA FORTIFICAZIONE
+
+Solamente per il primo round di combattimento contro
+un giocatore in difesa di una regione dotata di una Cittadella
+o Fortificazione, l’attaccante colpisce con un risultato di “6”
+(invece che con un “5” o “6”). Dopo che il primo Round di
+Combattimento è risolto, vengono applicate le normali regole.
+
+ATTACCARE UNA FORTEZZA
+
+Prima di ogni Round di Combattimento contro un
+giocatore in difesa di una regione dotata di una Fortezza,
+il difensore deve decidere se Combattere una Battaglia
+Campale o se Ritirarsi in Assedio.
+
+Se l’attaccante sceglie di continuare la battaglia, allora il
+difensore ha la possibilità di Ritirarsi. Se il difensore decide di
+non ritirarsi, comincia un nuovo Round di Combattimento.
+
+Combattere una Battaglia Campale
+
+Se l’Esercito attaccante cessa l’attacco, le sue unità
+sopravvissute rimangono dove erano all’inizio della battaglia.
+
+Ritirarsi in Assedio
+
+Se invece il giocatore in difesa si ritira, il suo Esercito deve
+immediatamente indietreggiare in una regione adiacente libera.
+Se non è presente una tale regione, il difensore non può ritirarsi.
+Eccezioni Particolari:
+—
+Un Esercito che difende una regione contenente
+una Fortezza amica può ritirarsi nella Fortezza stessa
+all’inizio di un qualsiasi Round di Combattimento,
+scegliendo di Ritirarsi in un Assedio (vedi più avanti);
+—
+
+Un Esercito assediato non può ritirarsi;
+
+—
+
+Se l’Esercito in ritirata contiene un Personaggio di
+livello 0, quel Personaggio è lasciato indietro nella
+regione.
+
+Fine della Battaglia
+
+Una battaglia finisce quando l’attaccante cessa l’attacco,
+quando il difensore si ritira, oppure quando uno o entrambi gli
+Eserciti sono completamente distrutti.
+Se l’Esercito in difesa è eliminato o costretto a ritirarsi,
+l’attaccante può immediatamente muovere tutte le unità che
+hanno partecipato all’attacco, o parte di esse, nella regione
+contesa.
+Se una regione contesa, invasa da un attaccante vincitore
+dell’attacco, comprende una Fortezza nemica che ospita
+delle unità nemiche, allora quella Fortezza è assediata (vedi
+Attaccare una Fortezza, a seguire).
+
+La Battaglia Campale è risolta come descritto
+precedentemente.
+Appena il difensore si Ritira in Assedio, la regione della
+Fortezza è aperta al nemico, che può immediatamente
+entrarvi.
+Se l’Esercito attaccante sceglie di avanzare, la Fortezza è
+considerata assediata e la battaglia termina.
+Le unità in difesa si trovano ora dentro la Fortezza e vanno
+poste sul tabellone, nell’appropriato Riquadro Fortezza
+(utilizzato per ragioni di spazio). Una Fortezza sotto assedio
+può contenere al massimo 5 unità dell’Esercito e un qualsiasi
+numero di Comandanti; qualsiasi unità oltre la quinta deve
+essere immediatamente rimossa dal tabellone. Le unità così
+rimosse possono comunque tornare successivamente in gioco
+in qualità di rinforzi.
+Un assedio termina se l’Esercito attaccante lascia la regione
+oppure quando uno dei due Eserciti (attaccante e difensore)
+viene completamente distrutto.
+Durante l’assedio, la regione a cui la Fortezza appartiene è
+considerata libera per il giocatore assediante, ma la Fortezza
+stessa è considerata sotto il controllo del giocatore assediato.
+Quando un assedio ha fine, spostate sulla mappa i difensori
+sopravvissuti dal Riquadro della Fortezza nella regione
+interessata.
+
+
