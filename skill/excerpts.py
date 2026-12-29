@@ -63,7 +63,7 @@ def build(rid, r):
         blocks.append((k["quelle"], "<br>".join(rows)))
     if r.get("faq"):
         f = r["faq"]
-        t = f"{r['kap']}, S. {r['page']} – {f.get('edition', '')}" if not r.get("karte") else f"Zusatz: Almanach (Ares), Abschnitt „{f.get('sect', '')}“, S. {f.get('page', '')} – {f.get('edition', '')}"
+        t = f"{r['kap']}, S. {r['page']} – {f.get('edition', '')}" if not r.get("karte") else f"Zusatz: Almanach (Roy & Ivar), Abschnitt „{f.get('sect', '')}“, S. {f.get('page', '')} – {f.get('edition', '')}"
         blocks.append((t, MARK + esc(f.get("text", "")) + "</mark>"))
     if not blocks: return None
     return STYLE + "".join(f"<div><h4>{esc(t)}</h4>{b}</div>" for t, b in blocks)

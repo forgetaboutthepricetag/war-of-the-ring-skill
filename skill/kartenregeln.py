@@ -9,7 +9,7 @@ def karte_regel(rid, why, quelle, lines, mark, faq=None):
     if faq: R[rid]["faq"] = faq
 
 def almanach(sect, page, text):
-    return dict(edition="Ares-Almanach v98 (Englisch), Zusatzregel, nicht auf der deutschen Karte", url="Projektdokument War_of_the_Ring_Almanac_v98.pdf",
+    return dict(edition="Card Almanac v98 von Roy & Ivar (Englisch), Zusatzregel, nicht auf der deutschen Karte", url="Projektdokument War_of_the_Ring_Almanac_v98.pdf",
                 text=text, sect=sect, page=page)
 
 SARUMAN = "Schergenkarte 1/3: Saruman, Verdorbener Zauberer (Schatten)"

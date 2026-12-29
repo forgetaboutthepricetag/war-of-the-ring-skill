@@ -12,8 +12,8 @@ def kap(page):
 def r(rid, page, anchors, why):
     R[rid] = dict(page=page, kap=kap(page), anchors=list(anchors), why=why)
 def alm(rid, page, sect, why, text):
-    R[rid] = dict(page=page, kap="Almanach (Ares), Abschnitt „%s“" % sect, anchors=[], why=why,
-                  faq=dict(edition="Ares-Almanach v98 (Englisch), Zusatzregel, nicht im deutschen Regelheft",
+    R[rid] = dict(page=page, kap="Almanach (Roy & Ivar), Abschnitt „%s“" % sect, anchors=[], why=why,
+                  faq=dict(edition="Card Almanac v98 von Roy & Ivar (Englisch), Zusatzregel, nicht im deutschen Regelheft",
                            url="Projektdokument War_of_the_Ring_Almanac_v98.pdf", text=text))
 
 # --- Aktionswürfel / Passen / Elbenringe (S. 19-21)
@@ -48,7 +48,7 @@ r("rekr_frei", 20, ["eigenen Siedlung einer freien Region"], "Rekrutiert wird nu
 r("rekr_vorhanden", 26, ["Es können nur so viele Figuren rekrutiert werden, wie im Spiel vorhanden sind."], "Es können nur so viele Figuren rekrutiert werden, wie in den Verstärkungen vorhanden sind.")
 alm("rekr_nazgul_krieg", 15, "The Eagles are Coming!“ C 18", "Nazgûl haben keine Nation, ihre Rekrutierung über einen Rekrutierungswürfel setzt aber voraus, dass Sauron „Im Krieg“ ist.",
     "„Nazgûl have no Nation (even though they require Sauron to be ‘At War’ to recruit)“")
-R["rekr_nazgul_krieg"]["kap"] = "Almanach (Ares), Karte „The Eagles are Coming!“ C 18"
+R["rekr_nazgul_krieg"]["kap"] = "Almanach (Roy & Ivar), Karte „The Eagles are Coming!“ C 18"
 # --- Armeen bewegen (S. 27)
 r("charakterwuerfel_armee", 27, ["diese Armee muss mindestens einen Anführer oder Charakter beinhalten"], "Mit einem Charakterwürfel kann nur eine Armee bewegt werden, die einen Anführer oder Charakter enthält.")
 r("teilung_charakterwuerfel", 27, ["muss mindestens ein Anführer oder Charakter mit bewegt werden"], "Wird eine Armee per Charakterwürfel geteilt, muss mindestens ein Anführer oder Charakter mitziehen.")
@@ -57,7 +57,7 @@ r("gegn_einh_bewegen", 27, ["Eine Armee kann nicht in eine Region bewegt werden,
 r("zweimal", 27, ["solange keine Figur zweimal mit derselben Aktion bewegt wird"], "Keine Figur darf innerhalb derselben Aktion zweimal bewegt werden.")
 alm("belagert_verlassen", 20, "„Through a Day and a Night“ A 12", "Eine Armee kann eine belagerte Festung, in der sie steht, nicht verlassen.",
     "„into or out of a Stronghold besieged by a Shadow Army“")
-R["belagert_verlassen"]["kap"] = "Almanach (Ares), Karte „Through a Day and a Night“ A 12"
+R["belagert_verlassen"]["kap"] = "Almanach (Roy & Ivar), Karte „Through a Day and a Night“ A 12"
 r("meer", 10, ["Seen und Meere sind keine Regionen und können nicht betreten oder passiert werden."], "Seen und Meere sind keine Regionen und können nicht betreten werden.")
 r("schwarz", 10, ["ist eine unpassierbare Grenze, die nicht überschritten werden kann"], "Eine dicke schwarze Linie ist eine unpassierbare Grenze.")
 # --- Angriff (S. 28, 31, 32)
@@ -95,5 +95,5 @@ r("ratgeber_stufe", 37, ["muss der neue Ratgeber (mit) die höchste"], "Der neue
 r("mordor_ort", 43, ["in Minas Morgul oder Morannon"], "Mordor betreten kann die Gemeinschaft nur, wenn sie in Phase 2 in Minas Morgul oder Morannon ist.")
 r("jagd_max", 19, ["Er kann höchstens so viele Aktionswürfel der"], "Der Schatten darf höchstens so viele Würfel der Jagd zuweisen, wie Gefährten in der Gemeinschaft sind; einen Würfel darf er immer zuweisen.")
 r("belagert_angriff", 32, ["Eine belagerte Armee kann in Phase 5"], "Aus einer belagerten Festung ist nur ein Ausfall gegen die belagernde Armee in derselben Region möglich.")
-R["belagert_angriff"]["faq"] = dict(edition="Ares-Almanach v98 (Englisch), Zusatzregel, nicht im deutschen Regelheft", url="Projektdokument War_of_the_Ring_Almanac_v98.pdf", text="„into or out of a Stronghold besieged by a Shadow Army“ (Karte „Through a Day and a Night“ A 12: eine belagerte Armee kann die Festung nicht verlassen)")
+R["belagert_angriff"]["faq"] = dict(edition="Card Almanac v98 von Roy & Ivar (Englisch), Zusatzregel, nicht im deutschen Regelheft", url="Projektdokument War_of_the_Ring_Almanac_v98.pdf", text="„into or out of a Stronghold besieged by a Shadow Army“ (Karte „Through a Day and a Night“ A 12: eine belagerte Armee kann die Festung nicht verlassen)")
 import kartenregeln  # noqa: E402

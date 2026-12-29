@@ -54,7 +54,7 @@ def en_excerpt(page, kap, anchors, karte=None, faq=None):
     if h is None: return None
     h = re.sub(r"<style>.*?</style>", "", h, flags=re.S)
     h = trim_ctx(h)
-    h = h.replace("Regelheft, Seite ", "Rulebook, page ").replace(", S. ", ", p. ").replace("Zusatz: Almanach (Ares), Abschnitt", "Addition: Card Almanac, section")
+    h = h.replace("Regelheft, Seite ", "Rulebook, page ").replace(", S. ", ", p. ").replace("Zusatz: Almanach (Roy & Ivar), Abschnitt", "Addition: Card Almanac, section")
     h = re.sub(r"section „(.*?)“", r"section “\1”", h)
     return h
 
