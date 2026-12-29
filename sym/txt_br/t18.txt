@@ -1,0 +1,108 @@
+18 • Guerra do Anel — Segunda Edição
+
+CAPÍTULO IV
+
+O Turno de Jogo
+
+G
+
+uerra do Anel é disputado numa série de turnos, até
+que um dos jogadores vença o jogo. Cada turno é
+dividido em seis fases.
+
+RESUMO DO TURNO
+As fases do turno são:
+
+Fase 1) Recuperar os Dados de Ação e Comprar
+Cartas de Evento
+
+Cada jogador recupera os Dados de Ação que usou no turno
+anterior, mais os dados que foram adicionados à Parada de
+Dados de Ação, menos os dados que foram retirados da
+parada.
+Depois, cada jogador compra 2 cartas de cada um de seus
+respectivos Baralhos de Eventos.
+
+Fase 2) Fase da Sociedade
+
+O jogador dos Povos Livres pode nesse momento tornar
+pública a posição da Sociedade.
+Se a Sociedade for tornada pública em uma Cidade ou Fortaleza de uma Nação dos Povos Livres, aquela Nação é ativada
+(se o marcador da Nação no Indicador Político estiver com o
+lado “Passivo” para cima, vire o marcador de modo a deixar
+o lado “Ativo” para cima) e os Portadores do Anel podem
+ser curados.
+Além disso, durante esta fase, o jogador dos Povos Livres
+pode mudar o Guia da Sociedade.
+
+Fase 3) Alocação Para Busca
+
+O jogador da Sombra pode agora colocar alguns Dados de
+Ação no Quadro de Busca que existe no tabuleiro. O jogador da Sombra tem de colocar pelo menos um dado de Ação
+se o jogador dos Povos Livres tiver recuperado pelo menos 1
+dado do Quadro de Busca durante a Fase 1. Ele pode alocar
+um número de dados menor ou igual ao número de Companheiros que continuam na Sociedade. Estes dados não são
+jogados durante a fase Jogada de Ação a seguir.
+
+Fase 4) Jogada de Ação
+
+Os jogadores rolam seus Dados de Ação (exceto os dados
+que já se encontram no Quadro de Busca). Depois o jogador da Sombra apanha todos os dados cujo resultado foi o
+“Olho” e os coloca no Quadro de Busca.
+
+Fase 5) Resolução de Ações
+
+Esta é a principal fase do jogo Guerra do Anel.
+É durante esta fase que os jogadores utilizam os resultados
+dos Dados de Ação para movimentar seus Personagens e
+Exércitos no tabuleiro, ou para realizar outras ações importantes.
+
+Os resultados dos Dados de Ação ditam as ações que os jogadores podem realizar durante esta fase. Começando com o
+jogador dos Povos Livres, os dois jogadores alternam suas
+ações, cada um deles realizando uma ação ao escolher e retirar um de seus resultados disponíveis (v. também, o parágrafo Utilização dos Dados de Ação, na pág. 19).
+Toda vez que o jogador dos Povos Livres usa um Dado de
+Ação para mover a Sociedade, ele coloca aquele dado no Quadro de Busca depois de completar a ação. Todos os outros
+dados usados são colocados de lado até o próximo turno.
+O uso de cada Dado de Ação é descrito com mais detalhes
+adiante.
+
+Fase 6) Verificação de Vitória
+
+Os jogadores verificam se algum deles obteve as Condições
+de Vitória Militar. Se não, tem início mais um turno de
+jogo.
+Quando todas as atividades exigidas pelas diferentes fases
+foram realizadas o turno termina e um novo turno tem início
+(a menos que um dos jogadores tenha conseguido as Condições de Vitória, caso em que o jogo termina).
+
+Os Dados de Ação
+Os Dados de Ação desempenham um papel fundamental no
+jogo, pois eles ditam as opções disponíveis para cada jogador
+durante o turno.
+Estes dados têm ícones especiais em suas faces e cada ícone
+representa um conjunto de ações do qual o jogador pode
+escolher uma. Os diferentes números e tipos de ícones que
+aparecem nos Dados de Ação dos Povos Livres e da Sombra
+refletem as diferentes atitudes dos dois lados que lutam na
+Guerra do Anel.
+A tabela Ícones dos Dados de Ação, na página a seguir, mostra
+o significado destes ícones.
+Lembre-se que os Dados de Ação dos Povos
+Livres têm duas faces com a ação “Personagem”,
+e que nestes dados a Ação “Exército” só
+aparece numa face combinada com a Ação
+“Alistamento”
+
+Parada de Dados de Ação
+
+O número total de Dados de Ação usados por um jogador
+num turno é chamado de parada de dados.
+O jogador da Sombra começa o jogo com sete dados em sua
+parada, mas pode ganhar dados adicionais durante o desenrolar do jogo, até um máximo de dez. Estes Dados de Ação
+adicionais entram em jogo quando o jogador da Sombra
+coloca seus Vassalos em jogo (um dado para Saruman, um
+para o Rei dos Bruxos e um para a Boca de Sauron).
+O jogador dos Povos Livres começa com quatro dados em
+sua parada.
+
+

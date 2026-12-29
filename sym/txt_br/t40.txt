@@ -1,0 +1,122 @@
+40 • Guerra do Anel — Segunda Edição
+
+Algumas Peças de Busca têm ícones especiais descritos a
+seguir:
+
+CAPÍTULO Ix:
+
+A BUSCA PELO
+ANEL
+
+E
+
+nquanto a Sociedade tenta chegar secretamente à
+Montanha da Perdição, Sauron procura incansavelmente
+os Portadores do Anel e seus Companheiros. O Senhor
+do Escuro ouve os rumores e envia espiões, na esperança de
+finalmente recuperar seu tesouro perdido há tanto tempo.
+Estes esforços são representados na Guerra do Anel pela
+Busca pelo Anel.
+
+A RESERVA DA BUSCA
+A Reserva da Busca é um conjunto de peças de papelão que
+representam os efeitos de uma Busca bem sucedida. Estas
+peças deveriam ser colocadas num recipiente opaco no início
+do jogo (como uma xícara ou algo semelhante), pois as peças
+devem ser retiradas aleatoriamente toda vez que uma Busca
+é bem sucedida.
+Se, a qualquer momento, todas as peças da Reserva de Busca
+tiverem sido usadas, devolva todas as peças de Busca normais (bege) para a Reserva, mas não recoloque na Reserva
+nenhuma Peça Especial (azul/vermelho), ou qualquer peça
+que tenha sido removida permanentemente do jogo devido
+a um efeito de uma Carta de Evento.
+
+—
+
+—
+
+O ícone do Olho
+de Sauron, que representa um
+valor numérico variável (v. o parágrafo Determinação
+do Estrago da Busca, na pág. 41).
+O ícone Revelar
+que representa a Sociedade
+sendo revelada a Sauron.
+
+PEÇAS DE BUSCA ESPECIAIS
+
+As peças de busca especiais (que têm um fundo azul, no caso
+das Peças de Busca Especiais da Sociedade, ou um fundo vermelho, no caso das Peças de Busca Especiais da Sombra) são
+colocadas de lado no início da partida e entram em jogo
+somente com o uso de Cartas de Evento.
+Quando estas Cartas de Evento são jogadas, a Peça de Busca
+Espacial em questão é colocada de lado até a Sociedade entrar
+em Mordor (v. pág. 43). Quando a Sociedade entra em Mordor, todas estas Peças de Busca Especiais são adicionadas à
+Reserva de Busca.
+Se a Sociedade já estiver na Trilha de Mordor quando uma
+Peça de Busca Especial entrar em jogo, coloque a peça imediatamente na Reserva de Busca.
+Algumas das Peças de Busca Especais apresentam um número
+negativo ou um valor aleatório, descrito a seguir:
+—
+
+A maioria das Peças de Busca Normais (que têm um fundo
+bege) têm um valor numérico que varia ente 0 e 3. Este valor
+representa a efetividade da Busca bem sucedida e é chamado
+de Estrago da Busca.
+
+Um valor negativo (-2 ou -1) significa que não há
+Estrago da Busca e o valor indicado é subtraído da
+Corrupção dos Portadores do Anel no Indicador de
+Avanço da Sociedade (até um valor mínimo igual a
+zero).
+
+—
+
+significa que o Estrago da Busca
+Um ícone Dado
+é igual ao resultado de um dado (jogue depois que a
+peça tiver sido mostrada). Uma peça de Busca dessas
+é considerada uma peça numerada no que diz respeito
+aos efeitos de todas as Cartas de Evento.
+
+PEÇAS DE BUSCA
+
+—
+
+Todas as Peças Especiais da Sombra têm um ícone
+Parar
+no canto direito inferior (v. mais adiante).
+
+PEÇAS DE BUSCA NORMAIS
+
+A BUSCA DA SOCIEDADE
+
+2
+1
+
+3
+
+A cor do fundo indica o tipo de peça: bege =
+normal, azul = Sociedade, vermelho = Sombra
+1
+
+Ícone Revelar (se houver)
+
+2
+
+Estrago da Busca
+
+3
+
+Ícone Parar (se houver)
+
+O TESTE DE BUSCA
+
+Toda vez que o jogador dos Povos Livres movimenta a
+Sociedade, o jogador da Sombra rola os dados para definir os efeitos da Busca.
+O efeito de uma Busca é determinado da seguinte maneira.
+Primeiro, o jogador da Sombra determina o Nível da Busca.
+O Nível da Busca é igual ao número total de Dados de Ação
+da Sombra no Quadro de Busca.
+
+

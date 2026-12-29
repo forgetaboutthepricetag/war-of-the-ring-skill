@@ -1,0 +1,134 @@
+Capítulo V: Cartas de Evento • 23
+
+CARTAS DE COMBATE
+
+Além do texto padrão de Evento, todas as Cartas de Evento
+têm um texto adicional (na parte inferior da carta) que representa seu uso como Cartas de Combate.
+Diferente de jogar uma Carta de Evento para obter seu efeito
+principal, jogá-la como uma Carta de Combate não exige
+que se realize uma ação. As Cartas de Combate são usadas
+durante uma batalha. Para mais detalhes, veja o parágrafo
+Avaliando o Resultado de Uma Batalha na pág. 29.
+
+Do mesmo modo que os efeitos das Cartas de Evento, os
+efeitos das Cartas de Combate modificam as regras normais
+do jogo e o texto das cartas sempre têm precedência sobre
+as regras normais. Cartas de Evento usadas como Cartas de
+Combate são sempre descartadas imediatamente depois de
+serem usadas.
+
+A S C A R TA S D E E V E N T O S
+Carta de Evento dos Povos Livres
+
+Carta de Evento da Sombra
+
+1
+
+Nome do Evento
+Tipo da Carta
+
+1
+2
+
+Pré-condição do
+Evento (se existir)
+
+3
+
+Texto do Evento
+
+4
+
+Condição de Descarte
+do Evento (se houver)
+
+1
+
+2
+
+3
+
+3
+
+4
+
+4
+
+7
+
+Nome do Combate
+
+8
+
+Pré-condição do
+Combate (se houver)
+
+9
+
+Texto do Combate
+
+5
+
+6
+
+6
+7
+
+7
+
+8
+8
+9
+
+9
+
+5
+
+Tipo das Cartas de Evento dos Povos Livres
+
+Exército
+
+Alistamento
+
+Verso das Cartas de Eventos dos Povos Livres
+
+Estratégia
+
+10 Número da Iniciativa
+11 Número da Carta
+
+10
+11
+
+Personagem
+
+Informação para
+jogos com mais de 2
+jogadores (se houver)
+
+5
+
+10
+
+Personagem
+
+6
+2
+
+11
+
+Tipo das Cartas de Eventos da Sombra
+
+Personagem
+
+Exército
+
+Alistamento
+
+Verso das Cartas de Evento da Sombra
+
+Personagem
+
+Estratégia
+
+

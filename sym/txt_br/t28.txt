@@ -1,0 +1,86 @@
+28 • Guerra do Anel — Segunda Edição
+
+Lembre-se que, diferente de quando é usado simplesmente
+para movimentação, um resultado Exército num Dado de
+Ação pode ativar apenas um Exército com o objetivo de
+atacar.
+Um Exército usando um resultado Personagem num Dado
+de Ação para realizar um ataque tem de ter pelo menos um
+Líder ou Personagem.
+Nota: Quando uma batalha é iniciada, as
+unidades atacantes não se movimentam para
+dentro da região que elas estão atacando, em
+vez disso, elas se mantêm na região em que se
+encontravam durante todo o ataque. Somente
+quando a batalha terminar e tiver sido ganha,
+é que o atacante pode mover as unidades atacantes para dentro da região ameada (v. Fim da
+Batalha, na pág. 31).
+
+Divisão de um Exército Atacante
+
+Não é obrigatório que todas as figuras que compõem um
+Exército escolhido para atacar participem da batalha.
+Quando um jogador está prestes a atacar, ele pode dividir o
+Exército em dois, separando as figuras que se encontram na
+região num Exército atacante e um segundo Exército, chamado de retaguarda, que não participará da batalha.
+Cada um dos Exércitos recém-criados tem de conter pelo
+menos uma unidade de Exército, enquanto que Líderes,
+Companheiros e Vassalos podem ser distribuídos entre os
+dois Exércitos como o jogador achar melhor.
+—
+—
+
+Se um Exército se move através de uma Colônia controlada pelo inimigo, ele captura aquela Colônia.
+Se um Exército se move através de regiões que contêm outros Exércitos aliados, os limites de concentração são verificado somente depois que todas as movimentações terminaram
+
+RESOLUÇÃO DA BATALHA
+ATACAR COM EXÉRCITOS
+
+Um Exército pode atacar um Exército inimigo durante a
+fase de Resolução de Ações usando o resultado Exército
+ou Personagem de um Dado de Ação, ou jogando uma
+Carta de Evento que permite a um Exército atacar.
+Apenas Exércitos pertencentes a Nações “Em Guerra” no
+Indicador Político podem começar uma Batalha.
+Um jogador pode usar um resultado Exército de um Dado
+de Ação, ou um resultado Personagem de um Dado de Ação
+(se o Exército tiver pelo menos um Líder ou Personagem),
+com os seguintes objetivos:
+—
+—
+
+Atacar um Exército inimigo em uma região adjacente.
+Iniciar um Cerco ou uma Sortida contra um Exército
+inimigo na mesma região (v. pág. 32).
+
+Nota: Se o jogador está usando um Resultado
+Personagem de um Dado de Ação para atacar,
+o Exército atacante recém-criado tem de ter
+pelo menos um Líder ou um Personagem.
+O Exército escolhido como retaguarda não afeta a batalha de
+nenhuma forma, ele não pode ser o alvo dos efeitos de uma
+Carta de Combate, suas figuras não podem ser escolhidas
+como baixas e ele não poderá avançar em direção à região
+contestada se a batalha for vencida.
+Se o Exército atacante tiver uma ou mais figuras que pertencem a Nações que não estão “Em Guerra”, então será
+obrigatório dividir o Exército (deixando na retaguarda todas
+as figuras que não estão “Em Guerra”).
+Lembre-se que todas as unidades defensoras, inclusive Líderes e Personagens são sempre considerados parte da batalha.
+
+Força de Combate e Liderança
+
+Unidades de Exército atacantes e defensoras, Líderes e Personagens participam todos da avaliação da Força de Combate e da Liderança dos Exércitos envolvidos na batalha.
+—
+
+A Força de Combate de um Exército é igual ao
+número total de unidades daquele Exército (Regular
+e de Elite). A Força de Combate determina o número
+de dados a ser jogado na Jogada de Combate até um
+máximo de cinco dados. Isto significa que unidades
+além da quinta não aumentam o número de dados
+usados por um Exército, mas um Exército com mais
+de cinco unidades é normalmente capaz de manter
+sua Força de Combate total por mais tempo — v.
+Remoção de Baixas, na pág. 30).
+
+

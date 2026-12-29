@@ -1,0 +1,112 @@
+30 • Guerra do Anel — Segunda Edição
+
+Cada dado rolado marca um ponto de destruição no caso de
+um resultado igual a “5” ou “6”. Os efeitos das Cartas de
+Combate, Fortalezas, Cidades e Fortificações, no entanto,
+podem aumentar ou diminuir o número alvo exigido para se
+marcar o ponto de destruição.
+
+Lancar os Dados da Jogada do Líder
+
+Depois da Jogada de Combate, os dois jogadores podem
+relançar os dados que falharam desde que o número deles
+seja menor ou igual a sua Liderança (até um máximo de
+cinco dados).
+O resultado necessário para marcar um ponto de destruição
+na Jogada do Líder continua sendo o mesmo necessário para
+a Jogada de Combate (a menos que ele seja modificado por
+algum efeito específico da Carta de Combate).
+Exemplo: Um jogador tem cinco unidades de Exército e três Líderes numa batalha. Portanto, sua
+Força de Combate é 5 e sua Liderança é 3. Ele lança
+os cinco dados da Jogada de Combate e obtém “1”,
+“3”, “5”, “5” e “6” (três pontos de destruição). A
+Liderança dele é 3, mas apenas dois dados falharam,
+por isso ele os lança novamente. Desta vez, um dos
+dados consegue um sucesso, o que dá um total de quatro pontos de destruição.
+
+Para cada dois pontos de destruição, o jogador pode remover as baixas como descrito acima, duas vezes, ou pode simplesmente remover uma unidade de Elite.
+Exemplo: Um jogador sofreu dois pontos de destruição. Ele pode remover duas unidades Regulares, ou
+substituir duas unidades de Elite por duas Regulares, ou remover uma unidade de Elite.
+Quando for colocar uma unidade Regular no lugar de uma de
+Elite, pode-se usar uma unidade Regular das baixas sofridas
+anteriormente (se houver alguma). Caso contrário, o jogador retira a unidade substituta dos reforços disponíveis, se
+puder. As unidades de Elite substituídas desta maneira pelo
+jogador dos Povos Livres são colocadas junto com as baixas.
+Se não houver unidades Regulares disponíveis entre as baixas
+ou nos reforços, a unidade de Elite não pode ser substituída
+e é eliminada sem nenhum efeito.
+Baixas dos Povos Livres e da Sombra
+Como descrito anteriormente, as baixas sofridas pelas unidades dos Povos Livres são colocadas de lado e consideradas
+fora do jogo. Por isso, é importante que as baixas não sejam
+colocadas na mesma área que os reforços disponíveis para os
+Povos Livres.
+
+Modificadores Aplicados ao Resultado da Jogada
+
+O jogador da Sombra, por outro lado, não tem esse problema e suas unidades nunca ficam fora de jogo. As baixas da
+Sombra podem, portanto, ser colocadas de novo junto com
+os reforços disponíveis.
+
+O modificador é adicionado ao resultado de cada dado
+rolado, depois o resultado modificado é comparado com o
+número alvo. Os modificadores são cumulativos, logo eles
+devem ser somados de modo a obter o modificador total.
+
+Eliminação de Líderes e Personagens
+Se todas as unidades de um Exército envolvido em uma
+batalha são eliminadas, os Líderes (incluindo os Personagens) que faziam parte daquele Exército são imediatamente retirados do jogo.
+
+As Jogadas de Combate e as Jogadas do Líder podem ser
+alteradas por cartas ou habilidades especiais. Os modificadores são indicados pela frase “some 1”, “some 2” e assim por
+diante.
+
+Exemplo: se somar um ao resultado do dado na
+Jogada de Combate, você marcará um ponto de destruição no caso de um resultado igual “4”, “5” ou
+“6”, em vez de “5” ou “6”.
+Normalmente os efeitos da Carta de Combate dizem para
+um jogador modificar apenas a Jogada de Combate, a Jogada
+do Líder ou ambas.
+Nota: um resultado igual a “1” é sempre uma
+falha e um resultado igual a “6” é sempre um
+sucesso, independente de quaisquer modificadores.
+
+Remoção de Baixas
+
+Depois que tiverem feito sua Jogada de Combate e sua
+Jogada do Líder, os dois jogadores removem suas baixas.
+O número de pontos de destruição que o oponente marcou
+determina o número de baixas que o Exército de um jogador
+sofre.
+O atacante decide primeiro como remover suas unidades e as
+baixas são determinadas da seguinte maneira:
+Para cada ponto de destruição marcado pelo oponente:
+—
+remova uma unidade Regular, ou
+—
+substitua uma unidade de Elite por uma Regular.
+
+Do mesmo modo que as baixas do Exército, os Líderes
+dos Povos Livres estão permanentemente fora do jogo. Os
+Nazgûl podem voltar como reforços.
+Os Personagens (inclusive todos os Vassalos da Sombra,
+Saruman, a Boca de Sauron e o Rei dos Bruxos) que forem
+eliminados são sempre removidos permanentemente do jogo
+a menos que sua Carta de Personagem especifique alguma
+coisa em contrário.
+Lembre-se que Personagens que se encontram numa região
+sem Exércitos aliados nunca são levados à batalha, pois eles
+podem existir numa região que contém unidades de Exército
+inimigas. A não ser como resultado de certos efeitos de Cartas de Evento, os Personagens (Vassalos e Companheiros) se
+tornam vulneráveis apenas quando estão acompanhando um
+Exército aliado numa batalha e, portanto, podem ser difíceis
+de eliminar.
+
+Optar por Interromper um Ataque, ou Recuar
+
+No fim de cada Rodada de Combate, o jogador atacante tem
+a opção de interromper o ataque.
+No entanto, se o atacante optar por continuar a batalha, o
+defensor tem a opção de recuar. Se o defensor declinar de
+recuar, outra Rodada de Combate é iniciada.
+
+

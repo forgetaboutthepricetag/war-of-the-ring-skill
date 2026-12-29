@@ -1,0 +1,108 @@
+Capítulo VIII: A Sociedade do Anel • 37
+
+Cartas de personagem dos
+Companheiros
+Cada Companheiro é descrito junto com suas habilidades
+em sua Carta de Personagem (v. pág. 25).
+No início do jogo, todos os Companheiros fazem parte da
+Sociedade e suas Cartas estão empilhadas de modo a formar
+o Baralho da Sociedade (separado das cartas de Gollum,
+Aragorn, Herdeiro de Isildur e Gandalf, o Branco).
+O baralho é colocado na metade que corresponde ao Guia
+do Quadro da Sociedade. Enquanto os Companheiros permanecerem na Sociedade, a carta correspondente a cada um
+deles estará no Baralho da Sociedade.
+Quando um Companheiro deixa a Sociedade, sua carta é
+retirada do baralho e colocada na mesa em frente ao jogador
+dos Povos Livres.
+As Cartas de Personagem têm as seguintes informações
+acerca do Personagem representado.
+—
+—
+—
+—
+—
+
+Seu Nível, um número que é usado durante a Busca
+Pelo Anel (v. o parágrafo Efeitos da Busca, na pág. 41)
+e quando o Companheiro está sendo movimentado.
+O ícone de sua Nação indica que Nações o Companheiro é capaz de ativar.
+Sua Habilidade Especial que só funciona quando ele
+é o Guia da Sociedade (v. mais adiante).
+Sua Habilidade Especial que só funciona depois que
+ele abandona a Sociedade.
+O Valor de sua Liderança que é usado em batalha.
+
+O GUIA DA SOCIEDADE
+Um dos Companheiros da Sociedade é considerado o Guia
+do grupo durante a demanda.
+No início de cada partida de Guerra do Anel, esse Companheiro é Gandalf, o Cinzento.
+O Guia deve sempre ser o Companheiro de maior Nível que
+restou na Sociedade. No caso de um empate, o jogador dos
+Povos Livres pode escolher o Guia dentre os Companheiros
+que têm o maior Nível.
+Exemplo: Durante o primeiro turno do jogo, o jogador da Sociedade pode colocar Passolargo como Guia
+no lugar de Gandalf, pois os dois têm Nível 3.
+O jogador dos Povos Livres pode nomear um novo Guia no
+fim de cada Fase da Sociedade, ou quando a composição da
+Sociedade mudar durante o curso de um turno, pelo fato de
+um Personagem se separar da Sociedade ou ser eliminado.
+No entanto, mesmo quando há uma troca de Guias durante a
+Fase da Sociedade, somente o Personagem que tem o maior
+Nível pode ser designado como Guia.
+A Carta de Personagem do Companheiro que funciona como
+Guia é sempre mantida no topo do Baralho da Sociedade, de
+modo que suas habilidades especiais possam ser facilmente
+consultadas.
+
+Quando um Companheiro está agindo como Guia, somente
+a habilidade especial que está marcada Guia (se houver) pode
+ser usada. Nenhuma das outras habilidades relacionadas na
+carta está disponível, pois elas se aplicam somente depois que
+o Companheiro deixa a Sociedade.
+
+GOLLUM COMO GUIA
+
+Se todos os Companheiros tiverem se separado da Sociedade
+do Anel, os Portadores do Anel ficarão sozinhos e Gollum se
+tornará o Guia da Sociedade. Quando isso acontece, a Carta
+de Personagem do Gollum é colocada na metade do Quadro
+da Sociedade que corresponde ao Guia.
+
+O INDICADOR DE AVANÇO DA
+SOCIEDADE
+Para manter controle da movimentação secreta dos Portadores do Anel, os jogadores usam o Indicador de Avanço da
+Sociedade.
+A figura dos portadores do Anel é usada no tabuleiro para
+indicar a última posição conhecida da Sociedade, mas
+somente o Marcador de Progresso da Sociedade é movido
+no Indicador de Avanço da Sociedade toda vez que ela
+se move.
+Quanto maior o número alcançado no Indicador de Avanço
+da Sociedade, mais distante de sua última posição conhecida
+ela se encontra naquele momento.
+
+MOVIMENTAÇÃO DA SOCIEDADE
+
+Durante a Fase de Resolução de Ações, o jogador dos
+Povos Livres pode avançar o Marcador de Progresso
+da Sociedade usando um resultado Personagem em um
+Dado de Ação, ou usando certas Cartas de Evento.
+Toda vez que a Sociedade se movimenta, o Marcador de
+Progresso da Sociedade é movido uma casa para a frente no
+Indicador de Avanço da Sociedade (mantendo-se o Marcador de Progresso com o lado Escondido para cima).
+Depois de cada vez que o Marcador de Progresso da Sociedade é movido, o jogador da Sombra tem uma oportunidade
+de Buscar a Sociedade em movimento (v. mais adiante). O
+Senhor de Mordor tem esperança de recobrar seu precioso anel corrompendo os Portadores do Anel, matando
+os Companheiros ou, no mínimo, descobrindo o paradeiro
+da Sociedade.
+Se a Sociedade se move mais do que uma vez num turno,
+a Busca se torna cada vez mais perigosa: toda vez que um
+Dado de Ação é usado para mover a Sociedade, aquele dado
+é colocado no Quadro de Busca depois que a Busca é completada (cada dado adicionado dará um bônus no Teste de
+Busca, como explicado na pág. 41).
+Exceção: Quando o jogador dos Povos Livres movimenta
+a Sociedade usando uma Carta de Evento, o Dado de
+Ação usado para jogar a carta não é adicionado ao Quadro
+de Busca.
+
+

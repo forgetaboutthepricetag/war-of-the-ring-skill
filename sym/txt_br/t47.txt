@@ -1,0 +1,218 @@
+Capítulo I: Introdução • 47
+
+sumário
+
+limite de Concentração  .  .  .  .  .  .  .  . 26
+depósitos de Exércitos  .  .  .  .  .  .  .  .  .  .  26
+
+o Recrutamento de tropas . . . 26
+
+CAPÍTULO I:
+INTRODUÇÃO  .  .  .  .  .  .  .  3
+NÚMERO DE JOGADORES  .  .  .  .  .  .
+
+3
+
+NOTAS SOBRE A 2ª EDIÇÃO  .  .  .  .  .
+
+3
+
+CAPÍTULO II:
+COMPONENTES DO JOGO .  4
+LISTA DE COMPONENTES .  .  .  .  .  .  .  4
+PEÇAS DO JOGO .  .  .  .  .  .  .  .  .  .  .  8
+FIGURAS .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .8
+Exércitos .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 8
+Líderes dos Povos Livres .  .  .  .  .  .  .  .  .  .  .  .8
+Nazgûl .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .8
+Personagens .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 8
+
+O tabuleiro do jogo  .  .  .  .  .  .  .  9
+regiões .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  10
+Regiões Livres  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 10
+nações .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  10
+Fortificações e Colônias  .  .  .  .  .  .  .  .  10
+Fortificações  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  10
+Colônias .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  11
+quadros e registros .  .  .  .  .  .  .  .  .  .  .  11
+
+CAPÍTULO III:
+preparação do jogo  .  . 14
+CAPÍTULO IV:
+o turno do jogo .  .  .  . 18
+resumo do turno .  .  .  .  .  .  .  .  . 18
+os dados de ação .  .  .  .  .  .  .  .  . 18
+parada de dados de ação .  .  .  .  .  .  .  .  18
+alocação para busca e
+jogada de ação  .  .  .  .  .  .  .  .  .  .  .  .  .  19
+utilização dos dados de ação .  .  .  .  .  19
+os aneis élficos .  .  .  .  .  .  .  .  .  .  .  .  .  .  21
+
+CAPÍTULO V:
+cartas de evento  .  .  .  . 22
+baralho de eventos  .  .  .  .  .  .  .  .  .  .  .  22
+comprar cartas de eventos  .  .  .  .  .  . 22
+jogar cartas de eventos .  .  .  .  .  .  .  . 22
+Cartas de Evento provocando Baixas  .  .  .  .  .  22
+cartas de combate .  .  .  .  .  .  .  .  .  .  .  . 23
+
+CAPÍTULO VI:
+Exércitos e batalhas .  .
+
+24
+
+Personagens .  .  .  .  .  .  .  .  .  .  .  24
+jogando com personagens
+dos povos livres .  .  .  .  .  .  .  .  .  .  .  .  . 24
+da sombra  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 24
+Movendo Personagens  .  .  .  .  .  .  .  .  . 24
+Movendo Companheiros  .  .  .  .  .  .  .  .  .  . 24
+Movendo Nazgûl e Vassalos  .  .  .  .  .  .  .  .  . 24
+
+Exércitos e Concentração  .  .  . 26
+composição de Exército .  .  .  .  .  .  .  .  .  26
+
+o Recrutamento
+de novas unidades e líderes .  .  .  .  .  .  .  26
+restrições ao Recrutamento .  .  .  .  .  .  26
+como usar uma Carta de Evento para
+recrutar tropas  .  .  .  .  .  .  .  .  .  .  .  .  . 27
+
+movimentação de Exércitos .  .  27
+movendo um Exército .  .  .  .  .  .  .  .  .  .  27
+Divisão de um Exército .  .  .  .  .  .  .  .  .  .  . 27
+Restrições de Movimentação .  .  .  .  .  .  .  .  .  27
+o uso de cartas de evento para
+movimentar exércitos .  .  .  .  .  .  .  .  .  .  27
+
+resolução da batalha .  .  .  .  .  28
+atacar com Exércitos .  .  .  .  .  .  .  .  .  .  28
+Divisão de um Exército Atacante .  .  .  .  .  .  .  28
+Força de Combate e Liderança .  .  .  .  .  .  .  .  28
+Avaliando o resultado de
+uma batalha .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  29
+Jogar uma Carta de Combate  .  .  .  .  .  .  .  .  29
+Lançar os Dados da Jogada de Combate .  .  . 29
+Lançar os Dados da Jogada do Líder .  .  .  .  . 30
+Modificadores Aplicados ao
+Resultado da Jogada .  .  .  .  .  .  .  .  .  .  .  . 30
+Remoção de Baixas  .  .  .  .  .  .  .  .  .  .  .  .  . 30
+Optar por Interromper um Ataque, ou Recuar 30
+Fim da Batalha  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  31
+
+Fortificações, Cidades, Fortalezas,
+e Cercos  .  .  .  .  .  .  .  .  .  .  .  .  .  . 31
+Atacando uma Cidade ou
+Fortificação .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  31
+atacando uma Fortaleza .  .  .  .  .  .  .  .  31
+Lutando uma Batalha Campal  .  .  .  .  .  .  .  .  31
+Recuar para dentro de um Cerco  .  .  .  .  .  .  . 31
+Conduzindo um Cerco . . . . . . . . . .32
+Restrições .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 32
+Sortida .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 32
+abrandar um Cerco .  .  .  .  .  .  .  .  .  .  . 32
+Reforçar um Cerco  .  .  .  .  .  .  .  .  .  .  . 32
+
+o indicador de avanço da
+sociedade .  .  .  .  .  .  .  .  .  .  .  .  .  37
+movimentação da sociedade .  .  .  .  .  .  37
+localizando a sociedade .  .  .  .  .  .  .  .  38
+Torna pública sua posição .  .  .  .  .  .  .  .  .  .  38
+É revelada por uma Busca pelo Anel .  .  .  .  .  38
+Em Fortalezas Sombra .  .  .  .  .  .  .  .  .  .  .  .  39
+Escondendo a Sociedade  .  .  .  .  .  .  .  . 39
+curando o portador do anel .  .  .  .  .  39
+entrando em Mordor .  .  .  .  .  .  .  .  .  .  39
+
+a separação de companheiros da
+sociedade .  .  .  .  .  .  .  .  .  .  .  .  .  39
+
+CAPÍTULO IX:
+a busca pelo anel .  .  .  .40
+a reserva de busca  .  .  .  .  .  .  .  . 40
+peças de busca normais  .  .  .  .  .  .  .  .  . 40
+peças de busca especiais  .  .  .  .  .  .  .  .  . 40
+
+a busca da sociedade .  .  .  .  .  .  40
+o teste de busca . . . . . . . . . . . . . .40
+Modificadores do Teste de Busca .  .  .  .  .  .  .  41
+Reavaliação de Busca .  .  .  .  .  .  .  .  .  .  .  .  . 41
+efetos da busca quando se revela ou
+se torna pública a sociedade .  .  .  .  .  .  41
+determinação do estrago da busca  .  . 41
+efeitos da busca  .  .  .  .  .  .  .  .  .  .  .  .  . 42
+Sofrer uma Baixa .  .  .  .  .  .  .  .  .  .  .  .  .  . 42
+Usar o Anel .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 42
+
+o um anel e a demanda da
+montanha da perdição  .  .  .  .  . 42
+o fardo do anel .  .  .  .  .  .  .  .  .  .  .  .  . 43
+a sociedade em Mordor .  .  .  .  .  .  .  .  . 43
+Regras Especiais  .  .  .  .  .  .  .  .  .  .  .  .  .  . 43
+
+CAPÍTULO X:
+vencendo o jogo .  .  .  .44
+
+capturar uma Colônia  .  .  .  .  32
+
+condições de vitória baseadas
+no anel .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 44
+condições de vitória militar .  .  .  .  .  . 44
+
+CAPÍTULO VII:
+a política na
+Terra-Média  .  .  .  .  .  .  . 34
+
+CAPÍTULO XI:
+REGRAS PARA MAIS DE DOIS
+JOGADORES  .  .  .  .  .  .  .  . 45
+
+o indicador político .  .  .  .  .  .  34
+
+QUATRO JOGADORES  .  .  .  .  .  .  .  45
+
+ativação das nações dos povos livres 34
+avançar uma posição política  .  .  .  . 34
+cartas de eventos que afetam o
+indicador político .  .  .  .  .  .  .  .  .  .  .  .  35
+entrar em guerra  .  .  .  .  .  .  .  .  .  .  .  .  35
+Personagens em guerra .  .  .  .  .  .  .  .  .  35
+
+COMPRA DE EVENTOS .  .  .  .  .  .  .  .  .  .  .  . 45
+FASE DA SOCIEDADE .  .  .  .  .  .  .  .  .  .  .  .  . 45
+ALOCAÇÃO PARA BUSCA E
+DADOS DE AÇÃO .  .  .  .  .  .  .  .  .  .  .  .  .  . 45
+RESOLUÇÃO DA AÇÃO .  .  .  .  .  .  .  .  .  .  . 45
+LIMITES às AÇÃO  .  .  .  .  .  .  .  .  .  .  .  .  .  . 45
+SUMÁRIO  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 45
+Povos Livres .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 45
+Sombra  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 46
+Exércitos MISTOS  .  .  .  .  .  .  .  .  .  .  .  .  . 46
+EventOs  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 46
+UNIDADES DE ELITE SULISTAS & ORIENTAIS  . 46
+
+CAPÍTULO VIII:
+a sociedade do anel  .  .
+
+36
+
+figuras e marcadores da
+sociedade .  .  .  .  .  .  .  .  .  .  .  .  .  36
+os portadores do anel .  .  .  .  .  36
+corrupção  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+
+36
+
+cartas de personagem dos
+companheiros  .  .  .  .  .  .  .  .  .  .  37
+o guia da sociedade  .  .  .  .  .  .  . 37
+Gollum como Guia .  .  .  .  .  .  .  .  .  .  .  .  .  37
+
+JOGOS COM TRÊS PARTICIPANTES  .  46
+CONDIÇÕES DE VITÓRIA .  .  .  .  .  .  46
+
+SumÁRIO  .  .  .  .  .  .  .  .
+
+47
+
+

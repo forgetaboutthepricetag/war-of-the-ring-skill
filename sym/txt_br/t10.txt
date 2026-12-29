@@ -1,0 +1,88 @@
+10 • Guerra do Anel — Segunda Edição
+
+REGIÕES
+
+E X E M P L O S D O M A PA
+
+A linha branca é a Fronteira
+normal entre duas regiões.
+
+Um rio entre duas linhas
+brancas é também um estilo
+comum de Fronteira entre
+duas regiões, que funciona
+como uma Fronteira
+normal.
+Uma linha preta grossa
+representa uma Fronteira
+montanhosa que não pode
+ser transposta.
+
+Uma linha colorida ao
+longo de uma Fronteira
+indica a Fronteira de uma
+Nação.
+
+Quando duas Nações
+são vizinhas, duas linhas
+coloridas correm lado a lado
+separadas por uma Fronteira
+branca
+
+A parte principal do tabuleiro traz uma imagem da parte
+Oeste da Terra-Média no início da Terceira Era. O mapa é
+dividido em territórios chamados de regiões. Cada região é
+identificada por um nome, que normalmente se refere a um
+lugar digno de nota ou a toda uma área geográfica (como
+Minas Tirith ou Cardolan). As regiões são usadas para regular o movimento, o combate e a colocação de todas as figuras
+plásticas.
+As regiões são normalmente separadas por linhas brancas ou
+por um rio entre linhas brancas.
+Uma Fronteira preta grossa indica um terreno intransponível que não pode ser atravessado, normalmente uma cadeia
+montanhosa alta. Se a Fronteira entre duas regiões é completamente dividida por uma dessas linhas, as duas regiões não
+são consideradas adjacentes.
+Algumas áreas do tabuleiro são completamente azuis, cercadas por uma linha preta ou por uma linha branca. Estas áreas
+são mares ou lagos. Um mar ou lago não é uma região e não
+pode ser cruzada nem é possível entrar nela.
+
+regiões Livres
+
+As regras e as Cartas de Evento se referem muitas vezes a
+uma região livre. Uma região está livre para um jogador
+quando ela não contém um Exército inimigo e/ou uma
+Colônia controlada pelo inimigo. Uma região que contém
+uma Fortaleza controlada pelo inimigo está livre para um
+jogador quando a Fortaleza está sendo sitiada por um Exército daquele jogador.
+
+NAÇÕES
+
+Diversas regiões são agrupadas e identificadas como Nações
+por suas Fronteiras coloridas (v. o diagrama na pág. 9). Al-gums nações são compostas de diversos grupos de regiões
+independentes, divididos e distantes uns dos outros.
+
+fORTIfICAÇÕES E COLôNIAS
+As áreas marítimas não são
+regiões e não podem ser
+atravessadas. As regiões
+ao longo da grande área
+marítima do lado esquerdo
+do tabuleiro são chamadas
+de regiões costeiras.
+
+Uma região pode estar vazia ou conter uma Fortificação ou
+um dos três tipos de Colônia (Vila, Cidade ou Fortaleza).
+
+Fortificaçãoes
+
+Uma fortificação numa região oferece posições facilmente
+defensáveis como, por exemplo, uma ruína, um forte ou um
+vau cruzando um rio. Existem duas fortificações no mapa:
+nas regiões de Osgiliath e os Vaus de Isen.
+
+Letras maiores no nome de
+uma região indicam que a
+região tem uma Cidade ou
+uma Fortaleza.
+Fortificação
+
+

@@ -1,0 +1,109 @@
+38 • Guerra do Anel — Segunda Edição
+
+Todos os Dados de Ação que o jogador dos Povos Livres
+coloca no Quadro de Busca são devolvidos para ele no início
+do turno seguinte.
+
+LOCALIZANDO A SOCIEDADE
+
+As casas numeradas do Indicador de Avanço da Sociedade
+representam a distância (medida em regiões) percorrida pela
+Sociedade desde sua última posição conhecida (a região na
+qual se encontra a figura dos Portadores do Anel).
+A verdadeira posição da Sociedade é determinada somente se
+acontecer uma de duas coisas:
+1)
+
+O jogador dos Povos Livres decide tornar pública a
+posição da Sociedade ou
+2)
+Uma Busca Pelo Anel é bem sucedida e revela a Sociedade
+As duas situações fazem com que a figura dos Portadores
+do Anel seja movida para uma nova posição no tabuleiro e o
+Marcador de Progresso da Sociedade volte para a casa “0”.
+Quando a figura dos Portadores do Anel é movida no tabuleiro, ela não pode cruzar uma fronteira preta (que designa
+terrenos intransponíveis).
+Note que, se o Marcador de Progresso da Sociedade estiver
+na casa “0” do Indicador de Avanço quando a Sociedade
+for tornada pública ou revelada, ela terá de se manter na
+mesma região em que se encontrava (pois, de fato, ela não
+se moveu).
+Existem diferenças importantes entre “tornar pública” e
+“revelar” a Sociedade que exigem mais explicação (v. a
+seguir).
+
+A Sociedade Torna Pública Sua Posição
+
+Exemplo: Durante a Fase da Sociedade do quarto
+turno, o jogador dos Povos Livres decide tornar
+pública a posição da Sociedade. A última posição
+conhecida da Sociedade e, portanto a localização da
+figura dos Portadores do Anel, é Valfenda e o Marcador de Progresso da Sociedade está na casa “5”.
+O jogador movimenta os Portadores do Anel e os faz
+atravessar Vaus do Bruinen, Azevim, Moria e o Vale
+do Riacho Escuro até chegar em Lorien. O Marcador de Progresso da Sociedade volta para a casa “0”
+do Indicador de Avanço. A Sociedade ainda está
+Escondida, sua segurança garantida pela floresta
+dourada de Lorien. Se os Portadores do Anel tiverem
+sofrido alguma Corrupção, um ponto de Corrupção
+pode ser curado, pois a Sociedade se encontra em
+uma Fortaleza dos Povos Livres.
+Nota: A Sociedade pode entrar ou sair de uma
+Fortaleza sitiada livremente.
+
+A Sociedade é Revelada por uma Busca pelo Anel
+
+Se a Sociedade está escondida, sua posição pode ser revelada pelo jogador da Sombra como um resultado de uma
+Busca bem sucedida, ou se ele jogar certas Cartas de
+Evento.
+Quando a Sociedade é revelada, temos de virar o Marcador
+de Progresso da Sociedade de modo que ele fique o com o
+lado “Revelado” virado para cima, depois do que o jogador dos Povos Livres pode mover a figura dos Portadores
+do Anel (como descrito na seção anterior), com a diferença
+que este movimento não pode nunca terminar numa região
+que contém uma Cidade ou Fortaleza controlada pelos
+Povos Livres.
+
+Se a Sociedade estiver Escondida (o Marcador de Progresso está com a face Escondida para cima), sua posição
+pode ser tornada pública pelo jogador dos Povos Livres
+durante a Fase da Sociedade.
+
+IMPORTANTE: Depois que tiver sido revelada, a Sociedade não pode ser movida pelo
+jogador dos Povos Livres usando um Resultado
+Personagem do Dado de Ação até ela estar
+Escondida novamente.
+
+Esta opção normalmente acontece porque o jogador dos
+Povos Livres deseja que os Portadores do Anel sejam curados
+de alguma Corrupção em uma Cidade ou Fortaleza, quer
+ativar uma Nação, ou quer usar uma Carta de Evento que
+exige que os Portadores do Anel estejam em um lugar específico.
+
+Além do mais, uma Sociedade Revelada é mais vulnerável a
+certas Cartas de Evento da Sombra cujo alvo é ferir os Portadores do Anel ou retardar o avanço da Sociedade.
+
+Quando a Sociedade é tornada pública, o jogador dos Povos
+Livres pode deslocar imediatamente a figura dos Portadores
+do Anel um número de regiões (a partir de sua última posição
+conhecida) menor ou igual ao número indicado pelo Marcador de Progresso da Sociedade no Indicador de Avanço (o
+jogador dos Povos Livres pode optar por deixar a figura dos
+Portadores do Anel em sua posição atual, se quiser).
+Então, o jogador dos Povos Livres volta o Marcador de Progresso da Sociedade para a casa “0” do Indicador de Avanço.
+O lado Escondido do Marcador de Progresso da Sociedade
+continua virado para cima.
+
+Exemplo: Durante o segundo turno de jogo, uma
+Busca bem sucedida revela a posição da Sociedade. A
+última posição conhecida da Sociedade era Valfenda
+e o Marcador de Progresso da Sociedade estava na
+casa “3” do Indicador de Avanço.
+O jogador dos Povos Livres poderia mover os Portadores do Anel através dos Vaus de Bruinen e Azevim
+e chegar em Moria, mas deslocar-se para dentro da
+região de Moria (com sua Fortaleza da Sombra) significaria comprar uma Peça de Busca adicional (v.
+pág. 39). Por isso, o jogador dos Povos Livres decide
+mover os Portadores do Anel para o Portão dos Orcs,
+passando pelos Vaus de Bruinen e a Pasagem Alta.
+O Marcador de Progresso da Sociedade é colocado
+na casa “0” do Indicador de Avanço com o lado
+
+

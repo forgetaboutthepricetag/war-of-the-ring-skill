@@ -1,0 +1,128 @@
+Capítulo VI: Exércitos e Batalhas • 27
+
+Como Usar uma Carta de Evento Para
+Recrutar Tropas
+
+Quando usar uma Carta de Evento cujos efeitos permitem
+a um jogador recrutar unidades, todas as restrições normais
+de recrutamento têm de ser respeitadas com as seguintes
+exceções:
+—
+
+—
+
+Se uma carta diz ao jogador para recrutar tropas de
+uma Nação e aquela Nação não chegou ainda à casa
+“Em Guerra”, ele pode fazer o recrutamento de qualquer maneira.
+Se uma carta diz ao jogador para recrutar tropas para
+a região de uma Fortaleza, as unidades podem ser
+colocadas mesmo que a Fortaleza esteja sendo sitiada.
+Com exceção deste caso, uma Carta de Evento que
+permite recrutar unidades em uma região (ou regiões)
+específica(s) está sujeita às restrições normais de que
+um recrutamento não pode ser feito se a região não
+está livre.
+Exemplo: A Carta de Evento “Os Cavaleiros de Theóden” permite que o jogador recrute tropas numa
+região de Rohan onde se encontra um Companheiro.
+Se houver um companheiro em Eastemnet, mas
+aquela região também tiver tropas inimigas, não
+será possível recrutar lá.
+
+Note que, a menos que o motivo para a movimentação do
+Exército seja um resultado Personagem de um Dado de
+Ação, os Personagens (Companheiros e Vassalos) e Nazgûl
+não são obrigados a se deslocar com um Exército, pois eles
+podem permanecer na região sozinhos.
+
+Restrições de Movimentação
+—
+
+As unidades em movimento, do mesmo modo que
+Líderes e Personagens, podem ser escolhidas livremente, desde que nenhuma figura seja movida duas
+vezes usando a mesma ação (isto inclui movimentações efetuadas com Cartas de Evento, a menos que
+a carta tenha instruções explicitamente diferentes).
+Portanto, durante a mesma ação, não é possível deslocar um Exército para uma região que contém outro
+Exército aliado (juntando os dois Exércitos em um) e
+depois movimentar o novo Exército com um segundo
+movimento, pois isto significaria movimentar as unidades do primeiro Exército duas vezes. Em termos
+de movimentação dentro de uma ação, estes Exércitos deveriam ser mantidos separados até que ambas as
+movimentações tenham sido realizadas.
+
+—
+
+Qualquer região adentrada por um Exército em movimento tem de estar livre (v. o parágrafo Regiões Livres
+na página 10) ou uma Colônia controlada pelo inimigo que não tem unidades de Exército inimigas.
+Estas regiões são conhecidas como “regiões livres para
+o propósito de movimentação de Exércitos”.
+Se uma região está ocupada por unidades inimigas, ela
+não pode ser adentrada e tem de ser atacada (v. pág.
+28).
+Depois de movimentar um Exército para uma região,
+você não pode exceder o Limite de Concentração de 10
+unidades.
+Se um Exército em movimento tem unidades de uma
+Nação que ainda não está “Em Guerra” no Indicador
+Político (v. pág. 35), ela não pode entrar numa região
+que se encontra dentro das fronteiras de outra Nação
+(mesmo que amigavelmente).
+Um Exército nunca pode se mover para dentro de
+uma região que é separada da região na qual o Exército se encontra por uma linha preta (que indica terreno intransponível). Uma restrição similar se aplica a
+Personagens (v. pág. 24) e à Sociedade (v. pág. 38).
+
+Movimentação de Exércitos
+MOVENDO UM EXÉRCITO
+
+Os Exércitos são deslocados durante a fase Resolução
+de Ações usando um resultado Exército de um Dado de
+Ação ou um resultado Personagem de um Dado de Ação
+(se o Exército a ser deslocado tiver um Líder ou um Personagem), ou uma Carta de Evento que permite a movimentação de Exércitos
+
+—
+
+—
+
+—
+
+Um jogador usando um resultado Exército de um Dado de
+Ação pode movimentar dois Exércitos diferentes, mas não
+pode movimentar o mesmo Exército duas vezes.
+Um jogador usando um resultado Personagem pode movimentar um Exército que contém pelo menos um Líder ou Personagem.
+
+—
+
+Um Exército é movimentado simplesmente deslocando suas
+unidades para uma região adjacente.
+
+Divisão de um Exército
+
+Não é obrigatório que você movimente todas as unidades de
+um Exército. Um Exército pode se dividir em dois Exércitos
+diferentes movendo apenas uma parte de suas unidades para
+uma região adjacente.
+Líderes dos Povos Livres não podem nunca permanecer numa
+região sem unidades de combate, por isso, se um Exército
+em movimento abandona completamente uma região, todos
+estes Líderes têm de acompanhar o Exército. Se o Exército
+se divide, os Líderes podem optar por se deslocar ou ficar.
+Quando um jogador usa um resultado Personagem de um
+Dado de Ação para movimentar um Exército e ele se divide,
+pelo menos um Líder ou Personagem tem de se juntar às
+unidades em movimento.
+
+O USO DE CARTAS DE EVENTO PARA
+MOVIMENTAR EXÉRCITOS
+
+Quando for usar Cartas de Evento cujos efeitos permitem ao
+jogador movimentar Exércitos, todas as restrições normais
+à movimentação têm de ser respeitadas. Algumas Cartas de
+Evento permitem que um jogador movimente um ou mais
+Exércitos atráves de mais de uma região e as regras adicionais
+a seguir devem ser obedecidas:
+—
+
+Cada Exército a ser movido é definido no início da
+movimentação (é possível dividir o Exército antes do
+movimento). O Exército não pode pegar nem deixar
+figuras ao longo do trajeto.
+
+

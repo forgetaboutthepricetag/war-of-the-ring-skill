@@ -1,0 +1,122 @@
+24 • Guerra do Anel — Segunda Edição
+
+CAPÍTULO VI:
+
+E x é r citos e
+B atal h as
+
+A
+
+s vastas hordas do Senhor do Escuro e os intrépidos
+defensores do Oeste desempenham um papel central
+na Guerra do Anel, e seu alistamento e emprego é
+crucial. A partir de suas posições iniciais (descritas no parágrafo
+Preparação do jogo), os Exércitos dos dois jogadores crescerão
+com reforços e mover-se-ão para a batalha de acordo com as
+regras a seguir.
+
+Movendo Companheiros
+
+Quando o jogador dos Povos Livres usa o resultado Personagem de um Dado de Ação para mover seus Personagens,
+todos os Companheiros que se encontram sobre o mapa
+podem ser movidos um número de regiões menor ou igual a
+seu Nível (v. adiante).
+No entanto, um grupo de Companheiros que se encontra
+na mesma região pode ser movido para um destino comum a
+uma distância menor ou igual ao maior Nível do grupo.
+O jogador dos Povos Livres pode criar mais de um grupo
+de Companheiros na mesma região, que podem mover-se
+independentemente para destinos diferentes.
+Quando se movimentam, os Companheiros estão sujeitos às
+seguintes regras:
+—
+
+PERSONAGENS
+Jogando com Personagens dos Povos
+Livres
+
+Os Personagens dos Povos Livres são colocados em jogo de
+duas maneiras:
+—
+
+—
+
+Companheiros entram em jogo quando são separados da Sociedade (v. A Separação de Companheiros da
+Sociedade, pág. 39);
+Gandalf, o Branco, e Aragorn, Herdeiro de Isildur, são colocados em jogo com um resultado Desígnio do Oeste. Use as regras descritas na carta de Personagem.
+
+Jogando com Personagens da Sombra
+
+Os Personagens da Sombra (Vassalos) são colocados em jogo
+usando um resultado Alistamento. Este uso de um resultado
+Alistamento não segue as regras normais de recrutamento,
+use as regras descritas na Carta de Personagem.
+
+Movendo Personagens
+
+Os Personagens são movidos no tabuleiro durante a fase
+Resolução de Ações, usando um resultado Personagem
+de um Dado de Ação (o ícone da Espada), ou jogando
+uma Carta de Evento que permite a movimentação de
+Personagens.
+O resultado Personagem de um Dado de Ação pode ser
+usado para:
+—
+—
+
+Mover todos os Companheiros que não se encontram
+na Sociedade (apenas o jogador dos Povos Livres).
+Mover todos os Nazgûl e Vassalos (apenas o jogador
+da Sombra).
+Lembre-se que, se o Nível de um Personagem
+é 0, ele não pode mover-se, mesmo estando
+ligado a um Exército.
+
+—
+
+—
+
+Eles não são afetados pelos Exércitos inimigos.
+Quando estão se movendo sozinhos ou junto com
+outros Companheiros, eles podem entrar ou sair de
+uma região que contém unidades da Sombra, mas têm
+de parar antes de entrar numa região que contém uma
+Fortaleza controlada pelo jogador da Sombra.
+Eles não podem entrar ou sair de uma região que contém uma Fortaleza aliada sitiada por um Exército inimigo (a não ser como resultado de certos efeitos de
+uma Carta de Evento).
+Eles não podem cruzar terreno intransponível (fronteiras pretas).
+
+Movendo Nazgûl e Vassalos
+
+Quando o jogador da Sombra usa um resultado Personagem do Dado de Ação para movimentar seus personagens,
+todos os Nazgûl (inclusive o Rei dos Bruxos) podem ser deslocados para qualquer região do tabuleiro com uma única
+movimentação. Um, alguns ou todos os Nazgûl podem ser
+movimentados desta maneira usando um único resultado
+Personagem do Dado de Ação.
+A única restrição é que os Nazgûl nunca podem se mover
+desta maneira para uma região na qual há uma Fortaleza
+controlada pelo jogador dos Povos Livres, a menos que esta
+Fortaleza esteja sendo sitiada por um Exército da Sombra.
+Lembre-se que na Guerra do Anel, para fins de clareza das
+regras, o Rei dos Bruxos é tratado como um Nazgûl (inclusive no que diz respeito a todas as referências a “Nazgûl” nas
+Cartas de Evento, a menos que o texto da carta faça diferença entre eles usando o nome dele ou o título “Vassalo”).
+A Boca de Sauron e Saruman não têm a capacidade ilimitada
+de movimento dos Nazgûl, eles estão sujeitos às seguintes
+regras:
+—
+—
+
+Saruman nunca pode sair da região de Orthanc.
+A Boca de Sauron pode se mover até três regiões
+se estiver se deslocando sozinha. Do mesmo modo
+que os Companheiros, ela não pode cruzar terreno
+intransponível, ignora qualquer Exército inimigo
+quando está se movimentando sozinha e não pode
+sair ou entrar numa região que contém uma Fortaleza
+aliada sitiada por um Exército inimigo.
+
+Do mesmo modo que os Nazgûl, nenhum Vassalo deslocando-se sem um Exército pode ser movido para uma Fortaleza
+controlada pelos Povos Livres a menos que ela esteja sendo
+sitiada por um Exército da Sombra.
+
+

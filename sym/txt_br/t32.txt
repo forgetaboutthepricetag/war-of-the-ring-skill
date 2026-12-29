@@ -1,0 +1,104 @@
+32 • Guerra do Anel — Segunda Edição
+
+Quando um cerco termina, é preciso transferir os defensores
+sobreviventes do Reservatório da Fortaleza para a região que
+ela ocupa no mapa.
+
+CONDUzINDO UM CERCO
+
+Quando uma Fortaleza está sendo sitiada, as tropas que se
+encontram dentro dela só podem ser atacadas por um Exército na mesma região usando um Dado de Ação para a batalha durante a fase de Resolução de Ações.
+Qualquer batalha iniciada contra um Exército sitiado é considerada uma Batalha de Cerco.
+Durante uma Batalha de Cerco, o atacante marca um ponto
+de destruição somente no caso de um resultado maior ou
+igual a “6”, enquanto o defensor o faz no caso de um resultado maior ou igual a “5”.
+Além disso, como acontece no combate normal, a Batalha
+de Cerco dura apenas uma Rodada de Combate, a menos
+que o atacante decida voluntariamente rebaixar uma de suas
+unidades de Elite transformando-a em Regular. Se isso acontecer, a Batalha de Cerco dura mais uma Rodada.
+É possível estender uma Batalha de Cerco repetidamente,
+enquanto o atacante tiver unidades de Elite disponíveis para
+rebaixar no fim da rodada.
+Se uma Batalha de Cerco terminar e ainda houver unidades
+defensoras e atacantes, as unidades defensoras continuarão
+sendo consideradas sitiadas.
+
+restrições
+—
+—
+
+Um Exército defensor sitiado não pode nunca optar
+por recuar para uma região adjacente.
+Um Exército sitiando uma Fortaleza pode se afastar da
+região. Se nenhuma unidade de Exército for deixada
+para trás, a Fortaleza não estará mais sendo sitiada.
+
+SORTIDA
+
+Um Exército dentro de uma Fortaleza sitiada pode atacar o
+Exército que o cerca usando um Dado de Ação para a batalha durante a fase de Resolução de Ações.
+Uma batalha na qual o atacante está sendo sitiado é chamada
+de Sortida.
+Numa sortida, o Exército sitiado luta numa Batalha Campal
+durante pelo menos uma rodada, abrindo mão das vantagens
+de defender a Fortaleza.
+Uma retaguarda (v. o parágrafo Divisão de um Exército Atacante, na pág. 28) pode ser formada e deixada para trás guardando a Fortaleza.
+O combate é resolvido normalmente (com os dois Exércitos marcando pontos de destruição no caso de um resultado maior ou igual a “5”), mas, se o jogador atacante quiser
+interromper a batalha, o Exército atacante volta para a Fortaleza.
+Como sempre, o Exército defensor que sitia a Fortaleza pode
+recuar para uma região adjacente livre.
+
+Se vencer a Sortida, o Exército atacante não pode sair da
+região.
+
+ABRANDAR UM CERCO
+
+Um Exército que se encontra numa região adjacente pode
+atacar um Exército inimigo que está sitiando uma Fortaleza
+aliada usando as regras normais.
+O Exército que se encontra dentro da Fortaleza não participa da batalha.
+O Exército atacante não pode avançar para dentro da região
+que contém a Fortaleza a menos que o Exército que realiza
+o cerco seja destruído ou recue.
+
+REfORÇAR UM CERCO
+
+Enquanto uma Fortaleza é sitiada, o jogador que realiza o
+cerco pode mover novas tropas para aquela região (porque
+ela é uma região livre). Isto é considerado um movimento,
+não um ataque.
+
+CAPTURAR UMA COLôNIA
+No início do jogo, todas as Colônias pertencem à Nação na
+qual sua região está localizada.
+Uma Colônia é considerada capturada quando:
+—
+—
+
+Um Exército inimigo entra na região que contém
+uma Cidade, Vila, ou Fortaleza desocupada, ou
+Todas as unidades que defendem uma Fortaleza são
+eliminadas e o Exército que realiza o certo ainda tem
+pelo menos uma unidade na região.
+
+O jogador que realiza a captura coloca um Marcador de
+Controle de Colônia na região para indicar seu controle.
+Uma Cidade, Vila ou Fortaleza capturada não pode ser usada
+para alistar tropas ou avançar casas no Indicador Político.
+Cidades e Fortalezas capturadas dão Pontos de Vitória ao
+jogador que as captura que servem para definir uma vitória
+militar (v. pág. 44). Adiante em um ponto o Marcador de
+Pontos de Vitória do jogador que fez a captura no Registro
+de Pontos de Vitória no caso de uma Cidade capturada, ou
+dois pontos no caso de uma Fortaleza.
+Se o dono original da região conseguir recapturá-la, o Marcador de Controle de Colônia é removido e os pontos de
+Vitória conseguidos com a conquista são perdidos.
+Marcadores de Controle de Colônia
+
+Marcador de Controle de
+Colônia dos Povos Livres
+
+Marcador de Controle de
+Colônia da Sombra
+
+

@@ -1,0 +1,121 @@
+Capítulo VI: Exércitos e Batalhas • 29
+
+Exemplo: Um Exército com três unidades Regulares
+e uma de Elite tem uma Força de Combate igual
+a 4. Por outro lado, um Exército com seis unidades
+Regulares e duas de Elite tem uma Força de Combate igual a 8 mas jogará o número máximo de
+dados que é cinco.
+—
+
+A Liderança de um Exército é igual ao número de
+Líderes (ou Nazgûl), mais o valor da Liderança de
+todos os Personagens participantes (que aparece na
+Carta de Personagem de cada um deles). A Liderança
+determina o número de dados que podem ser lançados na Jogada do Líder, até um máximo de cinco
+dados.
+
+Sequência das Cartas de Combate
+O texto de uma Carta de Combate deveria definir com razoável clareza quando os efeitos de uma carta devem ser aplicados no decorrer da batalha.
+No caso de alguma incerteza com relação à sequência das
+cartas de combate, o número de iniciativa no canto esquerdo
+inferior da carta indica qual carta deve ter seus efeitos aplicados antes: a carta com o menor número tem seus efeitos
+aplicados antes.
+Exemplo: O jogador da Sombra é o atacante e joga
+“Ruína de Durin” que lhe permite realizar um ataque especial antes do combate normal começar (Iniciativa: 2). No entanto, o jogador dos Povos Livres
+joga “Batedores” que lhe permite recuar seu Exército
+antes que o Combate normal comece (Iniciativa: 1).
+Como a carta “Batedores” tem um número menor,
+ela é resolvida primeiro e o Exército dos Povos Livres
+recua antes que o ataque especial da carta “Ruína
+de Durin” seja possível. Depois, as duas cartas são
+descartadas.
+
+Em muitos momentos, Cartas de Combate e habilidades
+especiais dos Personagens modificam a Força de Combate
+e a Liderança de um Exército envolvido em uma batalha.
+Em qualquer caso, o máximo de cinco dados nunca pode ser
+excedido, independente dos modificadores.
+
+Avaliando o Resultado de Uma
+Batalha
+
+O resultado de uma batalha é determinado com uma série de
+Rodadas de Combate. Em cada rodada, os dois jogadores
+realizam os seguintes passos:
+1)
+2)
+3)
+4)
+5)
+
+Jogar uma Carta de Combate (opcional).
+Lançar os dados da Jogada de Combate.
+Lançar os dados da Jogada do Líder.
+Remover as Baixas.
+Optar por Interromper o Ataque ou Recuar.
+
+Cada um destes passos é realizado simultaneamente pelos
+dois jogadores (ambos realizam o passo 1, ambos realizam
+o passo 2, etc.).
+
+Jogar uma Carta de Combate
+
+No início de cada Rodada de Combate, cada um dos
+jogadores pode jogar uma Carta de Evento de sua mão
+como uma Carta de Combate.
+Primeiro, o atacante diz se ele deseja usar uma Carta de
+Combate e escolhe a carta.
+Depois o defensor diz se ele deseja usar uma Carta de Combate e escolhe a carta. O defensor pode jogar uma Carta de
+Combate mesmo que o atacante opte por não fazê-lo.
+As Cartas são escolhidas em segredo, depois reveladas simultaneamente. No entanto, o verso da carta escolhida está sempre visível para o oponente.
+É importante que cada jogador leia cuidadosamente o texto
+de sua Carta de Combate antes de escolhê-la, especialmente
+no que diz respeito a seus requisitos, modificadores e aplicação.
+A menos que haja alguma coisa especificada em contrário,
+os efeitos de uma carta só se aplicam à Rodada de Combate
+em curso.
+As Cartas de Combate são sempre descartadas logo que a
+Rodada de Combate termina.
+
+Se as duas cartas tiverem a mesma Iniciativa, os efeitos da
+carta do defensor são sempre aplicados primeiro.
+Requisitos das Cartas de Combate
+—
+Algumas Cartas de Combate têm requisitos específicos (indicados em negrito sob o Nome do Combate) que têm de ser atendidos para a carta poder
+ser jogada. Por exemplo, algumas cartas podem ser
+jogadas somente se houver unidades de Elite aliadas
+envolvidas na batalha.
+—
+Muitas cartas exigem que o jogador “abra mão da”
+Liderança, o que significa que a figura selecionada (ou
+figuras) de cuja Liderança se abriu mão não conta(m)
+como um Líder (quando da determinação dos valores
+de Liderança) para aquela Rodada de Combate. Você
+não pode abrir mão da Liderança de uma figura, se
+aquela Liderança foi cancelada por alguma razão.
+Jogadas de Ataque Geradas por Cartas de Combate
+Algumas Cartas de Combate permitem que se faça um ataque
+adicional antes da Jogada de Combate (passo 2) ou depois
+da remoção das baixas (passo 4). A menos que haja alguma
+coisa especificada, estes ataques usam o mesmo número alvo
+básico que a Jogada de Combate. Eles são realizados da
+mesma maneira que a Jogada de Combate (v. mais adiante),
+com três diferenças:
+—
+—
+
+—
+
+Nunca é possível fazer uma Jogada do Líder.
+Nenhum dos modificadores da Jogada de Combate
+concedidos pela Carta de Combate do jogador adversário se aplica.
+Todas as baixas são removidas imediatamente e elas
+não são influenciadas por nenhum efeito da Carta de
+Combate do oponente.
+
+Lançar os Dados da Jogada de Combate
+
+Durante este passo, cada jogador lança um número de
+Dados de Combate igual à Força de Combate de seu respectivo Exército (até um máximo de cinco dados).
+
+

@@ -1,0 +1,97 @@
+Capítulo IV: O Turno de Jogo • 21
+
+Um jogador também pode optar por pular uma ação e descartar um de seus Dados de Ação sem produzir nenhum
+efeito, em vez de usar aquele dado para realizar uma ação.
+
+EVENTOS
+O resultado Evento pode ser usado para realizar uma das
+seguintes ações:
+—
+
+—
+
+Comprar uma Carta de Evento. Compre uma
+Carta de Evento de um Baralho de Eventos a sua
+escolha.
+Jogar uma Carta de Evento. Jogue uma Carta de
+Evento de sua mão, independente do tipo.
+
+ALISTAMENTO/
+ExérCITO
+
+Se um jogador ficar sem ações antes de seu oponente, o oponente realizará as ações que lhe restam uma após a outra.
+
+OS AnEIS éLFICOS
+
+No início da partida, o jogador dos Povos Livres recebe três
+marcadores que representam os Aneis Élficos de Poder.
+Ele mantém os marcadores no Quadro dos Aneis Élficos que
+existe no tabuleiro com o lado do Anel virado para cima, até
+decidir usá-los.
+Quando o jogador dos Povos Livres usa um Anel Élfico, ele
+vira o marcador de modo que ele fique com o “Olho Flamejante” virado para cima e o dá para o jogador da Sombra.
+Depois que o jogador da Sombra usar o marcador, ele será
+retirado do jogo.
+
+Escolha qualquer ação dentre as descritas para os resultados “Alistamento” e “Exército”.
+
+Portanto, cada marcador Anel Élfico/Olho pode ser usado
+uma vez por seu proprietário da seguinte maneira:
+
+ESPECIAL
+
+Quando um jogador está prestes a realizar uma ação
+durante a fase Resolução de Ações, ele pode usar um dos
+Anéis Élficos para mudar o resultado obtido em um de
+seus Dados de Ação não usados para outro resultado de
+Dado de Ação de sua escolha.
+
+Os resultados Especial são diferentes no dado da Sombra
+e no dado dos Povos Livres.:
+
+OLhO DE SAURON
+Todos os dados cujo resultado for o Olho devem ser
+colocados no Quadro de Busca
+
+DESÍGNIO DO OESTE
+—
+
+—
+
+Antes de realizar uma ação, o resultado Desígnio
+do Oeste pode ser mudado para qualquer outro
+resultado do Dado de Ação, de acordo com a vontade do jogador dos Povos Livres, e ser usado para
+produzir o efeito descrito pelo resultado escolhido.
+O resultado Desígnio do Oeste também pode ser
+usado para colocar Gandalf, o Branco, ou Aragorn, Herdeiro de Isildur, em jogo, de acordo
+com as regras existentes em suas cartas de Personagem.
+
+Um jogador que acabou de usar um Anel Élfico para mudar o
+resultado de um dado passa então a realizar uma ação comum,
+escolhendo qualquer resultado do dado de Ação (não necessariamente aquele que ele acabou de mudar com o Anel Élfico).
+O uso de um Anel Élfico está sujeito às seguintes limitações:
+—
+—
+
+—
+
+Um determinado jogador só pode usar um Anel Élfico
+durante o decurso de um turno.
+O jogador dos Povos Livres não pode usar um Anel
+Élfico para mudar o resultado de um Dado de Ação
+para “Desígnio do Oeste”.
+O jogador da Sombra pode usar um Anel Élfico para
+mudar o resultado de um dado para “Olho” (este dado
+é imediatamente colocado no Quadro de Busca). Isto
+não conta como uma ação, portanto, ele pode realizar uma ação normalmente. Entretanto, ele não pode
+fazer o oposto e usar o Anel Élfico para mudar o resultado de um dado de Ação que já é igual a “Olho”.
+
+Marcadores de Aneis élficos
+
+Frente: controlado pelo
+jogador dos Povos Livres
+
+Verso: controlado pelo
+jogador da Sombra
+
+

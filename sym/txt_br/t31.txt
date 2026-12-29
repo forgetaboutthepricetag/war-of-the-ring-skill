@@ -1,0 +1,82 @@
+Capítulo VI: Exércitos e Batalhas • 31
+
+Se o Exército atacante interromper seu ataque, as unidades
+que sobreviveram simplesmente continuam onde estavam no
+início da batalha.
+
+Lutar uma Batalha Campal
+
+Entretanto, se o jogador defensor optar por recuar, seu Exército tem de recuar imediatamente para uma região adjacente
+livre. Se não houver uma região nestas condições, o defensor
+não pode optar por recuar.
+
+Recuar Para Dentro de um Cerco
+
+Exceções Especiais
+—
+Um Exército que defende uma região que contém uma
+Fortaleza aliada pode recuar para dentro da Fortaleza
+no início de qualquer Rodada de Combate, Recuando
+Para Dentro de um Cerco (v. mais adiante).
+—
+Um Exército sitiado não pode recuar.
+—
+Se o Exército em retirada contiver um Personagem
+de nível 0, aquele personagem é deixado para trás
+naquela região.
+
+Fim da Batalha
+
+A batalha termina quando o atacante para de lutar, o defensor bate em retirada ou quando um dos dois Exércitos é
+completamente eliminado.
+Se o Exército defensor é eliminado ou recua, o atacante pode
+imediatamente mover todas as unidades que participaram do
+ataque (ou parte delas) para a região ameada.
+Se uma região ameada por um atacante bem sucedido contém uma Fortaleza inimiga, e esta Fortaleza contém unidades inimigas, a Fortaleza torna-se sitiada (v. o parágrafo
+Atacando Uma Fortaleza, mais adiante).
+
+Fortificações, Cidades,
+Fortalezas e Cercos.
+Muitas batalhas de O Senhor dos Anéis foram disputadas por
+exércitos que procuravam defender ou conquistar uma fortaleza, vau, cidade ou outra coisa parecida. Fortificações,
+Cidades e Fortalezas são, portanto, um elemento central
+na Guerra do Anel, conforme se vê em detalhe nas regras
+a seguir.
+
+Atacando uma Cidade ou
+Fortificação
+
+Durante um ataque contra um inimigo que defende uma
+região que contém uma Cidade ou Fortificação, somente na
+primeira rodada do combate o atacante marca pontos de destruição no caso de resultados iguais a “6” ou mais (em vez
+de “5” ou mais).
+Depois que a primeira Rodada de Combate é resolvida, as
+regras normais passam a valer.
+
+Atacando Uma Fortaleza
+
+Durante um ataque contra um inimigo que defende uma
+região que contém uma Fortaleza, antes de cada rodada da
+batalha, o defensor tem de optar entre Lutar uma batalha
+campal ou Recuar Para Dento de um Cerco.
+
+Uma Batalha Campal é resolvida normalmente como descrito anteriormente.
+Logo que o defensor Recua Para Dentro de um Cerco,
+a região em torno da Fortaleza é deixada livre para o inimigo que pode avançar imediatamente para dentro daquela
+região.
+Se o Exército atacante optar por avançar, a Fortaleza passa a
+ser considerada sitiada e a batalha termina.
+Passa-se a considerar as unidades defensoras dentro da Fortaleza e são colocadas no Reservatório da Fortaleza apropriado
+que pode ser encontrado no tabuleiro (se for necessário por
+questões de espaço).
+Uma Fortaleza cercada pode ter um máximo de cinco unidades de Exército (e qualquer número de Líderes). Todas
+as unidades além da quinta são imediatamente removidas
+no momento em que a Fortaleza se vê sitiada. As unidades
+removidas desta maneira podem voltar ao jogo mais tarde
+como reforços.
+Um cerco termina se o Exército atacante deixa a região, ou
+se, a qualquer momento, o Exército atacante ou o defensor
+é completamente eliminado.
+Durante o cerco, a região em torno da Fortaleza é considerada livre para o jogador que está sitiando enquanto a Fortaleza em si continua sob o controle do jogador sitiado.
+
+

@@ -1,0 +1,117 @@
+22 • Guerra do Anel — Segunda Edição
+
+Exemplo: Para jogar a Carta de Estratégia “Trilhas dos Woses” o jogador dos Povos Livres tem de usar
+o resultado de um Dado de Ação com o símbolo da
+Palantir (o resultado Evento) ou um Dado de Ação
+com o símbolo Estandarte (um resultado Exército).
+
+C A P Í T U L O V:
+
+C artas de
+E vento
+
+A
+
+s Cartas de Evento representam muitos dos episódios
+afortunados (ou desafortunados) em O Senhor dos
+Aneis, bem como objetos especiais, ocorrências
+inesperadas e casos de “O que aconteceria se”.
+Além disso, as Cartas de Evento podem ser usadas alternativamente para produzir um efeito de combate especial a
+ser empregado na batalha. Quando uma Carta de Evento é
+usada com vistas a sua habilidade em combate, nós nos referimos à carta como uma Carta de Combate.
+
+Baralho de Eventos
+
+Cada jogador recebe dois maços de Cartas de Evento:
+seu Baralho de Estratégia (representado graficamente por
+um estandarte) e seu Baralho de Personagem (representado graficamente por uma espada).
+
+Em geral, as Cartas de Evento são descartadas logo que seus
+efeitos são avaliados e aplicados.
+Os efeitos de uma Carta de Evento são explicados no texto
+da carta.
+Muitas vezes, existe algum tipo de exigência a ser satisfeita
+para que os efeitos da carta possam ser postos em prática; se
+alguma exigência não for completamente satisfeita, a carta
+não pode ser jogada.
+Normalmente, uma carta permite que um jogador realize
+uma ação que viola as regras normais; isto é intencional, mas
+as regras que não são explicitamente substituídas pelo texto
+da carta continuam válidas.
+Algumas exceções às regras gerais usam a seguinte terminologia:
+—
+
+As cartas do Baralho de Estratégia normalmente oferecem ao
+jogador opções políticas e militares. As cartas do Baralho de
+Personagem são muitas vezes relacionadas com a Sociedade
+e com as ações de Companheiros e Vassalos sobre o mapa.
+
+COMPRAR CARTAS DE EVENTOS
+
+Durante a primeira fase de cada turno (incluindo o primeiro turno) os dois jogadores têm de comprar uma
+carta de cada um de seus maços.
+Os jogadores também podem comprar cartas dos dois maços
+usando o resultado de um Dado de Ação durante a fase
+Resolução de Ações (v. pág. 21).
+Os jogadores podem ter a qualquer momento um máximo
+de seis cartas em suas mãos e têm de descartar imediatamente as cartas extras assim que o limite é excedido. As cartas são descartadas com a face para baixo.
+Se um baralho terminar durante o decorrer do jogo, as cartas
+descartadas não são reembaralhadas. O jogador não pode
+mais comprar cartas daquele maço (portanto, ele só pode
+comprar uma carta do outro maço durante a fase Recuperar
+os Dados de Ação e Comprar Cartas de Evento).
+
+Jogar Cartas de Evento
+
+As Cartas de Evento podem ser jogadas durante a fase Resolução de Ações de duas maneiras:
+1)
+2)
+
+Usando o resultado Evento de um Dado de Ação (o
+símbolo da Palantir) ou
+Usando o resultado de um Dado de Ação cujo ícone
+é igual ao símbolo existente no canto superior direito
+da carta.
+
+Se o texto de uma carta diz “Coloque sobre a mesa”,
+ela quer dizer que a carta não é descartada depois
+de jogada e seus efeitos duram até uma determinada
+condição ou exigência ser atendida, depois do que a
+carta é descartada. Se descartar a carta exige o uso de
+um Dado de Ação, descartar a carta conta como uma
+ação. Lembre-se que, se a condição exigida para jogar
+determinada carta deixa de ser atendida, a carta é imediatamente descartada.
+Exemplo: “A Tolice de Denethor” é descartada se
+Minas Tirith não estiver mais sendo sitiada.
+
+—
+
+Se o texto da carta instrui a “recrutar” unidades ou
+Líderes, estas unidades ou Líderes são retirados dos
+reforços disponíveis. Veja também o parágrafo Como
+Usar Uma Carta de Evento Para Recrutar Tropas, na
+pág. 27, que explica o funcionamento de Cartas de
+Evento que permitem recrutamentos.
+As ações indicadas por uma Carta de Evento são obrigatórias. No entanto, pode acontecer de os efeitos de uma Carta
+de Evento não poderem ser completamente aplicados. Neste
+caso, a carta pode ser jogada, e seus efeitos são aplicados até
+onde for possível.
+Exemplo: A carta “Cavaleiros de Dol Amroth”
+permite que o jogador dos Povos Livres recrute um
+Líder e uma unidade de Elite (ou Regular) em Dol
+Amroth. Se não houver nenhum Líder disponível nos
+reforços dos Povos Livres, apenas a unidade de Elite
+(ou Regular) é recrutada.
+
+Cartas de Evento Provocando Baixas
+
+Várias cartas descrevem efeitos que podem levar um jogador
+a remover algumas figuras do jogo. Se todas as unidades de
+um Exército são eliminadas devido ao efeito de uma dessas
+cartas, todos os Líderes dos Povos Livres que estão juntos
+com o Exército são imediatamente removidos, enquanto
+Nazgûl, Companheiros ou Vassalos são deixados na região, a
+menos que haja alguma coisa diferente especificada no texto
+da carta.
+
+

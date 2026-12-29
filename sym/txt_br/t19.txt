@@ -1,0 +1,110 @@
+Capítulo IV: O Turno de Jogo • 19
+
+Í cones dos D ados de A ção
+Povos Livres
+
+Desígnio do Oeste
+
+Ação
+Personagem*
+
+Ação
+Exército*
+
+Ação
+Alistamento
+
+Ação
+Evento
+
+Ação
+Alistamento/
+Exército
+
+Ações
+Especiais
+
+Sombra
+
+Olho
+
+Ação
+Personagem*
+
+Ação
+Exército*
+
+Ação
+Alistamento
+
+Ação
+Evento
+
+Ação
+Alistamento/
+Exército
+
+Ações
+Especiais
+
+*Nota: Os Dados de Ação dos Povos Livres têm o ícone Ação Personagem em duas de suas faces.
+Nestes dados, o ícone Ação Exército aparece numa das faces combinado com o ícone Ação Alistamento.
+Do mesmo modo que a Sombra, ele também pode ganhar
+dados adicionais no decorrer do jogo. O jogador dos Povos
+Livres adiciona um dado a sua parada quando Aragorn,
+Herdeiro de Isildur entra em jogo e outro quando Gandalf, o Branco, aparece.
+Tanto o jogador dos Povos Livres quanto o da Sombra perde
+o dado se o personagem correspondente for eliminado.
+Quando um jogador ganha ou perde um Dado de Ação, o
+ganho ou a perda se torna efetivo no turno seguinte: o dado
+é adicionado ou removido da parada durante a fase Recuperar os Dados de Ação e Comprar Cartas de Evento do turno
+seguinte.
+
+Alocação Para Busca e Jogada de
+Ação
+
+Durante a fase Alocação Para Busca, o jogador da Sombra
+coloca no Quadro de Busca o número de Dados de Ação que
+ele deseja dedicar à Busca pelo Anel.
+Se no fim do turno anterior havia um ou mais Dados de
+Ação da Sociedade no Quadro de Busca, ele tem de colocar pelo menos 1 dado no Quadro de Busca.
+O número máximo de dados que ele pode colocar no
+Quadro de Busca é igual ao número de Companheiros
+que há na Sociedade naquele momento (lembre-se que os
+Portadores do Anel não são considerados Companheiros
+e não são levados em conta neste máximo).
+No entanto, o jogador da Sombra sempre pode colocar pelo
+menos um dado no Quadro de Busca, mesmo que todos os
+Companheiros tenham abandonado a Sociedade.
+Os dados colocados no Quadro de Busca não são usados,
+mas o jogador da Sombra rola os dados remanescentes em
+
+sua parada e, todos os dados cujo resultado for um “Olho”
+serão imediatamente colocados no Quadro de Busca.
+O jogador dos Povos Livres simplesmente joga toda sua
+parada de Dados de Ação.
+
+utilização DOS DADOS DE AÇÃO
+
+Começando com os Povos Livres, os jogadores realizam
+ações alternadamente, escolhendo um de seus dados de
+Ação e realizando imediatamente a ação disponibilizada
+pelo resultado do dado.
+Cada dado de Ação contém um conjunto de ícones característicos que correspondem a diferentes ações dentro do jogo.
+Todas as ações serão descritas em detalhe mais adiante nas
+regras e resumidamente no Quadro de Referência de Dados
+de Ação (v. pág. 20, o quadro também existe no Auxílio ao
+Jogador).
+Quando a Ação é completada, o dado correspondente é considerado “usado” e colocado de lado até ser necessário novamente no turno seguinte.
+A única exceção a esta regra é que toda vez que o jogador dos
+Povos Livres usa um Dado de Ação para mover a Sociedade,
+ele coloca o dado no Quadro de Busca em vez de coloca-lo
+de lado (lembre-se que esse dado é devolvido ao jogador dos
+Povos Livres durante a fase Recuperar os Dados de Ação e
+Comprar Cartas de Evento do turno seguinte).
+Se um jogador tem menos Dados de Ação sem usar que seu
+oponente (normalmente, o jogador dos Povos Livres tem
+menos dados de Ação que o jogador da Sombra), ele pode
+passar em vez de realizar uma ação, permitindo que seu oponente realize outra ação.
+
+

@@ -1,0 +1,102 @@
+Capítulo VII: A Política na Terra-Média • 35
+
+recém capturada e coloca um Marcador de Controle nela.
+Em consequência disso, o Norte é ativado e seu Marcador
+Político avança duas casas no Indicador Político, pois um
+Exército do Norte foi atacado e uma Cidade do Norte foi
+capturada pela Sombra.
+
+CARTAS DE EVENTO QUE AfETAM O
+INDICADOR POLÍTICO
+
+Todas as cartas que iniciam um ataque de um Exército disparam
+uma reação política (ativação e/ou avanço no Indicador Político).
+As três Cartas de Evento “Ent” e a Carta de Evento “Mortos do
+Templo da Colina” também disparam uma reação política. Os efeitos dessas cartas são considerados batalhas nas quais o Exército Inimigo não pode reagir. Todas as outras cartas que disparam reações
+políticas têm o efeito político declarado explicitamente no texto.
+
+PERSONAGENS EM GUERRA
+
+Companheiros, Vassalos e Nazgûl podem se mover livremente e se
+envolver em batalhas independente da posição política da Nação a
+que eles pertencem. Em essência, eles já deveriam ser considerados
+“Em Guerra”.
+Exemplo: O Nazgûl pode participar de um ataque mesmo
+que Sauron ainda não esteja “Em Guerra”.
+
+OS MARCADORES POLÍTICOS
+Anões
+
+ENTRAR EM GUERRA
+
+Uma nação que não está “Em Guerra” é considerada não-beligerante.
+As capacidades das tropas de uma Nação não beligerante estão
+sujeitas a vários limites:
+
+Frente: ativo
+
+Verso: passivo
+Gondor
+
+Em detalhe, unidades de Exércitos e Líderes de uma Nação não
+beligerante têm de se submeter às seguintes restrições:
+—
+
+—
+
+Elas podem se mover fora de suas fronteiras Nacionais, mas
+não podem cruzar as fronteiras de outras Nações (inclusive
+as aliadas).
+
+Frente: ativo
+
+Elas não podem atacar Exércitos inimigos (mas podem se
+defender se forem atacadas).
+
+Elas não podem ser recrutadas usando resultados Alistamento de um Dado de Ação.
+Todas as restrições relacionadas acima se aplicam mesmo que as
+unidades de uma Nação não beligerante estejam concentradas com
+unidades de uma Nação “Em Guerra”.
+
+Verso: passivo
+O Norte
+
+—
+
+Frente: ativo
+
+Exceção: Unidades não beligerantes podem cruzar a fronteira
+nacional de outra Nação quando estiverem recuando de uma batalha. Se o fizerem, da próxima vez que se moverem, elas terão de
+se movimentar para fora daquela Nação, a menos que elas entrem
+“Em Guerra” nesse meio tempo.
+Exemplo: As unidades do Norte em Valle recuam de uma
+batalha. Mesmo que o Norte não esteja “Em Guerra”,
+as unidades podem recuar para Erebor (que pertence à
+Nação dos Anões). Elas não poderiam fazer isso numa
+movimentação normal, mas este movimento é possível
+como uma retirada de um combate.
+
+Verso: passivo
+Rohan
+
+Frente: ativo
+
+Verso: passivo
+
+Elfos
+
+Isengard
+
+Sauron
+
+Sulistas & Orientais
+
+Quando o Marcador Político de uma Nação chega à última casa
+do Indicador Político, aquela Nação está ”Em Guerra”.
+Uma Nação “Em Guerra” não está sujeita a nenhuma das restrições que constrangem uma nação não-beligerante. Seus Exércitos podem cruzar livremente todas as fronteiras Nacionais e atacar Exércitos inimigos, e suas tropas podem ser recrutadas usando
+resultados Alistamento do Dado de Ação.
+Como mencionado anteriormente, uma Nação dos Povos Livres
+passiva nunca pode entrar na casa “Em Guerra”, ela tem de ser
+ativada antes.
+
+

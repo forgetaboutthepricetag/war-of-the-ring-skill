@@ -1,0 +1,123 @@
+Capítulo IX: A Busca pelo Anel • 41
+
+Nota: Estes dados foram colocados no Quadro
+de Busca pelo jogador da Sombra durante a
+fase de Alocação Para Busca, mais todos os
+resultados Olho que ele conseguiu durante a
+fase Jogada de Ação.
+
+EFEITOS DA BUSCA QUANdO SE
+REVELA OU se TORNA PÚBLICA A
+SOCIEDADE
+
+Quando o jogador dos Povos Livres torna pública a
+Sociedade, certas habilidades e eventos podem forçá-lo
+a comprar uma Peça de Busca. Quando isto acontece,
+deve-se ignorar qualquer ícone Revelar que houver na
+peça comprada se a Sociedade tiver sido tornada pública
+numa Cidade ou Fortaleza dos Povos Livres.
+
+Depois, o jogador da Sombra faz um Teste de Busca,
+rolando um número de Dados de Combate igual ao Nível da
+Busca. Cada resultado igual a “6” é um sucesso.
+O número máximo de dados que pode ser rolado num Teste
+de Busca é cinco. Um Nível de Busca maior do que cinco
+não adiciona dados ao teste.
+
+Quando a Sociedade é revelada, se o jogador dos Povos
+Livres é forçado a comprar várias peças de Busca por
+causa da presença de uma Fortaleza, eventos e habilidades, o efeito de cada peça é resolvido completamente
+antes de aplicar o efeito da peça seguinte. Primeiro o
+jogador resolve o efeito da peça que fez com que a
+Sociedade fosse revelada. Depois, ele resolve todas as
+peças relacionadas a eventos e habilidades. Por último,
+ele resolve a peça comprada por causa da Fortaleza da
+Sombra.
+
+Modificadores do Teste de Busca
+
+Se a Sociedade se mover mais de uma vez por turno, a Busca
+se torna mais fácil.
+Para cada Dado de Ação que o jogador dos Povos Livres
+colocou no Quadro de Busca (um dado de Ação dos
+Povos Livres é colocado ali para cada movimentação da
+Sociedade, v. o parágrafo Movimentação da Sociedade, na
+pág. 37), o jogador da Sombra adicona +1 ao resultado
+de cada dado do teste de Busca.
+
+Exemplo: Uma Peça de Busca revela a Sociedade
+em Moria e a carta “Balrog de Moria” está em
+jogo. Três Peças de Busca são compradas (uma
+por causa da Busca, outra pelo Balrog e a terceira
+devido à Fortaleza da Sombra). Primeiro o jogador aplica todos os efeitos devidos à primeira Peça
+de Busca (aquela que fez com que a Sociedade fosse
+revelada), depois o efeito da peça comprada por
+causa do Balrog é aplicado e, por fim, o efeito da
+peça comprada devido à Fortaleza é resolvido.
+
+Se o resultado de um dado for “6” ou mais depois desta
+adição, é um sucesso.
+Exemplo: Quando a Sociedade se movimenta pela
+primeira vez durante um turno, o jogador da
+Sombra precisa obter resultados iguais a “6” em
+seus Dados de Busca para conseguir um Sucesso na
+Busca. Se, no entanto, a Sociedade se movimentar
+pela segunda vez (depois do jogador dos Povos Livres
+ter usado um Dado de Ação para a primeira movimentação e colocado o dado no Quadro de Busca), o
+jogador da Sombra precisa apenas de um resultado
+igual a “5” ou “6” para obter um sucesso na Busca.
+Nota: Lembre-se que um resultado igual a “1”
+é sempre uma falha, independente de qualquer
+modificador.
+
+Reavaliação de Busca
+
+A presença de servos ou Fortalezas de Sauron torna a movimentação da Sociedade mais perigosa.
+Se, durante a Busca, os Portadores do Anel estiverem numa
+região que contém uma ou mais das seguintes coisas:
+—
+Uma fortaleza controlada pelo poder da Sombra.
+—
+Uma ou mais unidades de Exército da Sombra.
+—
+Um ou mais Nazgûl.
+o jogador da Sombra poderá, depois do Teste de Busca,
+relançar um dado do Teste de Busca que falhou para cada
+uma das condições acima que for verdadeira.
+Exemplo 1: Três unidades de Exército e cinco
+Nazgûl se encontram na região que contém a figura
+da Sociedade, portanto o jogador da Sombra pode
+relançar dois dados (um por causa da presença de
+unidades de Exército e outro devido à presença dos
+Nazgûl).
+
+Exemplo 2: Encontram-se na região que contém a
+figura da Sociedade, um Nazgûl, quatro unidades
+de Exército e uma Fortaleza da Sombra, portanto o
+jogador da Sombra pode relançar três dados (porque
+todas as condições relacionadas são verdadeiras).
+Estes relançamentos também recebem um bônus igual a +1
+para cada dado dos Povos Livres que houver no Quadro de
+Busca.
+
+DETERMINAÇÃO DO ESTRAGO DA BUSCA
+
+Se o jogador da Sombra conseguir pelo menos um sucesso
+em sua Jogada de Busca (incluindo relançamentos), a Busca
+terá sido bem sucedida e o jogador da Sombra compra uma
+peça da Reserva de Busca.
+—
+—
+
+—
+
+se a peça é numerada, seu valor representa o Estrago
+da Busca provocado na Sociedade.
+se a peça tem um Olho, o Estrago da Busca é igual ao
+número de sucessos conseguidos no Teste de Busca
+(se a peça tiver sido comprada pelo fato de a Sociedade estar entrando ou saindo de uma Fortaleza da
+Sombra, ou devido a uma Carta de Evento, o Olho
+tem valor 0).
+se a peça tiver um ícone Revelar, a Sociedade é revelada depois de resolver os outros efeitos.
+
+

@@ -1,0 +1,39 @@
+Capítulo II: Componentes do Jogo • 9
+
+O TABULEIRO DO JOGO
+O tabuleiro do jogo é uma imagem da parte Oeste da TerraMédia no início da Terceira Era. Além da área de jogo
+propriamente dita, o tabuleiro também traz diversos espaços
+e quadros que servem para ajudar os jogadores a manterem
+um registro de vários elementos e componentes do jogo.
+
+O diagrama do tabuleiro (v. págs. 12 e 13) identifica suas
+várias partes e mostra os espaços onde muitos dos componentes necessários no início do jogo são colocados durante
+a preparação.
+
+NAÇÕES
+
+Anões
+(marrom)
+
+Rohan
+(verde escuro)
+
+Elfos
+(verde claro)
+
+Isengard
+(amarelo)
+
+Gondor
+(azul escuro)
+
+Sauron
+(vermelho)
+
+O Norte
+(azul claro)
+
+Sulistas e Orientais
+(laranja)
+
+

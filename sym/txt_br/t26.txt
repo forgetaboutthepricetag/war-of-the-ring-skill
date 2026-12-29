@@ -1,0 +1,111 @@
+26 • Guerra do Anel — Segunda Edição
+
+EXÉRCITOS E CONCENTRAÇÃO
+
+O RECRUTAMENTO DE TROPAS
+
+COMPOSIÇÃO DE EXÉRCITOS
+
+O RECRUTAMENTO DE LÍDERES
+e de NOVAS UNIDADES
+
+Todas as unidades de Exército, Líderes e Personagens aliados
+dentro de uma região formam um Exército.
+Um Exército pode ser composto de unidades pertencentes a
+diferentes Nações que lutam do mesmo lado.
+Se um Exército em movimento entra numa região ocupada
+por outro exército aliado, os dois Exércitos se juntam formando um único Exército no fim daquela ação.
+Do mesmo modo, um Exército pode ser dividido simplesmente movendo parte de suas unidades para uma região
+adjacente e deixando o resto para trás.
+
+Limite de Concentração
+
+Uma região pode conter no máximo 10 unidades.
+Se, no final de uma ação (por exemplo, depois de mover ou
+unir tropas), houver mais de 10 unidades na mesma região,
+as unidades em excesso têm de ser tiradas de jogo pelo jogador que as controla.
+As unidades removidas desta maneira podem entrar novamente em jogo mais tarde como reforços.
+
+DEPÓSITOS DE EXÉRCITOS
+
+Na margem esquerda do tabuleiro existem três Depósitos
+de Exércitos numerados.
+Se o tamanho e o número de figuras de plástico a serem colocadas numa única região gerarem problemas, o jogador que
+as controla pode mover algumas ou todas as figuras de uma
+região para um Depósito de Exércitos livre, colocando um
+marcador de Exército numerado correspondente na região
+para identificá-la. As figuras podem ser transferidas a qualquer momento do Depósito de Exércitos para o tabuleiro.
+Os jogadores têm de ter cuidado para não exceder este limite
+de concentração quando estiverem fazendo uso de um Depósito de Exércitos. Para todos os objetivos, as figuras que se
+encontram no Depósito são consideradas como estando na
+região que contém o marcador de Exército.
+Exemplo: O jogador dos Povos Livres move um Exército composto de 10 unidades regulares de Gondor
+para Lossarnach e descobre que elas ocupam espaço
+demais. O Depósito de Exércitos número 3 está
+livre, por isso o jogador retira 8 das figuras regulares de Gondor e as coloca no Depósito de Exércitos.
+Depois, ele coloca o marcador de Exército número
+3 em Lossarnach junto com as duas figuras restantes. Toda vez que se tornar necessário, o marcador
+pode ser substituído pelas figuras que se encontram
+no Depósito.
+
+Líderes e unidades de Exército adicionais são colocados
+em jogo durante a fase de Resolução de Ações usando o
+resultado Alistamento do Dado de Ação (um ícone elmo)
+como uma ação, ou jogando uma Carta de Evento que
+recruta novas unidades.
+Para poder trazer reforços para o tabuleiro usando o resultado Alistamento de um Dado de Ação, as novas unidades
+têm de pertencer a uma Nação “Em Guerra” (v. adiante).
+Usando o resultado Alistamento de um Dado de Ação, um
+jogador pode colocar as seguintes figuras em jogo:
+—
+—
+—
+—
+
+duas unidades Regulares, ou
+dois Líderes/Nazgûl, ou
+uma unidade Regular e um Líder/Nazgûl, ou
+uma unidade de Elite.
+
+Todas as unidades e Líderes recrutados são retirados dos
+reforços disponíveis para o jogador e só podem ser colocados
+numa Cidade, Vila ou Fortaleza da Nação à qual a unidade
+pertence.
+Quando dois Líderes ou unidades Regulares, ou uma combinação dos dois são colocados em jogo usando o resultado
+Alistamento de um Dado de Ação, eles podem pertencer a
+Nações diferentes desde que estas duas Nações estejam “Em
+Guerra” (v. pág. 35) e cada figura seja colocada numa Cidade,
+Vila ou Fortaleza da Nação à qual a unidade pertence.
+Os Nazgûl são sempre recrutados nas Fortalezas da Nação
+de Sauron.
+
+RESTRIÇÕES AO RECRUTAMENTO
+—
+
+—
+
+—
+—
+
+Quando estiver alistando duas figuras (unidades e/ou
+líderes usando um resultado Alistamento de um Dado
+de Ação, as duas figuras têm sempre que ser colocadas
+em colônias separadas).
+Você não pode alistar ou recrutar tropas numa colônia capturada pelo inimigo (i.e. no momento ocupado
+por unidades inimigas ou que contém um Marcador de
+Controle do inimigo).
+Você não pode alistar tropas numa Fortaleza sitiada
+(v. págs. 31-32) pelo inimigo, a menos que você esteja
+recrutando com uma Carta de Evento.
+Os reforços são limitados às figuras disponíveis. Portanto, se todas as figuras de um determinado tipo estão
+em jogo, não é possível recrutar mais unidades daquele
+tipo. Unidades da Sombra e Nazgûl retirados como
+baixas são recolocados entre os reforços disponíveis
+(permitindo, desta maneira, um alistamento quase ilimitado). Todos os Personagens (inclusive os Vassalos
+da Sombra), Líderes e unidades dos Povos Livres estão
+permanentemente fora de jogo se forem eliminados;
+eles deveriam ser colocadas numa área específica para
+baixas (como, por exemplo, na caixa do jogo) e não
+podem mais ser escolhidas para recrutamento.
+
+

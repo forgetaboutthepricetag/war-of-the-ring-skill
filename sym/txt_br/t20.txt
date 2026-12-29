@@ -1,0 +1,125 @@
+20 • Guerra do Anel — Segunda Edição
+
+Q uadro de R e f er ê ncia de D ados de A ção
+Esta seção traz um pequeno resumo das ações que cada
+jogador pode realizar usando os Dados de Ação.
+
+personagem
+O resultado Personagem pode ser usado para realizar uma
+das seguintes ações:
+—
+
+—
+
+Movimento de Líder/Ataque com Exércitos.
+Movimente um Exército com um Líder para uma
+região adjacente, que deve estar livre no que se
+refere a movimentação de Exércitos; ou atacar um
+Exército inimigo numa região adjacente usando um
+Exército com um Líder.
+Jogar uma Carta de Evento. Jogar uma Carta de
+Evento de Personagem da sua mão.
+
+exército
+O resultado Exército pode ser usado para realizar uma das
+seguintes ações:
+—
+
+Mover Exércitos. Movimente até dois Exércitos
+de sua(s) região(ões) para região(ões) adjacente(s)
+que têm de estar livres no que se refere a movimentação.
+
+—
+
+Atacar um Exército Inimigo. Atacar um Exército
+inimigo numa região adjacente com um de seus
+exércitos (ou conduzir um cerco ou uma sortida).
+
+—
+
+Jogar uma Carta de Evento. Jogue uma Carta de
+Evento de Exército da sua mão.
+
+alistamento
+
+Só para os Povos Livres
+—
+
+—
+—
+
+—
+
+Progresso da Sociedade. Movimente o Marcador
+de Progresso da Sociedade uma casa para a frente no
+Indicador de Avanço da Sociedade. Resolva a Busca
+Pelo Anel, depois coloque o Dado de Ação usado
+no Quadro de Busca.
+Esconder a Sociedade. Se a Sociedade foi revelada
+anteriormente, ela se torna Escondida novamente.
+Separar Companheiros. Separe um Companheiro
+ou um grupo de Companheiros da Sociedade. As
+figuras dos Companheiros são retiradas do Quadro
+da Sociedade e têm de se mover sobre o mapa, até
+uma distância da Sociedade igual ao número da casa
+no Indicador de Avanço da Sociedade mais o Nível
+do Companheiro de maior Nível.
+Mover Companheiros. Movimente todos os
+Companheiros ou grupos de Companheiros sobre
+o mapa. Cada Companheiro pode se deslocar um
+número de regiões menor ou igual ao Nível do
+Companheiro de Nível mais alto do grupo.
+
+O resultado Alistamento pode ser usado para realizar uma
+das seguintes ações:
+—
+
+Ação Diplomática. Mova o Marcador Político de
+uma Nação aliada uma casa para a frente (no caso de
+uma Nação dos Povos Livres, a casa “Em Guerra”
+só pode ser alcançada se a Nação estiver Ativa).
+
+—
+
+Jogar uma Carta de Evento. Jogue uma Carta de
+Evento de Alistamento da sua mão.
+
+Só para Nações “Em Guerra”
+—
+
+Só para a Sombra
+—
+
+Mover Vassalos. Movimente todos os Nazgûl
+(inclusive o Rei dos Bruxos, se ele estiver em jogo)
+para qualquer lugar no mapa (exceto para uma
+região onde existe uma Fortaleza controlada pelos
+Povos Livres, a menos que um Exército da Sombra
+a esteja sitiando). Movimente a Boca de Sauron (se
+ela estiver em jogo) até três regiões.
+
+Recrutar Reforços. Coloque reforços em jogo:
+—
+1 unidade de Elite em qualquer Colônia
+aliada e livre ou
+—
+
+2 Líderes em duas Colônias aliadas e livres
+diferentes ou
+
+—
+
+3 unidades regulares em duas Colônias aliadas e livres quaisquer ou
+
+—
+
+1 Líder e 1 unidade de Exército Regular em
+duas Colônias aliadas e livres quaisquer.
+
+Só para a Sombra
+—
+
+Colocar um Personagem em jogo de acordo com
+as regras presentes em sua carta de Personagem
+
+
