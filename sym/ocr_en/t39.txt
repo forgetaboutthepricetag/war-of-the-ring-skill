@@ -1,0 +1,107 @@
+Chapter VIII: The Fellowship of the Ring • 39
+
+If the path is traced through more than one Shadow
+Stronghold, one Hunt tile is drawn for each Stronghold
+involved.
+
+SEPARATING COMPANIONS
+FROM THE FELLOWSHIP
+
+This drawing of a Hunt tile is done only if the Fellowship is
+revealed by the Shadow player. Moreover, it is in addition
+to any other effects of a successful Hunt. Hunt tiles are
+explained in more detail on page 40.
+
+While a Companion remains in the Fellowship, he may not
+have any influence on the game except for his “Guide”
+ability (if he is the Guide) and for his influence on the Hunt
+for the Ring (see pages 40-43).
+
+HIDING THE FELLOWSHIP
+
+To participate in battles and in the politics of Middle-earth,
+he must be separated from the Fellowship.
+
+The Free Peoples player can use a Character result on an
+Action die during the Action Resolution phase (or can play
+an appropriate Event card), to hide a Revealed Fellowship,
+turning the Fellowship Progress counter to its Hidden side.
+Note that using a Character Action die to hide the
+Fellowship does not allow it to also move during that
+action (and the used die is not added to the Hunt Box).
+The Free Peoples player must later use another Character
+die to move the Hidden Fellowship once again.
+Remember that it is necessary for the Fellowship to be
+Hidden in order for it to move.
+
+HEALING THE RING-BEARER
+
+The Ring-bearers can receive some relief from the burden
+of the Ring by resting in an appropriate sanctuary.
+Thus, if during the Fellowship phase the Fellowship is
+declared in a region that contains a Free Peoples City
+or Stronghold not under enemy control, one point of
+Corruption is immediately removed (to a minimum of
+zero Corruption). The Free Peoples player adjusts the
+position of the Corruption counter on the Fellowship Track
+accordingly.
+If the Fellowship remains in a City or Stronghold for several
+turns, during the Fellowship phase of each turn it is possible
+to declare them in that region and heal one Corruption
+each time.
+
+ENTERING MORDOR
+
+Mordor is the realm of the Dark Lord. Its mountains are
+almost impossible to climb and its passes are well guarded.
+Therefore, some of the normal Fellowship rules do not
+apply there.
+Sooner or later during most games, the Fellowship should
+eventually reach either the region of Morannon or Minas
+Morgul. It is mandatory that the Fellowship is in either of
+these locations during a Fellowship phase to begin the last
+part of the journey to Mount Doom (see The Fellowship in
+Mordor, page 43).
+
+During the Action Resolution phase, the Free Peoples
+player can separate one Companion (or a group of
+Companions) from the Fellowship by using a Character
+Action die result (unless the Fellowship is on the
+Mordor Track, where this is prohibited, see page 43).
+When a Companion separates from the Fellowship, the
+figure of the separated Companion is moved from the
+Fellowship Box to the region on the map where the Ringbearers are located.
+The Companion may then move a number of regions up
+to the number of the step of the Fellowship Track the
+Fellowship Progress counter is on, plus his Companion
+Level.
+If the Free Peoples player separates a group of
+Companions, he moves their figures together to one region
+that can be reached by the Companion with the highest
+Level in the group.
+The movement of separated Companions follows the same
+rules as that of Character movement, as outlined on page
+24. Note that if the Ring-bearers figure is currently located
+in a region containing a Stronghold under siege that is
+controlled by the Free Peoples, the Companion(s) will
+separate into the Stronghold and may not leave.
+When separating Companions, the Free Peoples player
+removes their Character cards from the Fellowship deck and
+removes the Companion counters from the Fellowship Box
+as well.
+Example: The Fellowship’s last known position is in
+Rivendell, and the Fellowship Progress counter is
+currently on the fifth step of the Fellowship Track.
+The Free Peoples player decides to separate Legolas
+(Level 2) and Meriadoc (Level 1) as a group.
+Legolas and Meriadoc can be moved up to 7 regions
+(5+2) from Rivendell. The player decides to move
+them together to the Woodland Realm.
+If the Guide of the Fellowship is separated from the
+Fellowship, one of the highest Level Companions remaining
+in the Fellowship becomes the new Guide (or Gollum
+becomes the Guide, if all the Companions have left).
+Once a Companion separates from the Fellowship, he
+can never rejoin.
+
+

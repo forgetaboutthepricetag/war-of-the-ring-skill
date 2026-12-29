@@ -2,12 +2,19 @@
 const SCRIPT = document.currentScript || [...document.querySelectorAll('script[src]')].find(x => /\/web\/app\.js/.test(x.src));
 const BASE = SCRIPT.src.replace(/app\.js(\?.*)?$/, '');
 const ROOT = document.getElementById('wotr') || SCRIPT.parentElement;
+const LANG = (ROOT.dataset && ROOT.dataset.lang) || SCRIPT.dataset.lang || 'de';
+const UI = {
+  de: { back: 'Zurück', restart: 'Neu starten', ok: 'Möglich.', no: '⛔ Nicht möglich.', next: 'Weiter', prev: 'Vorherige Antwort ändern', other: 'Andere Aktion desselben Würfels', end: 'Beenden', topic: 'Anderes Thema', loading: 'Lädt …', fail: 'Daten konnten nicht geladen werden.', done: 'Erledigt', setupDone: 'Spielaufbau abgeschlossen · ', players: ' Spieler', setup: 'Spielaufbau · ', step: ' Spieler · Schritt ', of: ' von ', rules: 'Regelfragen', tr: '' },
+  en: { back: 'Back', restart: 'Start over', ok: 'Possible.', no: '⛔ Not possible.', next: 'Continue', prev: 'Change previous answer', other: 'Other action with the same die', end: 'End', topic: 'Other topic', loading: 'Loading …', fail: 'Data could not be loaded.', done: 'Done', setupDone: 'Game setup complete · ', players: ' players', setup: 'Game setup · ', step: ' players · Step ', of: ' of ', rules: 'Rules questions', tr: 'Card text translated from the German edition, not the official English wording.' }
+}[LANG] || null;
+const U = UI || { };
 const COL = { F: '#185FA5', S: '#A32D2D', N: '#888780' };
 const SYMNODES = new Set(['SYMBOL', 'WD_0', 'SYM:Rekrutierung/Armee']);
 const C = {};
-const get = (p, t) => C[p] || (C[p] = fetch(BASE + 'data/' + p).then(r => { if (!r.ok) throw new Error(p + ' ' + r.status); return t ? r.text() : r.json(); }));
+const DATA = BASE + 'data/' + (LANG === 'de' ? '' : LANG + '/');
+const get = (p, t) => C[p] || (C[p] = fetch(DATA + p).then(r => { if (!r.ok) throw new Error(p + ' ' + r.status); return t ? r.text() : r.json(); }));
 const css = document.createElement('style');
-css.textContent = '#wotr{padding-top:40px;font-size:15px;color:var(--text-primary)}#wotr .q{font-size:16px;font-weight:500;margin:0 0 14px}#wotr .who{font-size:12px;color:var(--text-secondary);margin:0 0 4px}#wotr .note{font-size:13px;color:var(--text-secondary);margin:0 0 12px}#wotr button{display:flex;align-items:center;gap:14px;width:100%;min-height:56px;text-align:left;margin:0 0 14px;padding:10px 16px;font-size:15px;border-radius:8px;background:var(--surface-2);color:var(--text-primary);border-width:2px;border-style:solid}#wotr button.nav{min-height:44px;border-width:1px;border-color:var(--border-strong)}#wotr .sym{background:#fff;padding:2px 4px;border-radius:4px;display:flex}#wotr .sym img{height:32px}#wotr .res{font-size:17px;font-weight:500;margin:0 0 10px}#wotr .ax>div,#wotr .card{font-size:14px;line-height:1.6;padding:14px 16px;border:1px solid var(--border);border-radius:8px;background:var(--surface-2);margin:0 0 10px}#wotr .ax h4,#wotr .card h4{margin:0 0 8px;font-size:12px;font-weight:500;color:var(--text-secondary)}#wotr .x{font-size:14px;line-height:1.6;padding:14px 16px;border:1px solid var(--border);border-radius:8px;background:var(--surface-2);margin:0 0 18px}#wotr .x h3{margin:0 0 10px;font-size:16px;font-weight:500}#wotr .x h4{margin:14px 0 6px;font-size:12px;font-weight:500;color:var(--text-secondary)}#wotr .x ul{margin:0 0 8px;padding-left:20px}#wotr .x table{border-collapse:collapse;width:100%;font-size:13px}#wotr .x td,#wotr .x th{border-bottom:1px solid var(--border);padding:4px 6px;text-align:left;vertical-align:top}#wotr .bar{height:6px;background:var(--border);border-radius:3px;margin:0 0 14px}#wotr .bar>i{display:block;height:6px;background:#888780;border-radius:3px}';
+css.textContent = '#wotr{padding-top:40px;font-size:15px;color:var(--text-primary)}#wotr .q{font-size:16px;font-weight:500;margin:0 0 14px}#wotr .who{font-size:12px;color:var(--text-secondary);margin:0 0 4px}#wotr .note{font-size:13px;color:var(--text-secondary);margin:0 0 12px}#wotr button{display:flex;align-items:center;gap:14px;width:100%;min-height:56px;text-align:left;margin:0 0 14px;padding:10px 16px;font-size:15px;border-radius:8px;background:var(--surface-2);color:var(--text-primary);border-width:2px;border-style:solid}#wotr button.nav{min-height:44px;border-width:1px;border-color:var(--border-strong)}#wotr .sym{background:#fff;padding:2px 4px;border-radius:4px;display:flex}#wotr .sym img{height:32px}#wotr .res{font-size:17px;font-weight:500;margin:0 0 10px}#wotr .ax>div,#wotr .card{font-size:14px;line-height:1.6;padding:14px 16px;border:1px solid var(--border);border-radius:8px;background:var(--surface-2);margin:0 0 10px}#wotr .ax h4,#wotr .card h4{margin:0 0 8px;font-size:12px;font-weight:500;color:var(--text-secondary)}#wotr .x{font-size:14px;line-height:1.6;padding:14px 16px;border:1px solid var(--border);border-radius:8px;background:var(--surface-2);margin:0 0 18px}#wotr .x h3{margin:0 0 10px;font-size:16px;font-weight:500}#wotr .x h4{margin:14px 0 6px;font-size:12px;font-weight:500;color:var(--text-secondary)}#wotr .x ul{margin:0 0 8px;padding-left:20px}#wotr .x table{border-collapse:collapse;width:100%;font-size:13px}#wotr .x td,#wotr .x th{border-bottom:1px solid var(--border);padding:4px 6px;text-align:left;vertical-align:top}#wotr .x .q{font-size:12px;color:var(--text-secondary);margin-top:10px}#wotr .x small{color:var(--text-secondary)}#wotr .x th{font-weight:500;color:var(--text-secondary)}#wotr .bar{height:6px;background:var(--border);border-radius:3px;margin:0 0 14px}#wotr .bar>i{display:block;height:6px;background:#888780;border-radius:3px}';
 document.head.appendChild(css);
 let M = null;
 const H = [];
@@ -28,39 +35,39 @@ function render(parts) {
     if (o.img) { const s = el('span', 'sym'), i = el('img'); i.src = BASE + 'img/' + o.img; i.alt = ''; s.append(i); b.append(s); }
     b.append(o.l); b.onclick = o.fn; ROOT.append(b);
   }
-  if (H.length > 1 && !parts.noback) { const b = el('button', 'nav', 'Zurück'); b.onclick = back; ROOT.append(b); }
+  if (H.length > 1 && !parts.noback) { const b = el('button', 'nav', U.back); b.onclick = back; ROOT.append(b); }
 }
-function fail(e) { ROOT.replaceChildren(el('p', 'q', 'Daten konnten nicht geladen werden.'), el('p', 'note', String(e && e.message || e))); const b = el('button', 'nav', 'Neu starten'); b.onclick = restart; ROOT.append(b); }
+function fail(e) { ROOT.replaceChildren(el('p', 'q', U.fail), el('p', 'note', String(e && e.message || e))); const b = el('button', 'nav', U.restart); b.onclick = restart; ROOT.append(b); }
 function html(h, cls) { const d = el('div', cls); d.innerHTML = h; return d; }
 
 function startScreen() {
   render({ q: M.modus.q, opts: M.modus.o.map(l => ({ l, fn: () => {
-    if (l === 'Regelfragen') return sendPrompt('Regelfragen');
-    if (l === 'Spielhilfe') return screen(hilfeList);
+    if (l === M.modus.o[0]) return sendPrompt(U.rules);
+    if (l === M.modus.o[1]) return screen(hilfeList);
     screen(() => spielerScreen(l));
   } })) });
 }
 function spielerScreen(mode) {
   render({ q: M.spieler.q, opts: M.spieler.o.map(l => ({ l, fn: () => {
     const n = l.split(' ')[0];
-    if (mode === 'Spielaufbau') return aufbauStart(n);
+    if (mode === M.modus.o[3]) return aufbauStart(n);
     if (n === '2') return rundeStart(M.runde2);
     screen(() => render({ q: M.startq, opts: M.start[n].map(([sl, key]) => ({ l: sl, fn: () => rundeStart(key) })) }));
   } })) });
 }
 function hilfeList() { render({ q: M.hinweis_spielhilfe, opts: M.hilfe.map(([l, k]) => ({ l, fn: () => screen(() => hilfePage(l, k)) })) }); }
 function hilfePage(l, k) {
-  get('spielhilfe/' + k + '.html', 1).then(h => render({ nodes: [html(h)], opts: [{ l: 'Anderes Thema', nav: 1, fn: back }, { l: 'Neu starten', nav: 1, fn: restart }], noback: 1 })).catch(fail);
+  get('spielhilfe/' + k + '.html', 1).then(h => render({ nodes: [html(h)], opts: [{ l: U.topic, nav: 1, fn: back }, { l: U.restart, nav: 1, fn: restart }], noback: 1 })).catch(fail);
 }
 function aufbauStart(n) {
   const S = M.aufbau[n]; let i = 0;
   const step = () => {
     const bar = el('div', 'bar'), fill = el('i'); fill.style.width = Math.round(100 * i / S.length) + '%'; bar.append(fill);
-    if (i >= S.length) return render({ res: 'Spielaufbau abgeschlossen · ' + n + ' Spieler', nodes: [bar], opts: [{ l: 'Neu starten', nav: 1, fn: restart }], noback: 1 });
-    const opts = [{ l: 'Erledigt', fn: () => { i++; step(); } }];
-    if (i > 0) opts.push({ l: 'Zurück', nav: 1, fn: () => { i--; step(); } });
-    else opts.push({ l: 'Zurück', nav: 1, fn: back });
-    render({ who: 'Spielaufbau · ' + n + ' Spieler · Schritt ' + (i + 1) + ' von ' + S.length, nodes: [bar], q: S[i].t, note: S[i].q, opts, noback: 1 });
+    if (i >= S.length) return render({ res: U.setupDone + n + U.players, nodes: [bar], opts: [{ l: U.restart, nav: 1, fn: restart }], noback: 1 });
+    const opts = [{ l: U.done, fn: () => { i++; step(); } }];
+    if (i > 0) opts.push({ l: U.back, nav: 1, fn: () => { i--; step(); } });
+    else opts.push({ l: U.back, nav: 1, fn: back });
+    render({ who: U.setup + n + U.step + (i + 1) + U.of + S.length, nodes: [bar], q: S[i].t, note: S[i].q, opts, noback: 1 });
   };
   screen(step);
 }
@@ -95,10 +102,11 @@ function ruleScreen(ctx, rid, fr) {
     const r = R[rid] || {}; const nodes = [];
     if (r.why) nodes.push(el('p', 'q', r.why));
     if (ax) nodes.push(html(ax, 'ax'));
-    const opts = [{ l: 'Vorherige Antwort ändern', nav: 1, fn: back }];
-    const s = lastSym(fr); if (s) opts.push({ l: 'Andere Aktion desselben Würfels', nav: 1, fn: () => screen(() => nodeScreen(s[0], s[1], fr)) });
-    opts.push({ l: 'Beenden', nav: 1, fn: exitLauf(fr) });
-    render({ who: fr && fr.wer, res: '⛔ Nicht möglich.', nodes, opts, noback: 1 });
+    if (r.tr && U.tr) nodes.push(el('p', 'note', U.tr));
+    const opts = [{ l: U.prev, nav: 1, fn: back }];
+    const s = lastSym(fr); if (s) opts.push({ l: U.other, nav: 1, fn: () => screen(() => nodeScreen(s[0], s[1], fr)) });
+    opts.push({ l: U.end, nav: 1, fn: exitLauf(fr) });
+    render({ who: fr && fr.wer, res: U.no, nodes, opts, noback: 1 });
   }).catch(fail);
 }
 function endScreen(ctx, eid, fr) {
@@ -108,12 +116,13 @@ function endScreen(ctx, eid, fr) {
       const c = el('div', 'card');
       if (h.src) c.append(el('h4', '', h.src));
       for (const line of String(h.t || '').split('\n')) c.append(el('div', '', line));
+      if (h.tr && U.tr) c.append(el('p', 'note', U.tr));
       nodes.push(c);
       if (h.p && h.a && EX[h.p + '|' + h.a]) nodes.push(html(EX[h.p + '|' + h.a], 'ax'));
     }
-    const opts = fr && fr.rkey ? [{ l: 'Weiter', fn: () => rundeGo(fr.rkey, fr.ret) }] : [{ l: 'Neu starten', nav: 1, fn: restart }];
-    opts.push({ l: 'Zurück', nav: 1, fn: back });
-    render({ who: fr && fr.wer, res: 'Möglich.', nodes, opts, col: side(ctx), noback: 1 });
+    const opts = fr && fr.rkey ? [{ l: U.next, fn: () => rundeGo(fr.rkey, fr.ret) }] : [{ l: U.restart, nav: 1, fn: restart }];
+    opts.push({ l: U.back, nav: 1, fn: back });
+    render({ who: fr && fr.wer, res: U.ok, nodes, opts, col: side(ctx), noback: 1 });
   }).catch(fail);
 }
 function rundeStart(key) { rundeGo(key, 'R1_0'); }
@@ -129,7 +138,7 @@ function rundeScreen(key, id) {
     } })) });
   }).catch(fail);
 }
-ROOT.replaceChildren(el('p', 'note', 'Lädt …'));
+ROOT.replaceChildren(el('p', 'note', U.loading));
 get('manifest.json').then(m => { M = m; screen(startScreen); }).catch(fail);
 window.__wotr = { BASE, H };
 })();

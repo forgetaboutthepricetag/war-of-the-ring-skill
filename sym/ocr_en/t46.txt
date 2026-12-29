@@ -1,0 +1,130 @@
+46 • War of the Ring — Second Edition
+
+Shadow Armies
+—
+
+The Witch-king player controls the Sauron Nation,
+the Witch-king, and the Mouth of Sauron.
+
+EVENTS
+
+—
+
+The Saruman and Sauron Allies player controls the
+Isengard and Southron & Easterling Nations, as well
+as Saruman.
+
+The icon in the lower right corner of the Event portion of a
+card indicates which player may use that card.
+
+—
+
+Any player may hunt the Fellowship.
+
+—
+
+Any player may move the Nazgûl, but only the
+Witch-king player may recruit new Nazgûl.
+
+—
+
+The number of Action dice allocated to the Hunt
+Box before the Action die roll is decided by the
+Leading Player.
+
+Normally, Event cards can only be used by a player if they
+apply to a Nation or Characters they control.
+
+Cards that do not have an icon may be used by any player
+as appropriate.
+Player Icons
+
+Gondor
+Player
+
+MIXED ARMIES
+
+If, after an action, units and Leaders controlled by different
+players are in the same region, they may remain as separate
+Armies or a mixed Army can result.
+If the Armies remain separate, each player keeps the control
+of his own units and Leaders. If the total number of units
+of the two Armies exceeds the stacking limit, the players
+must remove one unit each, starting with the non-Leading
+player, until the limit is respected.
+The troops of the two players may become a mixed Army if
+both players agree to this; they must become a mixed Army
+if the region is attacked.
+The controlling player of a mixed Army is the player who
+controls the highest number of Army units in the region.
+In the case of a tie, the player with the highest number of
+Elite units is the controlling player. If there is still a tie, the
+current Leading Player is the controlling player.
+
+A player may regain control of his units in a mixed Army
+by simply using an action to move these units out of the
+region with the mixed Army.
+
+Witchking
+Player
+
+Saruman and
+Sauron Allies
+Player
+
+SOUTHRON & EASTERLING ELITE UNITS
+
+In a multiplayer game, when Saruman is in play, each
+Southron & Easterling Elite unit, as well as each Isengard
+Elite unit, is considered a Leader as well as an Army unit for
+all movement and combat purposes.
+
+THREE-PLAYER GAME
+The three-player game uses the same rules as the fourplayer game, but there is only one Free Peoples player, who
+plays normally as in a standard two-player game, with the
+following exception:
+—
+
+Only the controlling player may use actions to move or
+attack with the mixed Army, and play Combat cards for
+that Army.
+If the number of units changes, the control of the mixed
+Army may be transferred to the other player. Note,
+however, that the controlling player may not deliberately
+split an Army (during either movement or attack) so that he
+loses the control of the acting Army.
+
+Rohan
+Player
+
+The Free Peoples player cannot use two consecutive
+actions on the same Nation (e.g., he cannot use two
+consecutive actions to recruit and move Gondor
+troops). He can use two consecutive actions on
+mixed Armies but not on the same individual Army
+(e.g., he can move a Gondor Army once and then a
+Gondor/Rohan Army, but cannot act twice with the
+same Gondor/Rohan Army).
+
+VICTORY CONDITIONS
+Each team wins as in the two-player game. To assess
+individual victory within a team:
+—
+
+If the Shadow team wins, count the Victory point
+value of Strongholds and Cities captured by the
+Nations of each Shadow player and subtract the
+Victory points of Strongholds and Cities they lost.
+The player with the highest total wins.
+
+—
+
+If the Free Peoples team wins, the player who lost
+fewer Victory points for Strongholds and Cities
+conquered by the Shadow wins.
+
+A mixed Army is still subject to the political restrictions
+(such as not being able to move across another border) of
+any non-belligerent Nation that is part of a mixed Army.
+
+

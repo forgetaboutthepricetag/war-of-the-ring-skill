@@ -1,0 +1,105 @@
+Chapter VII: The Politics of Middle-Earth • 35
+
+Example: The Shadow player is attacking an Army
+of the North in the City of Dale. After the first round
+of combat, the Free Peoples player decides to retreat
+the only surviving North Regular unit. The Shadow
+Army advances into the now captured City and places
+a Control marker on it. As a result, the North nation
+is activated and its Political counter is moved two
+steps on the Political Track since a North Army was
+attacked and a North City captured by the Shadow.
+
+EVENT CARDS AFFECTING THE POLITICAL TRACK
+All cards that initiate an attack by an Army can trigger a
+political reaction (activation and/or advancement on the
+Political Track). The three “Ents Awake” Event cards and
+the “Dead Men of Dunharrow” Event card can also trigger
+a political reaction. The effects of these cards are considered
+to be battles in which the enemy Army cannot fight back. All
+other cards that trigger a political reaction have the political
+effect explicitly stated in the text.
+
+CHARACTERS AT WAR
+
+Companions, Minions, and Nazgûl can freely move and be
+involved in battles regardless of the political position of the
+Nation they belong to. In essence, they should be considered
+already “At War.”
+Example: The Nazgûl can participate in an attack
+even if Sauron is not yet “At War.”
+
+THE POLITICAL COUNTERS
+Dwarves
+
+Front: active
+
+Back: passive
+Gondor
+
+ENTERING WAR
+
+A Nation that is not “At War” is considered to be non-belligerent.
+A non-belligerent Nation suffers various limits to the
+capabilities of its troops.
+In detail, Army units and Leaders of a non-belligerent Nation
+must adhere to the following restrictions:
+—
+
+They can move outside their National borders but
+can never move across the borders of other Nations
+(including friendly ones).
+
+—
+
+They cannot attack enemy Armies (but can defend if
+attacked).
+
+—
+
+They can never be recruited by using Muster Action die
+results.
+
+Front: active
+The North
+
+Front: active
+
+Example: Two North units in Dale retreat from a
+battle. Even if the North is not “At War,” the units
+may retreat to Erebor (which belongs to the Dwarf
+Nation). They could not do this as a normal move, but
+this move is possible as a retreat from combat.
+When a Nation’s Political counter moves into the last step
+of the Political Track, that Nation is now “At War.”
+A Nation “At War” is free from the constraints binding a
+non-belligerent Nation. Its Armies may freely move across all
+National borders and attack enemy Armies, and its troops can
+be recruited using Muster Action die results.
+As noted before, a passive Free Peoples Nation can never enter
+the “At War” step, but must be activated first.
+
+Back: passive
+Rohan
+
+All the restrictions listed above apply even if figures of a nonbelligerent Nation are stacked with figures of a Nation “At War.”
+Exception: Non-belligerent figures are allowed to cross
+another Nation’s border when retreating from a battle. If they
+do so, the next time they move, they must move out of that
+Nation, unless they became “At War” in the meantime.
+
+Back: passive
+
+Front: active
+
+Back: passive
+
+Elves
+
+Isengard
+
+Sauron
+
+Southrons & Easterlings
+
+

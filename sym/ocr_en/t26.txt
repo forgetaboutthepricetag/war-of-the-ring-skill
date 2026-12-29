@@ -1,0 +1,126 @@
+26 • War of the Ring — Second Edition
+
+ARMIES AND STACKING
+
+RECRUITING TROOPS
+
+ARMY COMPOSITION
+
+RECRUITING NEW UNITS AND LEADERS
+
+All friendly Army units, Leaders and Characters inside a
+single region form an Army.
+An Army can be composed of units belonging to different
+Nations fighting on the same side.
+If a moving Army enters a region occupied by another
+friendly Army, the two Armies are merged into a single
+Army at the end of the action.
+Likewise, an Army can be splitted by simply moving part of
+its units into an adjacent region and leaving the rest behind.
+
+Additional Army units and Leaders are brought into
+the game during the Action Resolution phase by using
+a Muster Action die result (a Helmet icon) as an action,
+or by playing an Event card that recruits new units.
+To bring reinforcements onto the board when using a
+Muster Action die result, the new figures must belong to a
+Nation “At War” (see later).
+Using a single Muster Action die result, a player can bring
+the following figures into play:
+—
+
+two Regular units, or
+
+—
+
+two Leaders/Nazgûl, or
+
+A single region can contain a maximum of 10 Army units.
+
+—
+
+one Regular unit and one Leader/Nazgûl, or
+
+If, at the end of any action (for example, after moving or
+mustering troops), more than 10 units are in the same
+region, the excess units must be removed from the game by
+the controlling player.
+
+—
+
+one Elite unit.
+
+STACKING LIMIT
+
+Units removed in this way can re-enter the game later as
+reinforcements.
+
+ARMY BOXES
+
+Along the left side of the board can be found three
+numbered Army Boxes.
+If the size and number of plastic figures happen to be
+troublesome to physically fit in a single region, the
+controlling player may move some or all his figures from
+a region to a free Army Box, placing the corresponding
+numbered Army counter in the region for identification
+purposes. Figures can be moved back to the board from the
+Army Box at any time.
+Players must be careful not to exceed the stacking limit
+when making use of an Army Box. For all game purposes,
+the figures in the box are considered to be in the region
+containing the Army counter.
+Example: The Free Peoples player moves an Army
+composed of 10 Gondor regular units in Lossarnach,
+and finds out that they take up too much space.
+Army Box number 3 is free, so the player removes
+8 of the Gondor regular figures and places them
+in the Army Box. He then places the Army counter
+number 3 in Lossarnach with the remaining two
+figures. Whenever it becomes necessary, the counter
+may be replaced by the figures in the box.
+
+All newly recruited figures are taken from the player’s
+available reinforcements and can only be placed in a free City,
+Town, or Stronghold of the Nation to which they belong.
+When two regular units or Leaders, or a combination of
+the two, are brought into play using a Muster Action die
+result, they can belong to different Nations, as long as
+both Nations concerned are “At War” (see page 35) and
+each figure is placed in a City, Town, or Stronghold of the
+Nation to which the unit belongs.
+Nazgûl are always recruited in the Strongholds of the
+Sauron Nation.
+
+RECRUITING RESTRICTIONS
+—
+
+When mustering two figures (units and/or Leaders)
+using a Muster Action die result, the two figures
+must always be placed in separate Settlements.
+
+—
+
+You cannot muster or recruit troops in a Settlement
+controlled by the enemy.
+
+—
+
+You cannot muster troops in a Stronghold besieged
+(see pages 31-32) by the enemy.
+
+—
+
+Reinforcements are limited to the available figures.
+Thus, if all figures of a type are in play, no additional
+figures of that type can be recruited. Shadow units
+and Nazgûl removed as casualties are placed back
+among the available reinforcements (thus allowing
+for an almost limitless mustering). All Characters
+(including Shadow Minions), Free Peoples units and
+Free Peoples Leaders, are permanently out of the
+game if eliminated; they should be placed in an area
+designated for casualties (such as back in the box)
+and are no longer eligible for recruitment.
+
+

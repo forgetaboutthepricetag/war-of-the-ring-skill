@@ -1,0 +1,92 @@
+Chapter VI: Armies and Battles • 31
+
+If the defending player chooses to retreat, however, his
+entire Army must immediately retreat to an adjacent free
+region. If no such region is available, the defender cannot
+choose to retreat.
+
+Retreating into a Siege
+
+Special Exceptions:
+An Army defending a region that contains a friendly
+—
+Stronghold may retreat into the Stronghold itself at
+the beginning of any Combat round by Retreating
+into a siege (see later).
+
+If the attacking Army chooses to advance, the Stronghold is
+now considered under siege and the battle is over.
+
+—
+
+A besieged Army cannot retreat.
+
+—
+
+If the retreating Army contains a Character of Level
+0, that Character is left behind in the region.
+
+End of Battle
+
+A battle ends when the attacker ceases to fight, the
+defender retreats, or when one or both Armies are
+completely eliminated.
+If the defending Army is eliminated or retreats, the attacker
+may immediately move all or part of the attacking Army
+into the embattled region.
+If an embattled region invaded by a successful attacker
+contains an enemy Stronghold, and that Stronghold
+contains enemy units, the Stronghold becomes besieged
+(see Attacking a Stronghold, below).
+
+FORTIFICATIONS, CITIES,
+STRONGHOLDS, AND SIEGES
+Many battles in The Lord of the Rings were fought as armies
+sought to either defend or conquer a fortress, ford, city,
+or the like. Fortifications, Cities, and Strongholds are
+therefore a central element in War of the Ring, as detailed
+in the following rules.
+
+ATTACKING A CITY OR FORTIFICATION
+
+During an attack against an enemy defending a region
+containing a City or Fortification, during the first round
+of combat only the attacker hits on a result of ‘6’ or higher
+(instead of ‘5’ or higher).
+After the first Combat round is resolved, normal rules
+apply.
+
+ATTACKING A STRONGHOLD
+
+When attacking an enemy defending a region containing
+a Stronghold, before every combat round, the defender
+must choose to either fight a field battle or retreat into a
+siege.
+
+Fighting a Field Battle
+
+A field battle is resolved normally as described before.
+
+As soon as the defender retreats into a siege, the region
+around the Stronghold is left open to the enemy, who may
+immediately advance into the region.
+
+The defending figures are now considered to be inside
+the Stronghold itself and are placed in the appropriate
+Stronghold Box found on the game board (if needed for
+space considerations).
+A Stronghold under siege can contain a maximum of five
+Army units (and any number of Leaders). Any unit in
+excess of five is removed immediately when a Stronghold
+comes under siege. Units removed in this way can re–enter
+the game later as reinforcements.
+A siege ends if the attacking Army leaves the region, or if
+at any time the attacking or defending Army is completely
+eliminated.
+During the siege, the region surrounding the Stronghold
+is considered free for the besieging player, while the
+Stronghold itself remain controlled by the player under siege.
+When a siege ends, move any surviving defenders from the
+Stronghold Box to its region on the map again.
+
+

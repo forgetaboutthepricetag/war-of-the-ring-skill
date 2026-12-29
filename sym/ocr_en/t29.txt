@@ -1,0 +1,135 @@
+Chapter VI: Armies and Battles • 29
+
+Example: An Army containing three Regular
+units and one Elite unit has a Combat Strength of
+4. Alternately, an Army of six Regular units and
+two Elite units has a Combat Strength of 8, but will
+still only roll the maximum of five dice.
+—
+
+The Leadership of an Army is equal to the number
+of Leaders (or Nazgûl), plus the Leadership
+ratings of all participating Characters (as shown on
+each Character card). Leadership determines the
+maximum number of dice that may be rolled in the
+Leader re-roll, up to a maximum of five dice.
+
+Timing of Combat Cards
+The text of a Combat card should establish with reasonable
+clarity when the effects of a card should be applied during
+the battle.
+In the case of any uncertainty as to timing, the initiative
+number in the bottom left corner of the card indicates
+which card must be applied first: the card with the lower
+number is applied first.
+Example: The Shadow player is the attacker and
+plays “Durin’s Bane,” which allows him to roll
+a special attack before the normal combat begins
+(Initiative: 2). The Free Peoples player has played
+“Scouts,” however, which allows him to retreat his
+Army before normal Combat begins (Initiative: 1).
+Since “Scouts” has a smaller number, it is resolved
+first and the Free Peoples Army retreats before the
+special attack of “Durin’s Bane” is possible. Both
+cards are then discarded.
+
+Often, Combat cards and Character special abilities modify
+the Combat Strength and Leadership rating of an Army
+involved in battle. In either case, the maximum of five dice
+can never be exceeded, regardless of modifiers.
+
+RESOLVING A BATTLE
+
+A battle is resolved in a series of Combat rounds. During
+each round, both players follow the steps below:
+1)
+
+Play a Combat card (optional).
+
+2)
+
+Roll the dice for the Combat roll.
+
+3)
+
+Roll the dice for the Leader re-roll.
+
+4)
+
+Remove casualties.
+
+5)
+
+Choose to Cease the attack or Retreat.
+
+If the two cards have the same initiative, the effects of the
+defender’s card are always applied first.
+Note that if a Combat card has more than one effect (for
+example, the “Mûmakil” card), it has one initiative number
+for each effect with a different timing.
+
+Each step is resolved simultaneously by the players (both
+perform step 1, both perform step 2, etc.).
+
+Requirements of Combat Cards
+—
+Some Combat cards have specific requirements
+(indicated in boldface under the Combat title) that
+must be met for the card to be played. For example,
+some cards can be played only if friendly Elite units
+are involved in the battle.
+
+Play a Combat Card
+
+—
+
+At the beginning of each Combat round, each player
+may play one Event card from his hand as a Combat
+card.
+First, the attacker declares whether he wants to use a
+Combat card and chooses the card.
+Then, the defender declares if he wants to use a Combat
+card and chooses the card. The defender may play a
+Combat card even if the attacker chooses not to.
+Cards are chosen secretly, then revealed simultaneously.
+However, the back of the chosen card is always visible to
+the opponent.
+It is important that each player carefully reads the text on
+his Combat card before choosing it, especially with respect
+to its requirements, modifiers, and application.
+Unless otherwise specified, the effects of a card only apply
+for the current Combat round.
+Combat cards are always discarded as soon as the Combat
+round is over.
+
+Many cards require a player to forfeit Leadership,
+which means that the selected figure (or figures)
+whose Leadership is forfeited does not count as
+a Leader (for the purpose of determining the
+Leadership rating) for that Combat round. You
+may not forfeit the Leadership of a figure, if that
+Leadership has been canceled for any reason.
+
+Attack Rolls of Combat Cards
+Some Combat cards allow an additional attack to be made,
+either before the Combat roll (step 2) or after the removal
+of casualties (step 4). Unless otherwise specified, these
+attacks use the same base hit number as the Combat roll.
+They are carried out in the same manner as the Combat roll
+(see below), with three exceptions:
+—
+
+A Leader re-roll is never applicable.
+
+—
+
+Any modifier to the Combat roll granted by the
+opposing player’s Combat card does not apply.
+
+—
+
+Any casualties are removed immediately, and they
+are not influenced by any effect of the opponent’s
+Combat card.
+
+

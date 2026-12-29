@@ -1,0 +1,115 @@
+Chapter VIII: The Fellowship of the Ring • 37
+
+COMPANION CHARACTER CARDS
+Each Companion and his abilities are described on his
+Character card (see page 25).
+At the beginning of the game, all Companions are in the
+Fellowship and their cards are stacked together to form the
+Fellowship deck (set aside the cards of Gollum, Aragorn –
+Heir to Isildur and Gandalf the White).
+The deck is placed in the Guide of the Fellowship Box on the
+game board. As long as a Companion is in the Fellowship,
+his corresponding card is left in the Fellowship deck.
+When a Companion leaves the Fellowship, his card is
+removed from the deck and placed on the table in front of
+the Free Peoples player.
+Each Character card contains the following information
+about the depicted Companion:
+—
+
+His Level, a number that is used during the Hunt
+for the Ring (see Effects of the Hunt, page 41) and
+when moving the Companion.
+
+—
+
+His Nation icon, indicating which Nations the
+Companion is able to activate.
+
+—
+
+His Special Ability that is only in effect when he is
+the Guide of the Fellowship (see later).
+
+—
+
+His Special Ability that is in effect after he has left
+the Fellowship.
+
+—
+
+His Leadership Rating used in battle.
+
+THE GUIDE OF THE FELLOWSHIP
+One of the Companions in the Fellowship is considered to
+be the Guide of the group during its quest.
+At the beginning of each game of War of the Ring that
+Companion is Gandalf the Grey.
+The Guide must always be the remaining Companion who
+has the highest Level. In case of a tie in Levels, the Free
+Peoples player can choose the Guide between the tying
+Companions.
+Example: During the first turn of the game, the
+Fellowship player may replace Gandalf as guide
+with Strider, since both are Level 3 Companions.
+The Free Peoples player may nominate a new Guide at the
+end of each Fellowship phase, or when, during the course of
+a turn, the composition of the Fellowship changes (due to a
+Character being separated or eliminated from the Fellowship).
+Even when changing guides during the Fellowship phase,
+however, only a Character that has or shares the highest
+Level may be designated as the Guide.
+
+The Character card of the Companion acting as the Guide
+is always kept as the topmost card of the Fellowship deck,
+so that his special abilities are readily accessible.
+When a Companion is acting as the Guide, only his special
+ability that is marked “Guide:” (if present) can be employed.
+Any other special abilities listed on the card are not available,
+as they apply only after that Companion leaves the Fellowship.
+
+Gollum as a Guide
+
+If all Companions have left the Fellowship, the Ringbearers are alone and Gollum becomes the Guide of the
+Fellowship. When this happens, the Gollum Character card
+is placed in the Guide of the Fellowship Box.
+
+THE FELLOWSHIP TRACK
+To keep track of the secret movements of the Ring-bearers,
+players employ the Fellowship Track.
+The Ring-bearers figure is used on the game board to
+mark the last known position of the Fellowship, but only
+the Fellowship Progress counter is advanced on the
+Fellowship Track every time the Fellowship moves.
+The higher the number reached on the Fellowship Track,
+the farther from its last known position the Fellowship is at
+that moment.
+
+MOVING THE FELLOWSHIP
+
+During the Action Resolution phase, the Free Peoples
+player may advance the Fellowship Progress counter by
+using a Character result on an Action die, or by using
+certain Event cards.
+Every time the Fellowship moves, the Fellowship Progress
+counter is advanced one step on the Fellowship Track
+(keeping the Progress counter on the Hidden side).
+After each time the Fellowship Progress counter moves,
+the Shadow player has a chance to Hunt for the moving
+Fellowship (see later). The Dark Lord of Mordor hopes to
+regain his precious Ring by corrupting the Ring-bearers,
+killing the Companions, or, at the very least, locating the
+whereabouts of the Fellowship.
+If the Fellowship moves more than once in a turn, the Hunt
+becomes increasingly dangerous: every time that an Action die
+is used to move the Fellowship, that die is added to the Hunt
+Box after the Hunt has been completed (each added die will
+provide a bonus to the Hunt roll, as explained on page 41).
+Exception: When the Free Peoples player moves the
+Fellowship using an Event card, the Action die used to play
+the card is not added to the Hunt Box.
+Any Action dice that the Free Peoples player places in the
+Hunt Box are returned to him at the beginning of the next
+turn.
+
+

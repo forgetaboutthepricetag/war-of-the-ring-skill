@@ -1,0 +1,305 @@
+Chapter V: The Event Cards • 23
+
+COMBAT CARDS
+
+In addition to their standard Event text, all Event cards
+contain additional text (located at the bottom of the cards)
+representing their use as Combat cards.
+Unlike playing an Event card for its main use, playing it as a
+Combat card does not require taking an action. Combat
+cards are played during a battle, See Resolving a Battle, on
+page 29, for further details.
+
+Just like with Event card effects, Combat card effects
+modify the normal rules of the game, and the text of
+the card always has precedence over the normal rules.
+Event cards used as Combat cards are always discarded
+immediately after use.
+
+THE EVENT CARDS
+Free Peoples Event Card
+
+Event Title
+
+1
+
+1
+
+Card Type
+
+2
+
+Event
+Pre-condition
+(if present)
+
+3
+
+Event Text
+
+4
+
+Shadow Event Card
+
+WIZARD’S
+STAFF
+
+1
+
+2
+
+WORMTONGUE
+
+3 Play on the table if Gandalf the
+
+3 Play on the table if Saruman is
+
+4 You may discard “Wizard’s Staff”
+
+4 When “Wormtongue” is in
+
+Grey is in the Fellowship.
+
+play, Rohan cannot be activated
+except by a Companion’s special
+ability, or by the Fellowship being
+declared in Edoras or Helm’s
+Deep, or by an attack on Edoras
+or Helm’s Deep.
+5 You must discard this card from the
+table as soon as Rohan is activated,
+or if Saruman is eliminated.
+6
+
+Event Discard
+Condition
+(if present)
+
+7
+
+Combat Title
+
+8
+
+Combat
+Pre-condition
+(if present)
+
+9
+
+Combat Text
+
+6
+
+SERVANT OF THE
+SECRET FIRE
+
+7 FOUL STENCH
+
+Play if the total Nazgûl 8
+Leadership is 1 or more.
+If the Nazgûl Leadership equals 9
+or exceeds the total Free Peoples
+Leadership, the Free Peoples
+Leader re-roll is cancelled.
+
+Play if Gandalf is in the battle. 8
+Add 1 to all dice on your Combat 9
+roll.
+
+5
+
+Multiplayer Game
+Information
+(if present)
+
+in play.
+
+to prevent the Shadow player
+from drawing a Hunt tile.
+5 You must discard this card from the
+table immediately if Gandalf the
+Grey leaves the Fellowship.
+
+7
+
+6
+2
+
+10 3
+
+10 Initiative Number
+
+10 3
+11 8/24
+
+11 22/24
+
+Free Peoples Event Card Type
+
+11 Card Number
+
+Shadow Event Card Type
+
+ELVEN CLOAKS
+
+THE LAST
+BATTLE
+
+BOOK OF
+MAZARBUL
+
+SHELOB’S LAIR
+
+RETURN TO
+VALINOR
+
+THREATS AND
+PROMISES
+
+The “Elven Cloaks” special Hunt
+tile is now in play.
+Add the tile to the Hunt Pool
+when the Fellowship is on the
+Mordor Track.
+
+Play on the table if Aragorn is
+with a Free Peoples Army in a
+region outside of a Free Peoples
+Nation.
+While this card is in play, Action
+Dice used to move the Fellowship
+are not added to the Hunt Box.
+You must discard this card from
+the table as soon as the Fellowship is
+declared or revealed.
+
+Move any or all Companions who
+are not in the Fellowship.
+Then, if a Companion is in
+Erebor or Ered Luin, activate
+the Dwarven Nation and move it
+directly to the “At War” step.
+
+The “Shelob’s Lair” special Hunt
+tile is now in play.
+Add the tile to the Hunt Pool
+when the Fellowship is on the
+Mordor Track.
+
+Play if you control at least one
+Elven Stronghold.
+For each region with an Elven
+Stronghold which is not under
+siege, roll a number of dice equal
+to the number of Elven Army
+units in that region (up to a
+maximum of 5) and score one hit
+against that army for each result
+of “6”.
+
+Play on the table.
+When “Threats and Promises” is
+in play, the Free Peoples player
+cannot advance a passive Nation
+on the Political Track using a
+Muster Action Die.
+You must discard this card from
+the table as soon as a Free Peoples
+Nation advances on the Political
+Track either due to an attack
+or due to a Companion’s special
+ability.
+
+Character
+
+Army
+
+Muster
+
+Character
+
+Free Peoples Event Card Back
+
+Army
+
+Shadow Event Card Back
+ADVANTAGEOUS
+POSITION
+
+IT IS A GIFT
+The Shadow player rolls a
+maximum of three dice during his
+Combat roll.
+
+3
+
+3
+1/24
+
+Character
+
+3
+4/24
+
+Strategy
+
+DEVILRY OF
+ORTHANC
+
+Both Armies add 2 to all
+dice on their Combat roll
+and Leader re-roll.
+
+Play if the defending Army
+is in the same region as the
+Fellowship.
+Add 1 to all dice on your Combat
+roll and Leader re-roll.
+
+3
+1/24
+
+DEADLY STRIFE
+
+ONE FOR THE DARK
+LORD
+
+Play if the defending Army is
+inside the borders of a Free
+Peoples Nation.
+Subtract 1 from all dice on the
+Combat Roll of the Shadow
+player (an unmodified ‘6’ is still
+considered a hit for him).
+
+DAYLIGHT
+
+Play if the defending
+Army is in the same region as
+the Fellowship.
+Add 1 to all dice on your Combat
+roll and Leader re-roll.
+
+Muster
+
+Play if an Isengard Army
+unit is in the battle and
+the defending Army is in a
+Stronghold.
+Add 1 to all dice on your Combat
+roll.
+
+3
+1/24
+
+Character
+
+3
+1/24
+
+5/24
+
+Strategy
+
+

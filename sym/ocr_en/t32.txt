@@ -1,0 +1,116 @@
+32 • War of the Ring — Second Edition
+
+CONDUCTING A SIEGE
+
+When a Stronghold is under siege, the troops within can
+only be attacked by an Army in the same region using an
+Action die for battle during the Action Resolution phase.
+Any battle starting against a besieged Army is considered a
+siege battle.
+During a siege battle, the attacker hits only on a result of
+‘6’ or higher, while the defender hits on a result of ‘5’ or
+higher as normal.
+Also, unlike a normal combat, a siege battle only lasts
+for one Combat round, unless the attacker decides to
+voluntarily reduce one of his participating Elite units to
+a Regular unit. If the attacker decides to do so, the siege
+battle lasts for an additional round.
+It is possible to extend a siege battle repeatedly, as long as
+the attacker has available Elite units to reduce at the end of
+a round.
+If a siege battle ends and there are still defending and
+besieging units left, the defenders are still considered under
+siege.
+
+Restrictions
+—
+
+—
+
+A defending Army under siege may never choose to
+retreat to an adjacent region.
+An Army besieging a Stronghold is free to move
+away from the region. If no Army units are left
+behind, the Stronghold is no longer under siege.
+
+RELIEVING A SIEGE
+
+An Army in an adjacent region can attack an enemy Army
+besieging a friendly Stronghold using the normal rules.
+The Army inside the Stronghold does not participate in the
+battle.
+The attacking Army cannot advance into the region
+containing the Stronghold unless the besieging Army is
+destroyed or retreats.
+
+REINFORCING A SIEGE
+
+While a Stronghold is under siege, the besieging player
+can move new troops into the region (because it is a free
+region). This is considered a movement, not an attack.
+
+CAPTURING A SETTLEMENT
+At the start of the game, all Settlements belong to the
+Nation in which their region is located.
+A settlement is considered captured when:
+—
+
+An enemy Army enters a region containing a City, or
+Town, or unoccupied Stronghold, or
+
+—
+
+All the units defending a Stronghold are eliminated
+and the besieging Army still has at least one unit
+remaining in the region.
+
+The capturing player places a Settlement Control marker
+on the region to indicate his control.
+
+SORTIE
+
+A captured City, Town or Stronghold cannot be used for
+mustering troops or advancing the Political Track.
+
+A battle in which the attacker is under siege is called a
+sortie.
+
+Captured Cities and Strongholds award the capturing
+player Victory points for the purpose of determining a
+Military Victory (see page 44). Advance the Victory Point
+marker of the capturing player on the Victory Point Track
+by one step for a captured City, or two steps for a captured
+Stronghold.
+
+An Army inside a Stronghold under siege may attack the
+besieging Army by using an Action die for battle during the
+Action Resolution phase.
+
+In a sortie, the besieged Army fights a field battle for at
+least one round, forfeiting the advantages of defending the
+Stronghold.
+A rearguard (see Splitting an Attacking Army, on page 28)
+may be formed and left behind in the Stronghold.
+Combat is resolved normally (with both Armies scoring hits
+on a ‘5’ or higher) but, if the attacker wants to cease the
+battle, the attacking Army moves back into the Stronghold.
+
+If the original owner of the region is able to recapture it,
+the Settlement Control marker is removed and any Victory
+points earned from the conquest are lost.
+Settlement Control Markers
+
+The besieging defending Army may retreat to a free
+adjacent region as usual.
+If the attacking Army wins the sortie, it cannot advance
+outside of the region.
+
+Free Peoples
+Settlement Control
+Marker
+
+Shadow
+Settlement Control
+Marker
+
+

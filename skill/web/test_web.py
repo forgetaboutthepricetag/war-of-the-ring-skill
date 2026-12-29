@@ -3,7 +3,7 @@ import http.server, random, socketserver, sys, threading, functools
 from playwright.sync_api import sync_playwright
 
 ROOT = "/home/claude/skill"
-PAGE = ('<!doctype html><meta charset="utf-8"><body><div id="wotr"></div>'
+PAGE = ('<!doctype html><meta charset="utf-8"><body><div id="wotr" data-lang="%s"></div>'
         '<script>window.SENT=[];function sendPrompt(t){SENT.push(t)}</script>'
         '<script src="/web/app.js"></script></body>')
 
@@ -11,7 +11,7 @@ class H(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *a): pass
     def do_GET(self):
         if self.path == "/test.html":
-            b = PAGE.encode(); self.send_response(200); self.send_header("Content-Type", "text/html; charset=utf-8")
+            b = (PAGE % LANG).encode(); self.send_response(200); self.send_header("Content-Type", "text/html; charset=utf-8")
             self.send_header("Content-Length", str(len(b))); self.end_headers(); self.wfile.write(b); return
         super().do_GET()
 
@@ -21,7 +21,13 @@ def serve():
     threading.Thread(target=s.serve_forever, daemon=True).start()
     return s
 
+L = {"de": dict(rules="Regelfragen", help="Spielhilfe", other="Anderes Thema", setup="Spielaufbau", pl=" Spieler", done="Erledigt", fin="Spielaufbau abgeschlossen · ", turn="Zug durchspielen", ok="Möglich.", no="Nicht möglich", nav=("Zurück", "Neu starten", "Beenden", "Vorherige Antwort ändern"), conf=[("2 Spieler", None), ("3 Spieler", "Hexenkönig"), ("3 Spieler", "Saruman"), ("4 Spieler", "Gondor und Hexenkönig"), ("4 Spieler", "Rohan und Saruman")]),
+     "en": dict(rules="Rules questions", help="Player aid", other="Other topic", setup="Game setup", pl=" players", done="Done", fin="Game setup complete · ", turn="Play through a turn", ok="Possible.", no="Not possible", nav=("Back", "Start over", "End", "Change previous answer"), conf=[("2 players", None), ("3 players", "Witch-king"), ("3 players", "Saruman"), ("4 players", "Gondor and Witch-king"), ("4 players", "Rohan and Saruman")])}
+LANG = "de"
+import re as _re
+GERMAN = _re.compile(r"[äöüßÄÖÜ„]| der | und | nicht | ist | wird | eine | einen | oder |Spieler|Würfel|Spielbar|Seite ")
 def main(n_rand):
+    X = L[LANG]
     s = serve(); url = f"http://127.0.0.1:{s.server_address[1]}/test.html"
     errs = []; ok = 0
     with sync_playwright() as p:
@@ -36,46 +42,52 @@ def main(n_rand):
             if c: ok += 1
             else: errs.append(m)
         # 1 Regelfragen
-        load(); click("Regelfragen"); check(pg.evaluate("SENT") == ["Regelfragen"], "Regelfragen nicht gesendet")
+        load(); click(X["rules"]); check(pg.evaluate("SENT") == [X["rules"]], "Regelfragen nicht gesendet")
         # 2 Spielhilfe, alle Themen
-        load(); click("Spielhilfe")
+        load(); click(X["help"])
         labels = pg.evaluate("[...document.querySelectorAll('#wotr button:not(.nav)')].map(b=>b.textContent)")
         for l in labels:
             click(l); pg.wait_for_selector("#wotr .x, #wotr table, #wotr h3", timeout=3000)
-            check("Daten konnten nicht" not in q(), "Spielhilfe " + l); click("Anderes Thema")
+            check("Daten konnten nicht" not in q() and "could not be loaded" not in q(), "Spielhilfe " + l)
+            if LANG != "de" and GERMAN.search(q().replace("Nazgûl","")): errs.append("Deutsch in Spielhilfe " + l + ": " + GERMAN.search(q()).group(0))
+            click(X["other"])
         check(len(labels) == 20, f"Spielhilfe-Themen {len(labels)}")
         # 3 Spielaufbau 2/3/4
         for n, steps in (("2", 72), ("3", 73), ("4", 73)):
-            load(); click("Spielaufbau"); click(f"{n} Spieler")
-            for _ in range(steps): click("Erledigt")
-            check(f"Spielaufbau abgeschlossen · {n} Spieler" in q(), f"Aufbau {n}")
+            load(); click(X["setup"]); click(f"{n}{X['pl']}")
+            for _ in range(steps):
+                if LANG != "de" and GERMAN.search(q()): errs.append("Deutsch im Aufbau: " + q()[:120])
+                click(X["done"])
+            check(f"{X['fin']}{n}{X['pl']}" in q(), f"Aufbau {n}")
         # 4 Zug durchspielen: Zufallsklicks je Startkonfiguration
         random.seed(1)
-        confs = [("2 Spieler", None), ("3 Spieler", "Hexenkönig"), ("3 Spieler", "Saruman"), ("4 Spieler", "Gondor und Hexenkönig"), ("4 Spieler", "Rohan und Saruman")]
+        confs = X["conf"]
         stats = dict(ende=0, regel=0, symbol_bilder=0)
         for sp, st in confs:
-            load(); click("Zug durchspielen"); click(sp)
+            load(); click(X["turn"]); click(sp)
             if st: click(st)
             for i in range(n_rand):
                 t = q()
-                if "Daten konnten nicht" in t: errs.append(f"{sp}/{st}: {t[:200]}"); load(); click("Zug durchspielen"); click(sp); st and click(st); continue
+                if "Daten konnten nicht" in t or "could not be loaded" in t: errs.append(f"{sp}/{st}: {t[:200]}"); load(); click(X["turn"]); click(sp); st and click(st); continue
                 if "[object" in t or "undefined" in t: errs.append(f"Anzeigefehler: {t[:120]}")
-                if "Möglich." in t: stats["ende"] += 1
-                if "Nicht möglich" in t: stats["regel"] += 1
+                if X["ok"] in t: stats["ende"] += 1
+                if LANG != "de" and GERMAN.search(t): errs.append("Deutsch: " + GERMAN.search(t).group(0) + " | " + t[:160].replace(chr(10)," / "))
+                if X["no"] in t: stats["regel"] += 1
                 imgs = pg.evaluate("[...document.querySelectorAll('#wotr img')].map(i=>i.complete&&i.naturalWidth>0)")
                 if imgs:
                     stats["symbol_bilder"] += 1
                     if not all(imgs): errs.append(f"Bild nicht geladen: {t[:80]}")
                 bs = pg.evaluate("[...document.querySelectorAll('#wotr button')].map(b=>b.textContent)")
-                pref = [b for b in bs if b not in ("Zurück", "Neu starten", "Beenden", "Vorherige Antwort ändern")]
+                pref = [b for b in bs if b not in X["nav"]]
                 pick = random.choice(pref or bs)
                 pg.locator("#wotr button").nth(bs.index(pick)).click(); pg.wait_for_timeout(15)
             ok += 1
         br.close()
     s.shutdown()
-    print("Web-Test:", ok, "ok |", stats, "| Fehler:", len(errs))
+    print(f"Web-Test {LANG}:", ok, "ok |", stats, "| Fehler:", len(errs))
     for e in errs[:15]: print("  ", e)
     return not errs
 
 if __name__ == "__main__":
+    LANG = sys.argv[2] if len(sys.argv) > 2 else "de"
     sys.exit(0 if main(int(sys.argv[1]) if len(sys.argv) > 1 else 150) else 1)

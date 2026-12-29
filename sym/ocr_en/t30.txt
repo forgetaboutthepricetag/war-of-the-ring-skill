@@ -1,0 +1,116 @@
+30 • War of the Ring — Second Edition
+
+Roll the Dice for the Combat Roll
+
+During this step, each player rolls a number of Combat
+dice equal to the Combat Strength of their respective
+Armies (up to a maximum of five dice).
+Each die rolled scores a hit on a result of ‘5’ or ‘6.’
+The effects of Combat cards, Strongholds, Cities, and
+Fortifications, however, may raise or lower the target
+number required to hit.
+
+Roll the Dice for the Leader Re–roll
+
+After the Combat roll, both players can re–roll a
+number of failed die rolls equal to their Leadership (up
+to a maximum of five dice).
+The result required to score a hit on the Leader re–roll
+remains the same as the result required for the Combat roll
+(unless modified by a specific Combat card effect).
+Example: A player has five Army units and three
+Leaders in a battle. His Combat Strength is thus
+5 and his Leadership is 3. He rolls five dice as a
+Combat roll, getting ‘1,’ ‘3,’ ‘5,’ ‘5,’ ‘6’ (three hits).
+His Leadership is 3, but only two dice failed to hit, so
+he picks them up and rolls those two dice again. This
+time one die hits, for a grand total of four hits.
+
+Modifiers to Rolls
+
+Combat rolls and Leader re–rolls can be modified by cards
+or special abilities. Modifiers to rolls are indicated by “add
+one,” “add two,” and so on. The modifier is added to the
+result of each rolled die, and then the modified result is
+compared to the number needed to hit. Multiple modifiers
+are cumulative, so they must be added together to get the
+total modifier.
+Example: If you add one to the dice in the Combat
+roll, the roll will score a hit on the result of a ‘4,’ ‘5,’
+or ‘6’ rather than only ‘5’ or ‘6.’
+Usually, Combat card effects will instruct a player to modify
+only the Combat roll, or the Leader re–roll, or both.
+Note: A roll of a ‘1’ is always a miss, and a
+roll of a ‘6’ is always a hit, regardless of any
+modifiers.
+
+Remove Casualties
+
+After both players have completed their Combat roll
+and Leader re–roll, they remove their losses.
+The number of hits the opponent scored determines the
+number of casualties that a player’s Army must take. The
+attacker decides first how to remove his units, and casualties
+are determined as follows:
+For each hit scored by the opponent:
+—
+
+remove one Regular unit, or
+
+—
+
+replace one Elite unit with one Regular unit of the
+same Nation.
+
+For every two hits, the player can remove casualties as
+above, twice, or can simply remove one Elite unit.
+Example: A player has taken two hits. He can
+either remove two Regular units, or can replace two
+Elite units with two Regular ones, or can remove
+one Elite unit.
+When replacing one Elite unit with a Regular one, the
+Regular unit can be taken from the previous casualties (if
+any). Otherwise, the player takes the replacement from
+the available reinforcements, if able. Any Elite units thus
+replaced by the Free Peoples player are placed among the
+casualties. If no Regular units are available in either the
+casualties or the reinforcements, the Elite unit cannot be
+replaced and is eliminated without further effect.
+Free Peoples and Shadow Casualties
+As described earlier, casualties taken among the Free Peoples
+units are placed aside and are considered out of the game.
+It is therefore important that casualties not be placed in the
+same area as the available Free Peoples reinforcements.
+The Shadow player, on the other hand, does not have this
+problem, and his units are never out of the game. Shadow
+casualties may therefore be placed back with the available
+reinforcements.
+Elimination of Leaders and Characters
+If all the Army units involved in a battle are eliminated,
+then all Leaders (including Characters) that were part
+of that Army are also immediately removed from play.
+Just like with Army casualties, Free Peoples Leaders are
+permanently out of the game. Nazgûl can still re–enter as
+reinforcements.
+Characters (including all Shadow Minions — Saruman, the
+Mouth of Sauron and the Witch–king) that are eliminated
+are always permanently removed from the game unless their
+Character card specifies otherwise.
+Note that Characters in a region without friendly Army units
+are never drawn into battle, as they can exist in a region that
+contains enemy Army units. Except as a result of certain
+Event card effects, Characters (Minions and Companions)
+are only vulnerable when accompanying a friendly Army in
+battle, and can therefore be deviously difficult to eliminate.
+
+Choose to Cease the Attack, or Retreat
+
+At the end of each Combat round, the attacking player has
+the option to cease the attack.
+If the attacker chooses to continue the battle, however,
+then the defender has the option to retreat. If the defender
+declines to retreat, another Combat round is initiated.
+If the attacking Army ceases its attack, then its surviving units
+simply remain where they were at the start of the battle.
+
+

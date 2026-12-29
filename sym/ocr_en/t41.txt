@@ -1,0 +1,138 @@
+Chapter IX: The Hunt for the Ring • 41
+
+Then, the Shadow player makes a Hunt roll by rolling a
+number of Combat dice equal to the Hunt Level. Each
+result of ‘6’ is a success.
+
+HUNT EFFECTS WHEN DECLARING OR
+REVEALING THE FELLOWSHIP
+
+The maximum number of dice that can be rolled for a
+Hunt roll is five. A Hunt Level in excess of five does not
+add further dice to the roll.
+
+When the Free Peoples player declares the
+Fellowship, certain abilities and events may force
+him to draw a Hunt tile. When this happens, ignore
+any Reveal icon on the drawn tile if the Fellowship
+has been declared in a Free Peoples Stronghold or
+City controlled by the Free Peoples.
+
+Modifiers to the Hunt Roll
+
+If the Fellowship has moved more than once per turn, the
+Hunt becomes easier.
+
+When the Fellowship is revealed, if the Free
+Peoples player is forced to draw multiple Hunt tiles
+because of a Shadow Stronghold presence, events,
+and abilities, each tile effect is resolved completely
+before applying the following tile effect. First the
+player resolves the effect of the tile that caused the
+Fellowship to be revealed. Then he resolves all tiles
+related to events and abilities. Lastly, he resolves the
+tile drawn due to the Shadow Stronghold.
+
+For every Action die that the Free Peoples player has
+placed in the Hunt Box (a Free Peoples Action die is
+placed here after every movement of the Fellowship, see
+Moving the Fellowship, page 37), the Shadow player adds
++1 to each Hunt roll die result.
+If a die result is ‘6’ or higher after this addition, it is a success.
+Example: When the Fellowship moves for the first
+time during a turn, the Shadow player needs to roll
+‘6’ results on his Hunt dice to achieve a successful
+Hunt. If the Fellowship, however, is moving for the
+second time (after the Free Peoples player has used
+an Action die for the first movement and placed it
+in the Hunt Box), the Shadow player needs only to
+roll a ‘5’ or ‘6’ for a successful Hunt.
+
+Example: A Hunt tile reveals the Fellowship in
+Moria, and the “Balrog of Moria” card is in play.
+Three Hunt tiles are drawn (one for the Hunt, one
+for the Balrog, and one for the Shadow Stronghold).
+First the player applies all effects due to the first
+Hunt tile (the one which caused the Fellowship to
+be revealed), then the effect of the tile drawn for the
+Balrog card is resolved, and finally the effect of the
+tile drawn for the Stronghold is resolved.
+
+Note: A roll of ‘1’ is always a failure,
+regardless of any modifier.
+
+Hunt Re-rolls
+
+The presence of Sauron’s servants or Strongholds makes
+movement of the Fellowship more dangerous.
+
+DETERMINING HUNT DAMAGE
+
+If, during the Hunt, the Ring-bearers are in a region that
+contains one or more of the following:
+
+If the Shadow player rolls at least one success on his Hunt
+roll (including re-rolls), the Hunt is successful and the
+Shadow player draws one tile from the Hunt Pool.
+
+—
+
+A Stronghold controlled by the Shadow player
+
+—
+
+—
+
+One or more Shadow Army units
+
+If the tile is numbered, its value represents the Hunt
+damage inflicted to the Fellowship.
+
+—
+
+One or more Nazgûl
+
+—
+
+If the tile shows an Eye, the Hunt damage is equal to
+the number of successes rolled in the Hunt roll (if such
+a tile was drawn because of the Fellowship’s leaving
+or entering a Shadow Stronghold, or due to an Event
+card, the Eye is considered to have a value of 0).
+
+—
+
+If the tile has a Reveal icon on it, the Fellowship is
+revealed after resolving any other effect.
+
+then, the Shadow player can, after the Hunt roll, re-roll one
+failed Hunt roll die for each of these conditions that apply.
+Example 1: Three Army units and two Nazgûl are
+in the region that contains the Fellowship figure, so
+the Shadow player may re-roll two dice (one for the
+presence of Army units, and another for the presence
+of the Nazgûl).
+Example 2: One Nazgûl, four Army units, and a
+Shadow Stronghold are in the region containing the
+Fellowship figure, so the Shadow player may re-roll
+three dice (because all the listed conditions apply).
+Re-rolls also receive the +1 bonus for each Free Peoples die
+in the Hunt Box.
+
+EFFECTS OF THE HUNT
+
+To deal with the effects of a successful Hunt, follow these
+steps in order:
+1)
+
+The Free Peoples player may use one relevant “Play
+on the Table” Event card to cancel or reduce the
+damage of the Hunt.
+
+2)
+
+Then, the Free Peoples player may use the Guide’s
+special ability. If, after these steps, the Hunt damage
+is one or more, the Free Peoples player may decide to
+
+
