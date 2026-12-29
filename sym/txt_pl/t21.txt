@@ -1,0 +1,104 @@
+Rozdział IV: Przebieg tury • 21
+
+Jeśli jednemu graczowi skończą się kości akcji, a jego
+przeciwnik posiada jeszcze jakieś kości akcji, ten
+przeciwnik będzie wykonywał swoje akcje jedna po drugiej.
+
+WYDARZENIE
+Gracz może wykorzystać wynik „Wydarzenia”, aby
+wykonać jedną z następujących akcji:
+—
+
+Dobranie karty Wydarzenia. Gracz dobiera jedną
+kartę Wydarzenia z wybranej przez siebie talii.
+
+—
+
+Zagranie karty Wydarzenia. Gracz zagrywa z ręki
+jedną dowolną kartę Wydarzenia (bez względu na jej
+rodzaj).
+
+MOBILIZACJA/
+ARMIA
+Gracz może wykorzystać ten wynik, aby wykonać jedną
+akcję z tych wymienionych pod wynikami „Armia” i
+„Mobilizacja”.
+
+SPECJALNE
+Kości Cienia i kości Wolnych Ludów posiadają inne wyniki
+specjalne:
+
+OKO SAURONA
+Wszystkie kości z wynikiem „Oka” muszą zostać
+umieszczone na polu poszukiwań.
+
+WOLA ZACHODU
+—
+
+Zanim gracz Wolnych Ludów wykona swoją akcję,
+może zmienić wynik „Woli Zachodu” na dowolny
+inny wynik i wykorzystać akcję wynikającą z tego
+zmienionego wyniku.
+
+—
+
+Gracz może też wykorzystać wynik „Woli
+Zachodu”, aby wprowadzić do gry Gandalfa
+Białego lub Aragorna, Dziedzica Isildura,
+zgodnie z zasadami z ich kart Postaci.
+
+PIERŚCIENIE ELFÓW
+Na początku gry, gracz Wolnych Ludów otrzymuje trzy żetony
+przedstawiające elfie Pierścienie Władzy.
+Dopóki gracz nie zdecyduje się z nich skorzystać, żetony te
+będą znajdowały się na jego polu Pierścieni Elfów, stroną z
+Pierścieniem ku górze.
+Kiedy gracz Wolnych Ludów wykorzystuje jeden z
+Pierścieni Elfów, odwraca go na drugą stronę, na której
+znajduje się „Płonące Oko”, i oddaje go graczowi Cienia.
+Kiedy gracz Cienia wykorzysta żeton, odrzuca go z gry.
+Oznacza to, że każdy żeton Pierścienia Elfów/Oka może
+być przez jego właściciela wykorzystany tylko raz, w
+następujący sposób:
+Kiedy gracz ma wykonać swoją akcję podczas fazy
+Rozpatrywania akcji, może wykorzystać Pierścień
+Elfów, aby zmienić jeden z wyników na swoich
+niewykorzystanych kościach akcji na dowolny inny
+wynik.
+Następnie gracz, który właśnie wykorzystał Pierścień
+Elfów, aby zmienić wynik kości, wybiera jedną z kości i
+wykorzystuje jej wynik (niekoniecznie musi to być kość,
+której wynik został właśnie zmieniony Pierścieniem Elfów).
+Poniżej znajduje się lista ograniczeń w wykorzystaniu
+Pierścienia Elfów:
+—
+
+Podczas jednej tury dany gracz może wykorzystać
+tylko jeden Pierścień Elfów.
+
+—
+
+Gracz Wolnych Ludów nie może wykorzystać
+Pierścienia Elfów, aby zmienić wynik na kości na
+wynik „Woli Zachodu”.
+
+—
+
+Gracz Cienia może wykorzystać Pierścień Elfów, aby
+zmienić wynik na kości na wynik „Oka” (tę kość
+należy natychmiast umieścić na polu poszukiwań).
+Umieszczenia kości na polu poszukiwań nie uważa
+się za wykonanie akcji, dlatego gracz wykonuje
+następnie normalną akcję. Gracz nie może jednak
+wykorzystać Pierścienia Elfów, aby zmienić wynik
+kości, która już wskazuje wynik „Oka”.
+Żetony Pierścieni Elfów
+
+Awers: kontrolowany
+przez gracza Wolnych
+Ludów
+
+Rewers: kontrolowany
+przez gracza Cienia
+
+

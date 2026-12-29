@@ -1,0 +1,141 @@
+Rozdział V: Karty Wydarzeń • 23
+
+KARTY BITWY
+Oprócz zwykłego „tekstu wydarzeń”, wszystkie karty
+Wydarzeń posiadają też dodatkowy tekst (mieszczący się u
+dołu karty) opisujący wykorzystanie danej karty jako karty
+Bitwy.
+W przeciwieństwie do zagrywania głównej części
+karty Wydarzenia, zagranie karty Bitwy nie wymaga
+wykorzystania jednej z akcji gracza. Karty Bitwy
+
+zagrywa się podczas bitew, więcej informacji na ten temat
+można znaleźć w akapicie „Rozstrzyganie bitew” na stronie
+29.
+Karty Bitwy modyfikują normalne zasady gry w podobny
+sposób jak karty Wydarzeń – ich treść ma pierwszeństwo
+przed zasadami zawartymi w tej instrukcji. Karty Wydarzeń
+zagrane jako karty Bitwy odrzuca się natychmiast po ich
+wykorzystaniu.
+
+K A RT Y W Y D A R Z E Ń
+Karta Wydarzeń Wolnych Ludów
+
+Nazwa wydarzenia
+
+1
+
+1
+
+Rodzaj karty
+
+2
+
+Warunki zagrania
+wydarzenia (jeśli
+występują)
+
+3
+
+Treść wydarzenia
+
+4
+
+Karta Wydarzeń Cienia
+
+1
+
+2
+
+3
+
+3
+
+4
+
+4
+
+6
+
+Informacje dotyczące
+gry wieloosobowej
+(jeśli występują)
+
+7
+
+Nazwa karty Bitwy
+
+8
+
+Warunki zagrania
+karty Bitwy (jeśli
+występują)
+
+9
+
+Treść karty Bitwy
+
+2
+
+5
+
+5
+
+6
+
+6
+7
+
+7
+
+8
+8
+
+Warunki odrzucenia
+karty (jeśli
+występują)
+
+9
+
+9
+
+5
+10
+
+10
+11
+
+11
+
+Rodzaje kart Wydarzeń Wolnych Ludów
+
+Postać
+
+Armia
+
+Mobilizacja
+
+Rewers karty Wydarzenia Wolnych Ludów
+
+Postać
+
+Strategia
+
+10 Wartość inicjatywy
+11 Numer karty
+
+Rodzaje kart Wydarzeń Cienia
+
+Postać
+
+Armia
+
+Mobilizacja
+
+Rewers karty Wydarzenia Cienia
+
+Postać
+
+Strategia
+
+

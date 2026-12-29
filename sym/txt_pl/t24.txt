@@ -1,0 +1,134 @@
+24 • Wojna o Pierścień — Druga edycja
+
+ROZDZIAŁ VI:
+
+ARMIE I BITWY
+ieprzeliczone hordy Czarnego Władcy i nieugięci
+obrońcy Zachodu odgrywają w Wojnie o Pierścień
+główną rolę – ich werbunek i wykorzystanie stanowią
+klucz do zwycięstwa. Wcześniej (w akapicie „Przygotowanie
+gry”) opisano początkowy rozkład sił, ale wraz z przebiegiem
+rozgrywki armie obu graczy będą wspomagać posiłki, a same
+zastępy zetrą się w śmiertelnej walce. Poniżej znajdują się
+zasady rządzące tym elementem gry.
+
+N
+
+Poruszanie Towarzyszy
+Kiedy gracz Wolnych Ludów wykorzystuje wynik „Postaci”
+kości akcji, aby poruszyć swoje postacie, każdy Towarzysz na
+mapie może zostać przesunięty o tyle (lub mniej) regionów,
+ile wynosi jego poziom (patrz dalsza część instrukcji).
+Grupa Towarzyszy znajdująca się w tym samym regionie może
+przesunąć się razem do innego regionu – w takim wypadku
+cała grupa może przesunąć się o tyle (lub mniej) regionów, ile
+wynosi najwyższy poziom postaci w danej grupie.
+W danym regionie gracz Wolnych Ludów może stworzyć
+więcej niż jedną grupę – każda z takich grup może się
+następnie poruszyć do innego regionu.
+Ruch Towarzyszy podlega następującym zasadom:
+
+POSTACIE
+
+—
+
+Wrogie armie nie mają żadnego wpływu na ruch
+Towarzyszy. Kiedy poruszają się oni samotnie lub
+wraz z innymi postaciami, mogą przybywać do lub
+opuszczać regiony, w których znajdują się jednostki
+Cienia. Jeśli jednak przesuną się do regionu, w którym
+znajduje się twierdza kontrolowana przez gracza
+Cienia, muszą się tam zatrzymać.
+
+—
+
+Nigdy nie mogą przybyć do ani opuścić regionu, w
+którym znajduje się przyjazna twierdza oblężona przez
+wrogą armię (wyjątek stanowią tu efekty niektórych
+kart Wydarzeń).
+
+—
+
+Nie mogą przekraczać niedostępnego terenu (czarne
+granice).
+
+ZAGRYWANIE POSTACI WOLNYCH LUDÓW
+Postacie Wolnych Ludów wchodzą do gry na jeden z dwóch
+sposobów:
+—
+
+Towarzysze wchodzą do gry, gdy zostają odłączeni
+od Drużyny Pierścienia (patrz akapit „Odłączanie
+Towarzyszy od Drużyny Pierścienia” na stronie 39).
+
+—
+
+Gandalf Biały i Aragorn, Dziedzic Isildura,
+wchodzą do gry na skutek wykorzystania wyniku
+kości „Wola Zachodu”. Szczegółowe zasady znajdują
+się na odpowiednich kartach Postaci.
+
+ZAGRYWANIE POSTACI CIENIA
+Postacie Cienia (Sługi) wchodzą do gry na skutek
+wykorzystania wyniku kości „Mobilizacja”. Takie
+wykorzystanie wyniku „Mobilizacji” nie podlega
+normalnym zasadom rekrutowania wojsk - szczegółowe
+zasady znajdują się na odpowiednich kartach Postaci.
+
+PORUSZANIE POSTACI
+Gracze poruszają postacie po planszy podczas fazy
+Rozpatrywania akcji, wykorzystując wynik „Postaci”
+kości akcji (symbol miecza) albo zagrywając kartę
+Wydarzeń, która pozwala im poruszać dane postacie.
+
+Poruszanie Nazgûli i Sług
+Kiedy gracz Cienia wykorzystuje wynik „Postaci” kości
+akcji, aby poruszyć swoje postacie, każdy Nazgûl (w tym
+Czarnoksiężnik z Angmaru) może w ramach pojedynczego
+ruchu zostać przesunięty do dowolnego regionu na mapie.
+Jednym wynikiem „Postaci” kości akcji gracz może przesunąć
+jednego, kilka lub wszystkich Nazgûli.
+Jedyne ograniczenie, jakiemu podlega ruch Nazgûli, dotyczy
+twierdz kontrolowanych przez gracza Wolnych Ludów. Jeśli
+taka twierdza nie jest oblężona przez armię Cienia, gracz nie
+może przesunąć Nazgûli do jej regionu.
+
+Gracz może wykorzystać wynik „Postaci” kości akcji, aby:
+
+Mając jasność zasad na uwadze, w Wojnie o Pierścień
+Czarnoksiężnika z Angmaru uważa się za Nazgûla (działają
+na niego wszystkie zasady z kart Wydarzeń odnoszące się do
+„Nazgûli”, chyba że tekst wyraźnie zaznacza, że nie dotyczy
+Czarnoksiężnika z Angmaru lub jego statusu „Sługi”).
+
+—
+
+Poruszyć wszystkich Towarzyszy, którzy nie należą
+już do Drużyny Pierścienia (tylko gracz Wolnych
+Ludów).
+
+Rzecznik Saurona i Saruman nie posiadają nieograniczonej
+zdolności ruchu Nazgûli. Te dwie postacie podlegają
+poniższym zasadom:
+
+—
+
+Poruszyć wszystkie Nazgûle i Sługi (tylko gracz
+Cienia).
+
+—
+
+Saruman nigdy nie może opuścić regionu Orthanku.
+
+—
+
+Rzecznik Saurona może się samotnie poruszać o
+maksymalnie trzy regiony. Podobnie jak Towarzysze,
+nie może poruszać się przez niedostępny teren, kiedy
+porusza się samotnie, ignoruje wrogie armie i nie
+
+Uwaga: Jeśli poziom postaci jest równy 0, nie
+może się ona poruszać, nawet jeśli zostanie
+dołączona do armii.
+
+

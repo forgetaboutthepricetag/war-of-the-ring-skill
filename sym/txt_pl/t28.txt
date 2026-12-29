@@ -1,0 +1,104 @@
+28 • Wojna o Pierścień — Druga edycja
+
+WYKORZYSTYWANIE KART WYDARZEŃ DO
+PORUSZANIA ARMII
+Kiedy gracz przesuwa armie za pośrednictwem efektu karty
+Wydarzenia, musi się stosować do wszystkich normalnych
+ograniczeń ruchu. Niektóre karty Wydarzeń pozwalają
+graczom przesuwać jedną lub więcej armii przez więcej
+niż jeden region. Ruch wykonany w wyniku zagrania kart
+Wydarzeń podlega dodatkowym zasadom:
+—
+
+Każda armia, którą gracz zamierza się poruszyć,
+musi zostać wybrana na początku ruchu (gracz
+może ją podzielić przed wykonaniem ruchu).
+Poruszająca się armia nie może po drodze zbierać lub
+pozostawiać figurek.
+
+—
+
+Jeśli armia porusza się przez kontrolowaną przez
+wroga osadę, zdobywa tę osadę.
+
+—
+
+Jeśli armia porusza się przez regiony zawierające
+inne przyjazne armie, ograniczenie wielkości armii
+sprawdza się jedynie, kiedy wszystkie ruchy zostaną
+zakończone.
+
+ROZSTRZYGANIE BITEW
+ATAKOWANIE ARMIĄ
+Dopóki gracz nie wykona obu wynikających z tej
+akcji ruchów, obie te armie powinny być trzymane
+osobno.
+—
+
+Region, do którego gracz przesuwa swoją armię,
+musi być wolny (patrz akapit „Wolne regiony” na
+stronie 10) albo posiadać kontrolowaną przez wroga
+osadę, w której nie ma żadnych wrogich armii. Takie
+regiony uważa się za „wolne dla celów ruchu armii”.
+
+Podczas fazy Rozpatrywania akcji gracze mogą
+atakować wrogie armie, korzystając z własnych
+armii. Mogą to zrobić na jeden z trzech sposobów:
+wykorzystując wynik „Armii” kości akcji,
+wykorzystując wynik „Postaci” kości akcji (jeśli w
+poruszającej się armii znajduje się dowódca lub
+postać) albo zagrywając kartę Wydarzenia, która
+pozwala na przeprowadzenie ataku armią.
+Bitwę mogą rozpocząć tylko armie należące do Narodu
+znajdującego się w „stanie wojny”.
+
+—
+
+Jeśli w regionie znajdują się jakieś wrogie jednostki,
+gracz nie może tam przesunąć swojej armii, ale może
+zaatakować wrogie jednostki (patrz strona 28).
+
+Gracz może wykorzystać wynik „Armii” kości akcji lub
+wynik „Postaci” kości akcji (jeśli w poruszającej się armii
+znajduje się dowódca lub postać), aby:
+
+—
+
+Przesuwając armię do danego regionu, gracz nie
+może przekroczyć ograniczenia wielkości armii
+wynoszącego 10 jednostek.
+
+—
+
+Zaatakować wrogą armię w sąsiednim regionie.
+
+—
+
+Rozpocząć oblężenie lub przeprowadzić wypad
+wojsk oblężonych przeciwko armii znajdującej się
+w tym samym regionie (patrz strona 32).
+
+—
+
+—
+
+Jeśli w skład poruszającej się armii wchodzą jednostki
+z Narodu, który nie znajduje się jeszcze w „stanie
+wojny” (patrz strona 35), nie mogą one wkroczyć do
+regionu, który znajduje się w obrębie granic innego
+Narodu (nawet przyjaznego).
+Gracz nigdy nie może przesunąć armii do
+sąsiedniego regionu, z którym graniczy tylko czarną
+linią (oznaczającą nieprzekraczalny teren). Podobne
+ograniczenie dotyczy postaci (patrz strona 24) i
+Drużyny Pierścienia (patrz strona 28).
+
+Należy zwrócić uwagę, że w przeciwieństwie do ruchu,
+gdzie gracz mógł poruszać się dwoma armiami, wynik
+„Armii” kości akcji może zostać wykorzystany, aby wywołać
+tylko jedną bitwę.
+Gracz wykorzystujący wynik „Postaci” kości akcji, może
+zaatakować tylko armią zawierającą przynajmniej jednego
+dowódcę lub postać.
+
+

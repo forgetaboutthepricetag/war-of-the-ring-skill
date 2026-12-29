@@ -1,0 +1,826 @@
+{
+"8|Anführer können nicht alleine bewegt werden": {
+"p": 8,
+"a": "Dowódcy nigdy nie mogą poruszać się samodzielnie, zawsze muszą być częścią przyjaznej armii."
+},
+"8|wird seine Figur sofort vom Brett genommen": {
+"p": 8,
+"a": "Jeśli w dowolnym momencie gry na planszy znajduje się dowódca pozbawiony armii, należy go natychmiast usunąć."
+},
+"10|Eine Region gilt für einen Spieler als": {
+"p": 10,
+"a": "Region uważa się za wolny dla danego gracza, jeśli nie znajdują się w nim wrogie armie i/lub kontrolowane prze"
+},
+"10|Seen und Meere sind keine Regionen und können nicht betreten oder passiert werden.": {
+"p": 10,
+"a": "Te obszary to morza i jeziora."
+},
+"10|ist eine unpassierbare Grenze, die nicht überschritten werden kann": {
+"p": 10,
+"a": "Gruba czarna granica wskazuje, że dany teren jest nieprzekraczalny (zazwyczaj będzie to łańcuch górski)."
+},
+"18|Dann legt der Schatten-Spieler sofort alle": {
+"p": 18,
+"a": "Następnie gracz Cienia natychmiast zbiera wszystkie kości, na których uzyskał wynik „Oka” i umieszcza je na po"
+},
+"18|Der Schatten-Spieler beginnt das Spiel mit 7 Würfeln": {
+"p": 18,
+"a": "Gracz Cienia rozpoczyna grę z siedmioma kośćmi w swojej puli, ale w późniejszym etapie gry może zyskać kolejne"
+},
+"18|Der Schatten-Spieler kann jetzt Aktionswürfel auf das": {
+"p": 18,
+"a": "Faza 3) Przydzielanie kości do poszukiwań Gracz Cienia może teraz umieścić dowolną liczbę kości akcji na znajd"
+},
+"18|Der Spieler der Freien Völker führt die erste Aktion aus": {
+"p": 18,
+"a": "Rozpoczynając od gracza Wolnych Ludów, gracze wykonują akcje naprzemiennie."
+},
+"18|Er muss mindestens 1 Aktionswürfel": {
+"p": 19,
+"a": "Jeśli pod koniec poprzedniej tury na polu poszukiwań znajdowała się jedna lub więcej kości akcji Wolnych Ludów"
+},
+"18|Hier prüfen die Spieler, ob einer der beiden einen": {
+"p": 18,
+"a": "Faza 6) Sprawdzenie warunków zwycięstwa Każdy z graczy sprawdza, czy nie spełnia warunków zwycięstwa wojskoweg"
+},
+"18|Jeder Spieler legt die Würfel bereit": {
+"p": 18,
+"a": "Faza 1) Odzyskiwanie kości akcji i dobieranie kart Wydarzeń Każdy gracz odzyskuje wykorzystane w poprzedniej t"
+},
+"18|Jeder Spieler wirft seine Aktionswürfel": {
+"p": 18,
+"a": "Faza 4) Rzut akcji Gracze rzucają swoimi kośćmi akcji (oprócz tych, które już znajdują się w puli poszukiwań)."
+},
+"18|auch den Ratgeber der Gemeinschaft austauschen": {
+"p": 18,
+"a": "Podczas tej fazy gracz Wolnych Ludów może też zmienić przewodnika Drużyny Pierścienia."
+},
+"18|taucht nur in Kombination mit dem": {
+"p": 18,
+"a": "Kości akcji Wolnych Ludów posiadają dwie ścianki z wynikiem „Postać”, a wynik „Armia” pojawia się tylko na jed"
+},
+"19|Die Aktionswürfel der Freien Völker haben auf zwei Seiten": {
+"p": 19,
+"a": "Kości akcji Wolnych Ludów posiadają po dwie ścianki z akcją „Postaci”."
+},
+"19|Ein Spieler, der weniger unbenutzte Aktionswürfel hat als": {
+"p": 19,
+"a": "Jeśli gracz posiada mniej niewykorzystanych kości akcji niż jego przeciwnik (zazwyczaj gracz Wolnych Ludów będ"
+},
+"19|Ein Spieler, der weniger unbenutzte Aktionswürfel hat als sein Gegner": {
+"p": 19,
+"a": "Jeśli gracz posiada mniej niewykorzystanych kości akcji niż jego przeciwnik (zazwyczaj gracz Wolnych Ludów będ"
+},
+"19|Er kann höchstens so viele Aktionswürfel der": {
+"p": 19,
+"a": "Gracz może umieścić na polu poszukiwań maksymalnie tyle kości, ilu obecnie znajduje się Towarzyszy w Drużynie "
+},
+"19|Er kann höchstens so viele Aktionswürfel der Jagd": {
+"p": 19,
+"a": "Gracz może umieścić na polu poszukiwań maksymalnie tyle kości, ilu obecnie znajduje się Towarzyszy w Drużynie "
+},
+"19|darf passen anstatt eine Aktion auszuführen": {
+"p": 19,
+"a": "Jeśli gracz posiada mniej niewykorzystanych kości akcji niż jego przeciwnik (zazwyczaj gracz Wolnych Ludów będ"
+},
+"19|legt er den entsprechenden Aktionswürfel für die nächste Runde": {
+"p": 19,
+"a": "Kiedy gracz wykona odpowiednią akcję, odpowiadającą jej kość uważa się za „wykorzystaną” i odkłada na bok – gr"
+},
+"20|Den Gemeinschaftsmarker ein Feld auf der": {
+"p": 20,
+"a": "Gracz przesuwa znacznik postępów Drużyny Pierścienia o jedno pole do przodu na torze Drużyny Pierścienia."
+},
+"20|Saurons Mund (sofern im": {
+"p": 20,
+"a": "Każdego z Towarzyszy (lub każdą grupę Towarzyszy) może przesunąć maksymalnie o tyle regionów, ile wynosi najwy"
+},
+"20|eigenen Siedlung einer freien Region": {
+"p": 20,
+"a": "1 elitarną jednostkę w przyjaznej, wolnej osadzie ALBO"
+},
+"21|Alle Würfel, die nach dem Wurf das Symbol": {
+"p": 21,
+"a": "OKO SAURONA Wszystkie kości z wynikiem „Oka” muszą zostać umieszczone na polu poszukiwań."
+},
+"21|Danach führt er ganz normal eine Aktion aus": {
+"p": 21,
+"a": "Umieszczenia kości na polu poszukiwań nie uważa się za wykonanie akcji, dlatego gracz wykonuje następnie norma"
+},
+"21|Der Schatten-Spieler darf einen Würfel auch auf das": {
+"p": 21,
+"a": "Gracz Cienia może wykorzystać Pierścień Elfów, aby zmienić wynik na kości na wynik „Oka” (tę kość należy natyc"
+},
+"21|Der Spieler der Freien Völker darf einen Würfel nicht auf das Symbol „Wille des Westens“ drehen.": {
+"p": 21,
+"a": "Gracz Wolnych Ludów nie może wykorzystać Pierścienia Elfów, aby zmienić wynik na kości na wynik „Woli Zachodu”"
+},
+"21|Die Marker liegen so lange (mit der „Ring“-Seite nach oben)": {
+"p": 21,
+"a": "Kiedy gracz Wolnych Ludów wykorzystuje jeden z Pierścieni Elfów, odwraca go na drugą stronę, na której znajduj"
+},
+"21|Dies gilt nicht als Aktion": {
+"p": 21,
+"a": "Kiedy gracz ma wykonać swoją akcję podczas fazy Rozpatrywania akcji, może wykorzystać Pierścień Elfów, aby zmi"
+},
+"21|Eine Ereigniskarte von": {
+"p": 21,
+"a": "Dobranie karty Wydarzenia."
+},
+"21|Eine beliebige Aktion ausführen, die unter": {
+"p": 21,
+"a": "MOBILIZACJA/ ARMIA Gracz może wykorzystać ten wynik, aby wykonać jedną akcję z tych wymienionych pod wynikami "
+},
+"21|Er darf jedoch nicht einen Aktionswürfel, der bereits ein „Auge“ zeigt": {
+"p": 21,
+"a": "Gracz nie może jednak wykorzystać Pierścienia Elfów, aby zmienić wynik kości, która już wskazuje wynik „Oka”."
+},
+"21|Man darf auch eine Aktion verfallen lassen": {
+"p": 19,
+"a": "Gracz może też zdecydować się pominąć swoją akcję."
+},
+"21|Pro Runde darf jeder Spieler höchstens einen Elbenring": {
+"p": 21,
+"a": "Podczas jednej tury dany gracz może wykorzystać tylko jeden Pierścień Elfów."
+},
+"21|Pro Runde darf jeder Spieler höchstens einen Elbenring einsetzen.": {
+"p": 21,
+"a": "Podczas jednej tury dany gracz może wykorzystać tylko jeden Pierścień Elfów."
+},
+"21|darf der Gegner seine verbleibenden unbenutzten Aktions": {
+"p": 21,
+"a": "Jeśli jednemu graczowi skończą się kości akcji, a jego przeciwnik posiada jeszcze jakieś kości akcji, ten prze"
+},
+"21|dreht er einen der Marker": {
+"p": 21,
+"a": "Kiedy gracz Wolnych Ludów wykorzystuje jeden z Pierścieni Elfów, odwraca go na drugą stronę, na której znajduj"
+},
+"21|gemäß den Regeln auf": {
+"p": 21,
+"a": "Gracz może też wykorzystać wynik „Woli Zachodu”, aby wprowadzić do gry Gandalfa Białego lub Aragorna, Dziedzic"
+},
+"21|kann er einen Elbenring einsetzen, um einen": {
+"p": 21,
+"a": "Kiedy gracz ma wykonać swoją akcję podczas fazy Rozpatrywania akcji, może wykorzystać Pierścień Elfów, aby zmi"
+},
+"21|können sobald sie eingesetzt werden auf eine": {
+"p": 21,
+"a": "Zanim gracz Wolnych Ludów wykona swoją akcję, może zmienić wynik „Woli Zachodu” na dowolny inny wynik i wykorz"
+},
+"22|Aller Text einer Aktionskarte muss ausgeführt werden": {
+"p": 22,
+"a": "Akcje nakazane przez kartę Wydarzenia są obowiązkowe."
+},
+"22|Der Spieler kann einfach keine weiteren Karten von diesem Stapel ziehen": {
+"p": 22,
+"a": "Od tego momentu gracz nie będzie już mógł dobierać kart z danej talii (i w związku z tym, podczas fazy Odzyski"
+},
+"22|Die meisten Karten erlauben einem Spieler Dinge": {
+"p": 22,
+"a": "Zazwyczaj karty pozwalają graczom wykonywać akcje, które łamią podstawowe zasady gry."
+},
+"22|Wenn die Bedingung nicht vollständig erfüllt ist, kann die Karte nicht gespielt werden.": {
+"p": 22,
+"a": "Jeśli gracz nie spełnia w całości tego warunku, nie może zagrać danej karty."
+},
+"22|muss sofort überzählige Karten abwerfen": {
+"p": 22,
+"a": "W dowolnym momencie gry każdy gracz może mieć na ręce maksymalnie sześć kart."
+},
+"22|müssen beide Spieler je eine Karte von jedem": {
+"p": 22,
+"a": "Podczas pierwszej fazy każdej tury (w tym podczas pierwszej tury) każdy z graczy musi dobrać po jednej karcie "
+},
+"22|werden die abgeworfenen Karten nicht neu gemischt": {
+"p": 22,
+"a": "Jeśli podczas gry któraś z talii zostanie wyczerpana, nie należy tasować stosu kart odrzuconych."
+},
+"22|über ein gewürfeltes Symbol, das mit dem Symbol in": {
+"p": 22,
+"a": "wykorzystując wynik kości akcji odpowiadający symbolem symbolowi w prawym górnym rogu karty."
+},
+"22|über ein gewürfeltes Symbol, das mit dem Symbol in der oberen rechten Kartenecke übereinstimmt": {
+"p": 22,
+"a": "wykorzystując wynik kości akcji odpowiadający symbolem symbolowi w prawym górnym rogu karty."
+},
+"24|Alle Gefährten bewegen, die nicht Teil der Gemeinschaft sind.": {
+"p": 24,
+"a": "Poruszyć wszystkich Towarzyszy, którzy nie należą już do Drużyny Pierścienia (tylko gracz Wolnych Ludów)."
+},
+"24|Die einzige Einschränkung ist, dass Nazg": {
+"p": 24,
+"a": "Jedyne ograniczenie, jakiemu podlega ruch Nazgûli, dotyczy twierdz kontrolowanych przez gracza Wolnych Ludów."
+},
+"24|Die einzige Einschränkung ist, dass Nazgül auf diese Weise nie in eine Region mit Festung bewegt werden dürfen": {
+"p": 24,
+"a": "Jedyne ograniczenie, jakiemu podlega ruch Nazgûli, dotyczy twierdz kontrolowanych przez gracza Wolnych Ludów."
+},
+"24|Ein Charakter mit Stufe 0 kann nicht bewegt werden": {
+"p": 24,
+"a": "Jeśli poziom postaci jest równy 0, nie może się ona poruszać, nawet jeśli zostanie dołączona do armii."
+},
+"24|Ein Charakterwürfel kann wie folgt eingesetzt werden": {
+"p": 24,
+"a": "Gracz może wykorzystać wynik „Postaci” kości akcji, aby:"
+},
+"24|Es müssen nicht alle Nazgûl bewegt werden": {
+"p": 24,
+"a": "Jednym wynikiem „Postaci” kości akcji gracz może przesunąć jednego, kilka lub wszystkich Nazgûli."
+},
+"24|Für diesen Einsatz dieses": {
+"p": 24,
+"a": "Takie wykorzystanie wyniku „Mobilizacji” nie podlega normalnym zasadom rekrutowania wojsk - szczegółowe zasady"
+},
+"24|Saruman kann die Region „Orthanc“ nie verlassen.": {
+"p": 24,
+"a": "Saruman nigdy nie może opuścić regionu Orthanku."
+},
+"24|Saurons Mund kann alleine bis zu 3 Regionen": {
+"p": 24,
+"a": "Rzecznik Saurona może się samotnie poruszać o maksymalnie trzy regiony."
+},
+"24|Sie können eine Region mit eigener Festung, die vom": {
+"p": 24,
+"a": "Nigdy nie mogą przybyć do ani opuścić regionu, w którym znajduje się przyjazna twierdza oblężona przez wrogą a"
+},
+"24|Sie können eine Region mit eigener Festung, die vom Gegner belagert wird, nicht betreten oder verlassen": {
+"p": 24,
+"a": "Nigdy nie mogą przybyć do ani opuścić regionu, w którym znajduje się przyjazna twierdza oblężona przez wrogą a"
+},
+"24|bewegt werden, wie ihre Stufe angibt": {
+"p": 24,
+"a": "Poruszanie Towarzyszy Kiedy gracz Wolnych Ludów wykorzystuje wynik „Postaci” kości akcji, aby poruszyć swoje p"
+},
+"24|kann keine Region mit Festung betreten oder verlassen, die vom Gegner belagert wird": {
+"p": 24,
+"a": "Podobnie jak Towarzysze, nie może poruszać się przez niedostępny teren, kiedy porusza się samotnie, ignoruje w"
+},
+"24|müssen jedoch anhalten": {
+"p": 24,
+"a": "Kiedy poruszają się oni samotnie lub wraz z innymi postaciami, mogą przybywać do lub opuszczać regiony, w któr"
+},
+"24|nicht in Regionen mit Festung, welche die Freien Völker halten": {
+"p": 26,
+"a": "Podobnie jak Nazgûle, żaden Sługa poruszający się bez armii nie może przesunąć się do regionu zawierającego tw"
+},
+"24|um bis zu so viele Regionen": {
+"p": 24,
+"a": "Poruszanie Towarzyszy Kiedy gracz Wolnych Ludów wykorzystuje wynik „Postaci” kości akcji, aby poruszyć swoje p"
+},
+"26|Es können nur so viele Figuren rekrutiert werden, wie im Spiel vorhanden sind.": {
+"p": 27,
+"a": "Posiłki są ograniczone liczbą dostępnych figurek."
+},
+"26|In Festungen, die vom Gegner belagert werden (siehe Seite 31-32), können Figuren nur über Ereigniskarten rekrutiert werden.": {
+"p": 27,
+"a": "Gracz nie może rekrutować jednostek w oblężonej przez wroga twierdzy (patrz strony 31-32), chyba że rekrutuje "
+},
+"26|In Siedlungen, die der Gegner erobert hat": {
+"p": 27,
+"a": "Gracz nie może rekrutować jednostek w osadzie, która została przejęta przez wroga (tj."
+},
+"26|In jeder Region können höchstens 10 Einheiten": {
+"p": 26,
+"a": "ARMIE I OGRANICZENIE WIELKOŚCI SKŁAD ARMII Wszystkie przyjazne jednostki, dowódcy i postacie znajdujący się w "
+},
+"26|Nazgül werden immer in Festungen Saurons rekrutiert.": {
+"p": 26,
+"a": "Nazgûle zawsze rekrutuje się w twierdzach Narodu Saurona."
+},
+"26|mehr als 10 eigene Einheiten in derselben": {
+"p": 26,
+"a": "Jeśli pod koniec dowolnej akcji (na przykład po wykonaniu ruchu lub mobilizacji wojsk) w danym regionie znajdu"
+},
+"26|muss er alle überzähligen vom Spielplan": {
+"p": 26,
+"a": "Jeśli pod koniec dowolnej akcji (na przykład po wykonaniu ruchu lub mobilizacji wojsk) w danym regionie znajdu"
+},
+"26|müssen diese immer in zwei unterschiedliche": {
+"p": 26,
+"a": "Kiedy gracz wprowadza do gry dwie regularne jednostki lub dwóch dowódców albo kombinację obu tych figurek, wyk"
+},
+"26|müssen diese immer in zwei unterschiedliche Siedlungen gestellt werden.": {
+"p": 26,
+"a": "Kiedy gracz wprowadza do gry dwie regularne jednostki lub dwóch dowódców albo kombinację obu tych figurek, wyk"
+},
+"26|nimmt er sie von seinen verfügbaren Verstärkungen": {
+"p": 26,
+"a": "Wszystkie nowo rekrutowane figurki (jednostki i dowódców) gracz pobiera z dostępnych dla siebie posiłków."
+},
+"26|stellt sie in eine Stadt, ein Dorf oder eine Festung der Nation, zu der die Figur gehört.": {
+"p": 26,
+"a": "Wszystkie nowo rekrutowane figurki (jednostki i dowódców) gracz pobiera z dostępnych dla siebie posiłków."
+},
+"26|Über einen Rekrutierungswürfel kann ein Spieler die": {
+"p": 26,
+"a": "REKRUTACJA WOJSK REKRUTACJA NOWYCH JEDNOSTEK I DOWÓDCÓW Podczas fazy Rozpatrywania akcji gracze mogą wprowadza"
+},
+"26|Über einen Rekrutierungswürfel können nur solche Verstärkungen ins Spiel gebracht werden, deren Nation „Im Krieg“ ist.": {
+"p": 26,
+"a": "Jeśli gracz wprowadza do gry posiłki, wykorzystując wynik „Mobilizacji” kości akcji, nowe jednostki muszą nale"
+},
+"27|Eine Armee kann nicht in eine Region bewegt werden, in der gegnerische Einheiten stehen.": {
+"p": 28,
+"a": "Jeśli w regionie znajdują się jakieś wrogie jednostki, gracz nie może tam przesunąć swojej armii, ale może zaa"
+},
+"27|Eine Armee kann nur in eine freie Region": {
+"p": 28,
+"a": "Region, do którego gracz przesuwa swoją armię, musi być wolny (patrz akapit „Wolne regiony” na stronie 10) alb"
+},
+"27|diese Armee muss mindestens einen Anführer oder Charakter beinhalten": {
+"p": 27,
+"a": "Gracz wykorzystujący wynik „Postaci” kości akcji, może przesunąć jedną armię zawierającą przynajmniej jednego "
+},
+"27|kann er zwei verschiedene Armeen bewegen": {
+"p": 27,
+"a": "Gracz wykorzystujący wynik „Armii” kości akcji, może przesunąć dwie różne armie, nie może jednak przesunąć dwa"
+},
+"27|muss mindestens ein Anführer oder Charakter mit bewegt werden": {
+"p": 27,
+"a": "Jeśli gracz wykorzystuje wynik „Postaci” kości akcji, aby wykonać swój ruch, a następnie dzieli armię, przynaj"
+},
+"27|solange keine Figur zweimal mit derselben Aktion bewegt wird": {
+"p": 27,
+"a": "Gracz wykorzystujący wynik „Armii” kości akcji, może przesunąć dwie różne armie, nie może jednak przesunąć dwa"
+},
+"27|weil so die Figuren der ersten Armee zweimal": {
+"p": 27,
+"a": "Gracz nie może więc jedną akcją przesunąć armii do regionu, w którym znajduje się już przyjazna armia (łącząc "
+},
+"28|Eine Belagerung oder einen Ausfall gegen eine gegnerische Armee in derselben Region starten": {
+"p": 28,
+"a": "Rozpocząć oblężenie lub przeprowadzić wypad wojsk oblężonych przeciwko armii znajdującej się w tym samym regio"
+},
+"28|Eine gegnerische Armee in einer angrenzenden Region angreifen.": {
+"p": 28,
+"a": "Zaatakować wrogą armię w sąsiednim regionie."
+},
+"28|Nur Armeen aus Einheiten von Nationen": {
+"p": 28,
+"a": "Bitwę mogą rozpocząć tylko armie należące do Narodu znajdującego się w „stanie wojny”."
+},
+"28|Sowohl die angreifende Armee als auch die Nachhut müssen mindestens eine Einheit beinhalten.": {
+"p": 29,
+"a": "W każdej z nowo powstałych armii musi się znajdować przynajmniej jedna jednostka, zaś dowódcy, Towarzysze i Sł"
+},
+"28|bewegt sie sich": {
+"p": 29,
+"a": "Kiedy gracz rozpocznie bitwę, nie przesuwa jeszcze jednostek, którymi atakuje, do regionu, który jest celem at"
+},
+"28|muss die Armee geteilt werden": {
+"p": 29,
+"a": "Jeśli w atakującej armii znajduje się jedna lub więcej figurek należących do Narodu, który nie znajduje się w "
+},
+"28|muss die Armee, mit der er angreifen will, mindestens einen Anführer oder Charakter beinhalten": {
+"p": 29,
+"a": "Jeśli gracz atakuje, wykorzystując wynik „Postaci” kości akcji, w nowo powstałej atakującej armii musi się zna"
+},
+"29|Am Anfang jeder Kampfrunde kann jeder Spieler eine": {
+"p": 29,
+"a": "Zagranie karty Bitwy Na początku każdej rundy bitwy każdy gracz może zagrać z ręki jedną kartę Wydarzenia jako"
+},
+"29|Eine Kampfkarte spielen (optional)": {
+"p": 29,
+"a": "Zagranie karty Bitwy Na początku każdej rundy bitwy każdy gracz może zagrać z ręki jedną kartę Wydarzenia jako"
+},
+"29|Einige Kampfkarten haben bestimmte Bedingungen": {
+"p": 30,
+"a": "Niektóre karty Bitwy posiadają konkretne warunki (zaznaczone pogrubioną czcionką pod nazwą karty Bitwy), które"
+},
+"29|Falls beide Karten die gleiche Initiativzahl haben": {
+"p": 30,
+"a": "Jeśli obie karty posiadają tę samą wartość inicjatywy, jako pierwszą zawsze rozpatruje się kartę obrońcy."
+},
+"30|Für je zwei Treffer kann ein Spieler auch einfach eine": {
+"p": 31,
+"a": "Za każde dwa trafienia gracz może więc usunąć dwie figurki regularnych jednostek lub po prostu jedną jednostkę"
+},
+"30|Jede gewürfelte 5 oder 6 ist ein Treffer": {
+"p": 30,
+"a": "Każdą kość, na której gracz uzyska wynik „5” lub „6”, uważa się za trafienie."
+},
+"30|muss (auch bei nur": {
+"p": 31,
+"a": "Jeśli gracz nie może jej zastąpić regularną jednostką ze stosu strat lub z posiłków (bo takowych nie posiada),"
+},
+"30|werden alle Anführer (auch Charaktere)": {
+"p": 31,
+"a": "Eliminacja dowódców i postaci Jeśli wszystkie jednostki wchodzące w skład armii zostały wyeliminowane podczas "
+},
+"31|Ein Kampf endet, wenn der Angreifer den Kampf abbricht": {
+"p": 32,
+"a": "Koniec bitwy Bitwa kończy się, kiedy atakujący przerwie atak, obrońca przeprowadzi odwrót albo gdy jedna lub o"
+},
+"31|Eine Feldschlacht wird wie ein normaler Kampf ausgetragen": {
+"p": 32,
+"a": "Wydanie bitwy w polu Gracze rozgrywają bitwę w polu zgodnie z normalnymi zasadami."
+},
+"31|Feldschlacht oder für den Rückzug in die Festung": {
+"p": 32,
+"a": "ATAKOWANIE TWIERDZY Kiedy gracz atakuje wroga broniącego się w regionie, w którym znajduje się twierdza, obroń"
+},
+"31|Wenn der Angreifer in die Region vorrückt": {
+"p": 32,
+"a": "Jeśli atakująca armia wkroczy do takiego regionu, twierdzę uważa się za oblężoną, a bitwa się kończy."
+},
+"31|Zieht sich der Verteidiger zurück, muss er seine Armee": {
+"p": 32,
+"a": "Jeśli obrońca zdecyduje się przeprowadzić odwrót, jego armia musi się natychmiast wycofać na sąsiedni wolny re"
+},
+"31|bleiben seine": {
+"p": 32,
+"a": "Jeśli atakująca armia przerwie atak, jednostki, które przetrwały, pozostają tam, gdzie znajdowały się w momenc"
+},
+"31|bleibt dieser Charakter in der": {
+"p": 32,
+"a": "Jeśli w skład przeprowadzającej odwrót armii wchodzi postać o poziomie 0, postać ta pozostaje na tym regionie."
+},
+"31|darf der Angreifer sofort beliebig viele der": {
+"p": 32,
+"a": "Jeśli broniąca się armia zostanie wyeliminowana lub przeprowadzi odwrót, atakujący może natychmiast przesunąć "
+},
+"31|muss er seine Armee in eine angrenzende freie Region bewegen": {
+"p": 32,
+"a": "Jeśli obrońca zdecyduje się przeprowadzić odwrót, jego armia musi się natychmiast wycofać na sąsiedni wolny re"
+},
+"31|trifft der Angreifer in der ersten Kampfrunde": {
+"p": 32,
+"a": "ATAKOWANIE MIAST I FORTYFIKACJI Kiedy gracz atakuje wroga broniącego się w regionie, w którym znajduje się mia"
+},
+"31|werden überzählige": {
+"p": 32,
+"a": "Kiedy rozpoczyna się oblężenie, gracz musi usunąć wszystkie nadmiarowe jednostki (powyżej 5)."
+},
+"32|Die Armee in der Festung nimmt an diesem Kampf nicht": {
+"p": 33,
+"a": "Armia wewnątrz twierdzy nie bierze udziału w tej bitwie."
+},
+"32|Ein Ausfall ist eine Feldschlacht": {
+"p": 33,
+"a": "Podczas wypadu wojsk oblężonych, oblężona armia wydaje przeciwnikowi bitwę w polu przez przynajmniej jedną run"
+},
+"32|Eine Armee in einer belagerten Festung kann nur von einer Armee in derselben Region angegriffen werden.": {
+"p": 32,
+"a": "PRZEPROWADZANIE OBLĘŻENIA Kiedy twierdza zostanie oblężona, znajdująca się wewnątrz jej murów armia może zosta"
+},
+"32|Eine Siedlung gilt als erobert": {
+"p": 33,
+"a": "Osadę uważa się za zdobytą, gdy:"
+},
+"32|Eine Siedlung gilt als erobert, wenn": {
+"p": 33,
+"a": "Osadę uważa się za zdobytą, gdy:"
+},
+"32|Eine belagerte Armee kann in Phase 5": {
+"p": 33,
+"a": "WYPAD WOJSK OBLĘŻONYCH Armia znajdująca się w oblężonej twierdzy może przeprowadzić wypad na oblegającą armię."
+},
+"32|Eine belagerte Armee kann in Phase 5 (Aktionen ausführen) über einen Aktionswürfel die belagernde Armee angreifen.": {
+"p": 33,
+"a": "WYPAD WOJSK OBLĘŻONYCH Armia znajdująca się w oblężonej twierdzy może przeprowadzić wypad na oblegającą armię."
+},
+"32|Für einen Ausfall gelten die normalen Kampfregeln": {
+"p": 33,
+"a": "Bitwa zostaje rozegrana zgodnie z normalnymi zasadami (obie armie uzyskują trafienia na wyniku „5” lub wyższym"
+},
+"32|In einer Belagerungsschlacht trifft der Angreifer nur": {
+"p": 32,
+"a": "Podczas ataku na mury atakujący gracz musi wyrzucić „6” lub więcej (zamiast „5” lub więcej), aby uzyskać trafi"
+},
+"32|Spieler weitere Truppen in die Region bewegen": {
+"p": 33,
+"a": "WZMOCNIENIE OBLĘŻENIA Kiedy twierdza jest oblężona, oblegający gracz może przesuwać do jej regionu nowe wojska"
+},
+"32|Wenn der Angreifer den Ausfall gewinnt": {
+"p": 33,
+"a": "Jeśli atakująca armia wygra wypad wojsk oblężonych, nie może opuścić regionu, w którym znajduje się twierdza."
+},
+"32|dessen Gegner eine Siedlung zurückerobert": {
+"p": 33,
+"a": "Jeśli pierwotny właściciel regionu zdoła go odzyskać, znacznik kontroli należy usunąć, a zdobyte za tę osadę p"
+},
+"32|die Armee, die eine Festung verteidigt, vollständig": {
+"p": 33,
+"a": "wszystkie jednostki broniące się w twierdzy zostaną wyeliminowane, a w oblegającej twierdzę armii wciąż znajdu"
+},
+"32|gilt die verteidigende Armee": {
+"p": 33,
+"a": "Jeśli atak na mury się zakończy, a w armiach atakującego i obrońcy wciąż pozostały jakieś jednostki, broniącą "
+},
+"32|kehrt seine Armee in die Festung": {
+"p": 33,
+"a": "Bitwa zostaje rozegrana zgodnie z normalnymi zasadami (obie armie uzyskują trafienia na wyniku „5” lub wyższym"
+},
+"32|legt einen seiner Eroberungsmarker": {
+"p": 33,
+"a": "Gracz, który zdobywa osadę, umieszcza w jej regionie swój znacznik kontroli."
+},
+"32|rückt er seinen Marker auf der Siegpunktleiste ein Feld vor": {
+"p": 33,
+"a": "Kiedy gracz zdobędzie miasto, przesuwa swój znacznik na torze punktów zwycięstwa o jedno pole do przodu, a kie"
+},
+"34|Eine Armee mit Einheiten dieser Nation wird angegriffen": {
+"p": 34,
+"a": "— Armia, w skład której wchodzą jednostki tego Narodu, zostanie zaatakowana."
+},
+"34|Eine Nation wird in jedem der folgenden Fälle aktiviert": {
+"p": 34,
+"a": "AKTYWOWANIE NARODÓW WOLNYCH LUDÓW Znacznik polityki danego Narodu Wolnych Ludów zostaje odwrócony na stronę „a"
+},
+"34|Eine gegnerische Armee betritt eine Region dieser Nation": {
+"p": 34,
+"a": "— Do jednego z regionów tego Narodu wkroczy wroga armia."
+},
+"34|Solange eine Nation passiv ist, kann ihr Marker nicht": {
+"p": 34,
+"a": "Dopóki dany Naród pozostaje „pasywny”, gracz nigdy nie będzie mógł przesunąć go na ostatnie pole toru („stan w"
+},
+"34|automatisch ein Feld nach unten bewegt": {
+"p": 34,
+"a": "Znacznik przesunie się też automatycznie, kiedy nastąpi jedno z poniższych zdarzeń:"
+},
+"34|beendet seine Bewegung in einer Stadt oder Festung dieser Nation": {
+"p": 34,
+"a": "— Kiedy Towarzysz (potrafiący aktywować dany Naród) zakończy swój ruch w mieście lub twierdzy tego Narodu."
+},
+"34|ein Feld nach unten (in Richtung des Felds": {
+"p": 34,
+"a": "PRZESUWANIE ZNACZNIKÓW NA TORZE POLITYKI Aby przesunąć znacznik jakiegoś Narodu na torze polityki (przesuwa si"
+},
+"34|wobei jeder Kampf als ein Angriff": {
+"p": 34,
+"a": "Za każdym razem, kiedy armia, w skład której wchodzą jednostki danego Narodu, zostanie zaatakowana (każdą bitw"
+},
+"35|Beim Rückzug vom Kampf": {
+"p": 35,
+"a": "Jednostki nieagresywnego Narodu mogą przekraczać granicę innego Narodu, jeśli przeprowadzają odwrót z bitwy."
+},
+"35|Für Einheiten und Anführer friedlicher Nationen gelten": {
+"p": 35,
+"a": "Gracze muszą respektować te ograniczenia nawet, jeśli jednostki nieagresywnego Narodu znajdują się w jednej ar"
+},
+"35|Im Prinzip gelten sie von Anfang an als": {
+"p": 35,
+"a": "Mówiąc w skrócie, uważa się, że postacie już znajdują się w „stanie wojny”."
+},
+"35|Sie können nicht angreifen (wohl aber verteidigen).": {
+"p": 35,
+"a": "— Nie mogą atakować wrogich armii (ale mogą się bronić, jeśli zostaną zaatakowane)."
+},
+"35|aber keine Region einer anderen Nation betreten (auch nicht einer befreundeten)": {
+"p": 35,
+"a": "Mogą poruszać się poza granice swojego Narodu, ale nigdy nie mogą przekraczać granic innych Narodów (w tym prz"
+},
+"35|auf dem untersten Feld der Politikleiste liegt": {
+"p": 35,
+"a": "Kiedy znacznik polityki Narodu zostanie przesunięty na ostatnie pole toru polityki, dany Naród przejdzie w „st"
+},
+"35|lösen auch eine politische Reaktion aus": {
+"p": 35,
+"a": "KARTY WYDARZEŃ WPŁYWAJĄCE NA TOR POLITYKI Wszystkie karty, które inicjują ataki na armie przeciwnika, wywołują"
+},
+"37|Die Charakterkarte des Ratgebers liegt immer offen": {
+"p": 37,
+"a": "Karta Postaci Towarzysza, który jest przewodnikiem, zawsze powinna znajdować się na wierzchu talii Drużyny Pie"
+},
+"37|Jedes Mal, wenn die Gemeinschaft bewegt wird": {
+"p": 37,
+"a": "Za każdym razem, kiedy Drużyna Pierścienia się porusza, znacznik postępów należy przesunąć na torze Drużyny Pi"
+},
+"37|Ratgeber der Gemeinschaft ist immer der Gefährte mit der": {
+"p": 37,
+"a": "Przewodnikiem zawsze staje się ten z pozostałych w Drużynie Towarzyszy, który posiada najwyższy poziom."
+},
+"37|muss der neue Ratgeber (mit) die höchste": {
+"p": 37,
+"a": "Bez względu na to, kiedy przewodnik Drużyny Pierścienia ulega zmianie, nadal może nim zostać jedynie postać o "
+},
+"37|wird der eingesetzte Aktionswürfel auf das Jagdfeld gelegt": {
+"p": 37,
+"a": "Jeśli podczas danej tury Drużyna Pierścienia porusza się więcej niż raz, poszukiwania Saurona stają się dla ni"
+},
+"38|darf der Spieler der": {
+"p": 38,
+"a": "Kiedy gracz Wolnych Ludów ujawni miejsce pobytu Drużyny Pierścienia, może natychmiast przesunąć figurkę Powier"
+},
+"38|darf der Spieler der Freien Völker die Ringträgerfigur um so viele": {
+"p": 38,
+"a": "Kiedy gracz Wolnych Ludów ujawni miejsce pobytu Drużyny Pierścienia, może natychmiast przesunąć figurkę Powier"
+},
+"38|darf die Gemeinschaft ihre Bewegung aber nicht in": {
+"p": 38,
+"a": "Następnie gracz Wolnych Ludów musi przesunąć figurkę Powierników Pierścienia (tak jak opisano to w poprzednim "
+},
+"38|entscheiden, dass die Gemeinschaft sich zeigt": {
+"p": 38,
+"a": "Drużyna Pierścienia ujawnia swoje miejsce pobytu Jeśli Drużyna Pierścienia jest ukryta (znacznik postępów jest"
+},
+"39|Die Gemeinschaft kann nur bewegt werden, wenn sie versteckt ist.": {
+"p": 39,
+"a": "Gracze powinni pamiętać, że Drużyna Pierścienia może się poruszać tylko, kiedy jest ukryta."
+},
+"39|Die Gemeinschaft wird bei dieser Aktion nur versteckt": {
+"p": 39,
+"a": "Należy zwrócić uwagę, że wykorzystanie wyniku „Postaci” kości akcji, aby ukryć Drużynę Pierścienia, nie pozwal"
+},
+"39|außer die Gemeinschaft ist auf der Mordorleiste": {
+"p": 39,
+"a": "Gracz Wolnych Ludów może odłączyć od Drużyny Pierścienia jednego Towarzysza (lub grupę Towarzyszy) podczas faz"
+},
+"39|bleiben diese Gefährten in der Festung": {
+"p": 39,
+"a": "Jeśli Towarzysz zostanie odłączony od Drużyny, kiedy figurka Powierników Pierścienia znajduje się w regionie z"
+},
+"39|die nicht vom Schatten gehalten": {
+"p": 39,
+"a": "Podczas fazy Drużyny Pierścienia gracz może ujawnić Drużynę w regionie, w którym znajduje się miasto lub twier"
+},
+"39|kann er sich ihr nie wieder anschließen": {
+"p": 39,
+"a": "Jeśli Towarzysz opuści Drużynę Pierścienia, nigdy nie może już do niej powrócić."
+},
+"39|plus so viele Regionen, wie seine Stufe angibt": {
+"p": 39,
+"a": "Towarzysz może się przesunąć maksymalnie o tyle regionów, ile wynosi suma wartości pola na torze Drużyny Pierś"
+},
+"39|um den Gemeinschaftsmarker von der „Entdeckt“-Seite wieder auf die „Versteckt“-Seite zu drehen.": {
+"p": 39,
+"a": "UKRYWANIE DRUŻYNY PIERŚCIENIA Gracz Wolnych Ludów może wykorzystać wynik „Postaci” kości akcji podczas fazy Ro"
+},
+"39|wird sofort ein Jagdplättchen gezogen": {
+"p": 39,
+"a": "Jeśli podczas tego ruchu Drużyna przesuwa się przez, wychodzi z, wkracza do, lub pozostaje w twierdzy Cienia k"
+},
+"39|wird sofort einer der verbleibenden Gefährten": {
+"p": 39,
+"a": "Jeśli od Drużyny Pierścienia zostanie odłączony przewodnik Drużyny, jeden z pozostałych w Drużynie Towarzyszy "
+},
+"40|Rings um die angegebene Zahl": {
+"p": 40,
+"a": "Negatywna wartość (-2 lub -1) oznacza, że poszukiwania nie posiadają ciężaru brzemienia."
+},
+"40|wirft einen Kampfwürfel": {
+"p": 40,
+"a": "Symbol „Oka” , przedstawia zmienną wartość liczbową (patrz akapit „Ustalanie ciężaru brzemienia” na stronie 41"
+},
+"41|Im Jagdwurf können höchstens 5 Würfel": {
+"p": 41,
+"a": "Podczas rzutu poszukiwań gracz może rzucać maksymalnie pięcioma kośćmi."
+},
+"41|Pro Aktionswürfel der Freien Völker auf dem Jagdfeld": {
+"p": 41,
+"a": "Za każdą kość akcji, którą gracz Wolnych Ludów umieści na polu poszukiwań (gracz Wolnych Ludów umieszcza tam s"
+},
+"41|entspricht der Jagdschaden der Zahl der im Jagdwurf": {
+"p": 41,
+"a": "— Jeśli żeton posiada symbol „Oka”, ciężar brzemienia jest równy liczbie sukcesów uzyskanych w rzucie poszukiw"
+},
+"41|gibt die Zahl den": {
+"p": 41,
+"a": "— Jeśli żeton posiada numer, ta wartość odzwierciedla ciężar brzemienia wyprawy, jaki spada na barki członków "
+},
+"41|ist die Jagd erfolgreich": {
+"p": 41,
+"a": "USTALANIE CIĘŻARU BRZEMIENIA Jeśli podczas swojego rzutu poszukiwań gracz Cienia uzyska przynajmniej jeden suk"
+},
+"41|nachdem alle anderen": {
+"p": 41,
+"a": "— Jeśli żeton posiada symbol „odkrycia”, po rozpatrzeniu innych efektów Drużyna Pierścienia zostaje odkryta."
+},
+"41|pro zutreffender Aussage einen Würfel": {
+"p": 41,
+"a": "jeden lub więcej Nazgûli, to po wykonaniu rzutu poszukiwań, za każdy spełniony warunek gracz Cienia może przer"
+},
+"41|zieht ein Plättchen aus dem": {
+"p": 41,
+"a": "USTALANIE CIĘŻARU BRZEMIENIA Jeśli podczas swojego rzutu poszukiwań gracz Cienia uzyska przynajmniej jeden suk"
+},
+"42|Eine erfolgreiche Jagd wird wie folgt abgehandelt": {
+"p": 41,
+"a": "EFEKTY POSZUKIWAŃ WYNIKAJĄCE Z UJAWNIANIA I ODKRYWANIA DRUŻYNY PIERŚCIENIA"
+},
+"42|erhöht er damit die Macht des Rings um so viele Felder": {
+"p": 42,
+"a": "Wykorzystanie Pierścienia Kiedy gracz Wolnych Ludów wykorzystuje Pierścień, przesuwa znacznik zepsucia na torz"
+},
+"42|muss er einen Gefährten entfernen": {
+"p": 42,
+"a": "Ponoszenie strat Jeśli gracz Wolnych Ludów zdecyduje się na poniesienie strat, musi wyeliminować jednego z Tow"
+},
+"43|Auch um sich auf der Mordorleiste zu bewegen": {
+"p": 43,
+"a": "Aby poruszać się po torze Mordoru, Drużyna Pierścienia nadal musi być ukryta."
+},
+"43|Die Ringträgerfigur wird auf das erste Feld der Mordorleiste": {
+"p": 43,
+"a": "Gracz umieszcza figurkę Powierników Pierścienia na pierwszym polu toru Mordoru (oznaczonym elfią cyfrą „0”)."
+},
+"43|Jagdschaden gleich der Anzahl der Würfel auf": {
+"p": 43,
+"a": "Jeśli wylosowany żeton posiada symbol „Oka”, ciężar brzemienia jest równy liczbie kości na polu poszukiwań (w "
+},
+"43|Sobald dieser Marker das Feld mit der 12 erreicht": {
+"p": 43,
+"a": "Jeśli w dowolnym momencie gry znacznik zepsucia dotrze na pole „12” toru Drużyny Pierścienia, gracz Wolnych Lu"
+},
+"43|Wenn die Gemeinschaft das letzte Feld der": {
+"p": 43,
+"a": "Jeśli Drużyna Pierścienia pokona wszystkie pięć pól toru Mordoru i dotrze do Szczelin Zagłady, gracz Wolnych L"
+},
+"43|auf das nächste Feld der Mordorleiste gestellt": {
+"p": 43,
+"a": "Jeśli jednak na wylosowanym żetonie znajduje się symbol „zatrzymania”, Drużyna pozostaje na obecnym polu i nie"
+},
+"43|bleibt die Ringträgerfigur auf dem bisherigen": {
+"p": 43,
+"a": "Jeśli jednak na wylosowanym żetonie znajduje się symbol „zatrzymania”, Drużyna pozostaje na obecnym polu i nie"
+},
+"43|erfolgt kein Jagdwurf": {
+"p": 43,
+"a": "Zamiast tego gracz Cienia automatycznie losuje jeden żeton z puli poszukiwań."
+},
+"43|in Minas Morgul oder Morannon": {
+"p": 43,
+"a": "Jeśli podczas fazy Drużyny Pierścienia, Drużyna znajduje się w Minas Morgul lub Morannon, gracz Wolnych Ludów "
+},
+"43|nicht versucht hat, die Gemeinschaft zu bewegen": {
+"p": 43,
+"a": "Jeśli faza Rozpatrywania akcji dobiega końca, a podczas tej tury gracz Wolnych Ludów nie spróbował poruszyć si"
+},
+"44|Der Schatten unterwirft Mittelerde": {
+"p": 44,
+"a": "Cień podbił Śródziemie:"
+},
+"44|Die Ringträger erliegen der Macht des Rings": {
+"p": 44,
+"a": "Jeśli Powiernicy Pierścienia posiadają 12 lub więcej punktów zepsucia, zawiedli."
+},
+"44|Wenn zwei oder mehr Siegbedingungen gleichzeitig": {
+"p": 44,
+"a": "W sytuacji, w której podczas jednej tury spełniono dwa lub więcej warunków zwycięstwa, warunki zwycięstwa o ni"
+},
+"45|Der Startspieler der Freien Völker entscheidet": {
+"p": 45,
+"a": "FAZA DRUŻYNY PIERŚCIENIA Gracz prowadzący zespołu Wolnych Ludów decyduje, czy ujawnić Drużynę Pierścienia, a t"
+},
+"45|Handkartenlimit 4": {
+"p": 45,
+"a": "W grze czteroosobowej każdy gracz może mieć na ręce maksymalnie cztery karty (a nie sześć)."
+},
+"45|Im Spiel zu viert teilen sich die Spieler wie folgt auf": {
+"p": 45,
+"a": "W grze czteroosobowej obowiązki każdej ze stron konfliktu zostają podzielone w następujący sposób:"
+},
+"45|In den folgenden Runden zieht jeder Spieler eine Karte von": {
+"p": 45,
+"a": "Podczas późniejszych tur każdy gracz dobiera jedną kartę z wybranej talii Wydarzeń."
+},
+"45|Jeder Spieler kann Aktionswürfel und Ereigniskarten": {
+"p": 45,
+"a": "OGRANICZENIA AKCJI Każdy gracz kontroluje tylko niektóre Narody i może wykorzystywać kości akcji i karty Wydar"
+},
+"45|Jeder Spieler kann Aktionswürfel und Ereigniskarten nur für Figuren seiner eigenen Nationen einsetzen": {
+"p": 45,
+"a": "OGRANICZENIA AKCJI Każdy gracz kontroluje tylko niektóre Narody i może wykorzystywać kości akcji i karty Wydar"
+},
+"45|Wenn ein Spieler passt, ist er": {
+"p": 45,
+"a": "Jeśli gracz zdecyduje się spasować, nadal może podjąć się wykonania następnej akcji, ale zrobi to dopiero, kie"
+},
+"45|beträgt das Handkartenlimit 4": {
+"p": 45,
+"a": "W grze czteroosobowej każdy gracz może mieć na ręce maksymalnie cztery karty (a nie sześć)."
+},
+"46|Das Symbol in der rechten unteren Ecke der oberen Kartenhälfte zeigt an, welcher Spieler diese Ereigniskarte spielen kann.": {
+"p": 46,
+"a": "Symbol w prawym dolnym rogu pola wydarzenia karty wskazuje, który gracz może z niej skorzystać."
+},
+"46|Der Spieler der Freien Völker darf keine zwei aufeinander folgenden Aktionen für dieselbe Nation ausführen": {
+"p": 46,
+"a": "Gracz Wolnych Ludów nie może wykorzystywać dwóch akcji pod rząd w stosunku do jednego Narodu (np."
+},
+"46|Der Spieler, der die meisten Einheiten beisteuert": {
+"p": 46,
+"a": "Mieszana armia znajduje się pod kontrolą gracza, który posiada więcej jednostek w regionie."
+},
+"46|Nur der Spieler, der die Armee führt, darf sie bewegen und mit ihr angreifen.": {
+"p": 46,
+"a": "Tylko gracz kontrolujący mieszaną armię może wykorzystywać akcje, aby nią poruszać lub atakować."
+},
+"46|aber nur der Hexenkönig-Spieler darf neue Nazgül rekrutieren": {
+"p": 46,
+"a": "Każdy z graczy może poruszać Nazgûle, ale tylko gracz Czarnoksiężnika z Angmaru może rekrutować nowe Nazgûle."
+},
+"46|darf keine zwei": {
+"p": 46,
+"a": "Gracz Wolnych Ludów nie może wykorzystywać dwóch akcji pod rząd w stosunku do jednego Narodu (np."
+},
+"46|gelten nicht nur die Elite-Einheiten Isengarts": {
+"p": 46,
+"a": "ELITARNE JEDNOSTKI HARADRIMÓW I EASTERLINGÓW Dopóki w rozgrywce wieloosobowej Saruman znajduje się w grze, każ"
+},
+"46|seinen Teil einer gemischten Armee aus der Region": {
+"p": 46,
+"a": "Gracz może odzyskać kontrolę nad swoimi jednostkami wchodzącymi w skład mieszanej armii po prostu wykorzystują"
+}
+}

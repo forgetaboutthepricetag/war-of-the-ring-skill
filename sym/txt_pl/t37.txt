@@ -1,0 +1,100 @@
+Rozdział VIII: Drużyna Pierścienia • 37
+
+KARTY POSTACI TOWARZYSZY
+Każdy Towarzysz (wraz ze swoimi zdolnościami) został opisany na odpowiedniej karcie Postaci (patrz strona 25).
+Na początku rozgrywki wszyscy Towarzysze znajdują się
+w Drużynie Pierścienia, a ich karty tworzą talię Drużyny
+Pierścienia (na bok należy odłożyć karty Golluma,
+Aragorna, Dziedzica Isildura i Gandalfa Białego).
+Tę talię umieszcza się na planszy na polu przewodnika
+Drużyny Pierścienia. Dopóki dany Towarzysz znajduje się w
+Drużynie Pierścienia, jego karta będzie się znajdować w talii
+Drużyny Pierścienia.
+Kiedy Towarzysz opuści Drużynę, jego kartę należy usunąć z
+talii i umieścić na stole przed graczem Wolnych Ludów.
+Każda karta Postaci zawiera następujące informacje o
+Towarzyszu, którego opisuje:
+—
+
+Jego poziom, czyli liczbę wykorzystywaną podczas
+poszukiwań Pierścienia (patrz akapit „Efekty poszukiwań” na stronie 41) i poruszania Towarzyszem.
+
+—
+
+Symbol jego Narodu, wskazujący, które Narody dany
+Towarzysz może aktywować.
+
+—
+
+Jego specjalną zdolność, która działa jedynie,
+kiedy ten Towarzysz jest przewodnikiem Drużyny
+Pierścienia (patrz dalej).
+
+—
+
+Jego specjalną zdolność, która działa jedynie, kiedy
+ten Towarzysz opuścił Drużynę Pierścienia.
+
+—
+
+Wartość jego zdolności przywódczych, którą bierze
+się pod uwagę podczas bitwy.
+
+PRZEWODNIK DRUŻYNY PIERŚCIENA
+Jeden z Towarzyszy znajdujących się w Drużynie Pierścienia
+jest uważany za przewodnika grupy podczas tej niebezpiecznej wyprawy.
+Na początku każdej rozgrywki w Wojnę o Pierścień tym
+Towarzyszem jest Gandalf Szary.
+Przewodnikiem zawsze staje się ten z pozostałych w Drużynie
+Towarzyszy, który posiada najwyższy poziom. W przypadku
+występowania kilku Towarzyszy o tym samym poziomie, gracz
+Wolnych Ludów wybiera, który z nich zostanie przewodnikiem.
+Przykład: Podczas pierwszej tury gry gracz Wolnych
+Ludów zastępuje Obieżyświatem Gandalfa Szarego
+który dotychczas pełnił rolę przewodnika. Może to zrobić, ponieważ obaj Towarzysze posiadają poziom 3.
+Gracz Wolnych Ludów może wybrać nowego przewodnika pod
+koniec każdej fazy Drużyny Pierścienia albo w momencie tury,
+w którym skład Drużyny ulegnie zmianie (w wyniku odłączenia się postaci od Drużyny lub jej eliminacji).
+
+Bez względu na to, kiedy przewodnik Drużyny Pierścienia
+ulega zmianie, nadal może nim zostać jedynie postać o najwyższym poziomie.
+Karta Postaci Towarzysza, który jest przewodnikiem, zawsze
+powinna znajdować się na wierzchu talii Drużyny Pierścienia,
+tak aby gracz mógł łatwo zapoznać się z jego specjalnymi zdolnościami.
+Kiedy dany Towarzysz jest przewodnikiem, gracz może korzystać tylko z tej specjalnej zdolności, która jest oznaczona jako
+„Przewodnik.” (jeśli taka występuje). Gracz nie może korzystać z pozostałych specjalnych zdolności znajdujących się na
+karcie przewodnika. Z tych zdolności może korzystać jedynie,
+kiedy ten Towarzysz opuści Drużynę Pierścienia.
+
+Gollum jako przewodnik
+Jeśli Drużynę Pierścienia opuszczą wszyscy Towarzysze,
+Powiernicy Pierścienia zostaną sami, a Gollum zostanie ich
+przewodnikiem. Kiedy to nastąpi, kartę Postaci Golluma
+należy umieścić na polu przewodnika Drużyny Pierścienia.
+
+TOR DRUŻYNY PIERŚCIENIA
+Tor Drużyny Pierścienia służy graczom do zaznaczania
+tajnych ruchów Powierników Pierścienia.
+Figurkę Powierników Pierścienia gracz umieszcza na planszy jedynie, kiedy chce zaznaczyć ostatnie znane miejsce
+pobytu Drużyny Pierścienia, natomiast za każdym razem,
+kiedy Drużyna się porusza, gracz przesuwa jedynie znacznik postępów na torze Drużyny Pierścienia.
+Im wyższa liczba na polu na torze Drużyny Pierścienia, na
+którym znajduje się znacznik postępów, tym dalej od ostatniego znanego miejsce pobytu znajduje się Drużyna.
+
+PORUSZANIE DRUŻYNY PIERŚCIENIA
+Gracz Wolnych Ludów przesuwa znacznik postępu na torze Drużyny Pierścienia podczas fazy Rozpatrywania akcji
+na jeden z dwóch sposobów: wykorzystuje wynik „Postaci”
+kości akcji albo zagrywa kartę Wydarzenia.
+Za każdym razem, kiedy Drużyna Pierścienia się porusza, znacznik postępów należy przesunąć na torze Drużyny Pierścienia o
+jedno pole do przodu („ukrytą” stroną ku górze).
+Za każdym razem, kiedy znacznik postępów zostanie przesunięty,
+gracz Cienia może szukać podróżującej Drużyny (patrz dalej).
+Czarny Władca Mordoru ma nadzieję odzyskać cenny Pierścień,
+niszcząc ducha Powierników Pierścienia, zabijając ich Towarzyszy
+lub, w ostateczności, ustalając miejsce pobytu Drużyny Pierścienia.
+Jeśli podczas danej tury Drużyna Pierścienia porusza się więcej niż
+raz, poszukiwania Saurona stają się dla niej coraz bardziej niebezpieczne: za każdym razem, kiedy gracz wykorzysta kość akcji,
+aby poruszyć Drużynę Pierścienia, po zakończeniu ruchu umieszcza tę kość na polu poszukiwań (każda dodana kość zapewnia premię do rzutu poszukiwań; zasady poszukiwań zostały wyjaśnione
+na stronie 41).
+
+

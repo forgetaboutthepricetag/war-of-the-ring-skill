@@ -1,0 +1,113 @@
+Rozdział IX: Poszukiwania Pierścienia • 41
+
+Następnie gracz Cienia wykonuje rzut poszukiwań. Gracz
+rzuca tyloma kośćmi bitwy, ile wynosi poziom poszukiwań.
+Każdy wynik „6” uważa się za sukces.
+
+EFEKTY POSZUKIWAŃ WYNIKAJĄCE Z
+UJAWNIANIA I ODKRYWANIA DRUŻYNY
+PIERŚCIENIA
+
+Podczas rzutu poszukiwań gracz może rzucać maksymalnie
+pięcioma kośćmi. Jeśli poziom poszukiwań jest wyższy niż pięć,
+gracz nadal będzie rzucał tylko pięcioma kośćmi.
+
+Kiedy gracz Wolnych Ludów ujawni Drużynę Pierścienia, pewne
+zdolności i wydarzeń mogą zmusić go do wylosowania żetonu
+poszukiwań. Jeśli dojdzie do tego w momencie, w którym Drużyna
+Pierścienia została ujawniona w twierdzy lub mieście Wolnych
+Ludów, należy zignorować symbole „odkrycia” znajdujące się na
+wylosowanych żetonach poszukiwań.
+
+Modyfikatory rzutu poszukiwań
+Jeśli Drużyna Pierścienia porusza się częściej niż raz na turę,
+poszukiwania stają się łatwiejsze.
+Za każdą kość akcji, którą gracz Wolnych Ludów umieści na polu poszukiwań (gracz Wolnych Ludów umieszcza tam swoją kość akcji po każdym ruchu Drużyny
+Pierścienia, patrz akapit „Poruszanie Drużyny Pierścienia”
+na stronie 37), gracz Cienia dodaje +1 do każdego wyniku kości podczas rzutu poszukiwań.
+
+Jeśli Drużyna Pierścienia zostanie odkryta, a gracz Wolnych
+Ludów zostanie zmuszony do wylosowania kilku żetonów
+poszukiwań w wyniku obecności twierdzy Cienia, wydarzeń lub
+wykorzystanych specjalnych zdolności, efekt każdego żetonu
+należy całkowicie rozpatrzyć, a dopiero potem zastosować efekt
+kolejnego żetonu. Najpierw gracz rozpatruje efekt żetonu,
+który odkrywa miejsce pobytu Drużyny Pierścienia. Następnie
+rozpatruje wszystkie żetony odnoszące się do wydarzeń i
+zdolności. Wreszcie rozpatruje żeton wylosowany w wyniku
+obecności twierdzy Cienia.
+
+Jeśli po zastosowaniu tego modyfikatora wynik kości jest równy
+„6” lub więcej, uważa się go za sukces.
+Przykład: Kiedy Drużyna Pierścienia porusza się po raz
+pierwszy podczas danej tury, gracz Cienia musi uzyskać
+wyniki „6” na swoich kościach poszukiwań, aby przeprowadzić udane poszukiwania. Jednakże jeśli Drużyna
+poruszy się po raz drugi (po pierwszym ruchu gracz
+Wolnych Ludów umieścił wykorzystaną kość akcji na
+polu poszukiwań), gracz Cienia musi uzyskać wynik „5”
+lub „6”, aby poszukiwania się udały.
+
+Przykład: Żeton poszukiwań odkrył obecność Drużyny
+Pierścienia w Morii, a karta „Balrog z Morii” znajduje
+się w grze. Gracz losuje trzy żetony poszukiwań (jeden
+za poszukiwania, drugi za Balroga, trzeci za twierdzę
+Cienia). Najpierw gracz w pełni rozpatruje efekty
+pierwszego żetonu poszukiwań (tego, który sprawił, że
+Drużyna Pierścienia została odkryta), następnie efekty
+żetonu wylosowanego ze względu na kartę Balorga i
+wreszcie efekty żetonu wylosowanego ze względu na
+obecność twierdzy.
+
+Uwaga: Wynik „1” zawsze uważa się za porażkę,
+bez względu na modyfikator.
+
+Przerzuty poszukiwań
+Obecność sług lub twierdz Saurona czyni wyprawę Drużyny
+Pierścienia jeszcze bardziej niebezpieczną.
+Jeśli w momencie wykonywania rzutu poszukiwań Powiernicy
+Pierścienia przebywają w regionie, w którym znajduje się jeden
+lub więcej z poniższych elementów:
+—
+twierdza kontrolowana przez gracza Cienia,
+—
+jedna lub więcej jednostek armii Cienia,
+—
+jeden lub więcej Nazgûli,
+to po wykonaniu rzutu poszukiwań, za każdy spełniony warunek gracz Cienia może przerzucić po jednej kości, na której nie
+uzyskał sukcesu.
+Przykład 1: W regionie, w którym stoi figurka
+Powierników Pierścienia, znajdują się trzy jednostki armii
+Cienia i dwa Nazgûle. Gracz Cienia może przerzucić do
+dwóch kości (jedną za obecność jednostek, drugą za obecność Nazgûla).
+Przykład 2: W regionie, w którym stoi figurka
+Powierników Pierścienia, znajduje się jeden Nazgûl, cztery jednostki armii Cienia i twierdza Cienia. Gracz Cienia
+może przerzucić do trzech kości (ponieważ spełnia wszystkie z wymienionych powyżej warunków).
+Podczas przerzutów bierze się pod uwagę premię +1 do wyników zapewnianą przez kości Wolnych Ludów, które znajdują
+się na polu poszukiwań.
+
+USTALANIE CIĘŻARU BRZEMIENIA
+Jeśli podczas swojego rzutu poszukiwań gracz Cienia uzyska
+przynajmniej jeden sukces (bierze się pod uwagę również
+przerzuty), poszukiwania Pierścienia kończą się sukcesem, a
+gracz Cienia losuje jeden żeton z puli poszukiwań.
+—
+Jeśli żeton posiada numer, ta wartość odzwierciedla
+ciężar brzemienia wyprawy, jaki spada na barki członków Drużyny Pierścienia.
+—
+Jeśli żeton posiada symbol „Oka”, ciężar brzemienia jest
+równy liczbie sukcesów uzyskanych w rzucie poszukiwań
+(jeśli taki żeton został wylosowany w wyniku opuszczenia
+przez Drużynę twierdzy Cienia lub wkroczenia do takiej
+twierdzy albo w wyniku zagrania karty Wydarzenia, symbol „Oka” posiada wartość 0).
+—
+Jeśli żeton posiada symbol „odkrycia”, po rozpatrzeniu
+innych efektów Drużyna Pierścienia zostaje odkryta.
+
+EFEKTY POSZUKIWAŃ
+Jeśli poszukiwania zakończą się sukcesem, gracze postępują
+w następujący sposób:
+1)
+
+Gracz Wolnych Ludów może zagrać jedną odpowiednią kartę Wydarzenia: „Zagraj na stół”, aby anulować lub zmniejszyć ciężar brzemienia wynikły z poszukiwań.
+
+

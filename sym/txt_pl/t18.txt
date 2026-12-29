@@ -1,0 +1,99 @@
+18 • Wojna o Pierścień — Druga edycja
+
+R O Z D Z I A Ł I V:
+
+P R Z E B I E G T U RY
+ozgrywka w Wojnie o Pierścień składa się z serii tur, rozgrywanych do momentu, w którym jeden z graczy nie
+zostanie zwycięzcą. Każda tura składa się z sześciu faz.
+
+R
+
+SKRÓT PRZEBIEGU TURY
+Tura składa się z następujących faz:
+
+Faza 1) Odzyskiwanie kości akcji i dobieranie kart
+Wydarzeń
+Każdy gracz odzyskuje wykorzystane w poprzedniej turze
+kości akcji, otrzymuje też kości, które zostały dodane do puli
+kości akcji, i traci kości, które zostały z tej puli usunięte.
+Następnie każdy z graczy dobiera po 2 karty, po jednej z każdej własnej talii Wydarzeń.
+
+Faza 2) Drużyna Pierścienia
+
+wybiera jeden z dostępnych wyników, usuwa go i wykonuje
+odpowiednią akcję (patrz „Wykorzystywanie kości akcji” na
+stronie 19).
+Za każdym razem, kiedy gracz Wolnych Ludów wykorzystuje
+kość do przesunięcia Drużyny Pierścienia, po wykonaniu tej
+akcji umieszcza tę kość na polu poszukiwań. Pozostałe wykorzystane kości akcji odkłada się na bok (gracze będą mogli z
+nich skorzystać podczas następnej tury).
+Działania wynikające z poszczególnych kości akcji zostały dokładniej opisane w dalszej części instrukcji.
+
+Faza 6) Sprawdzenie warunków zwycięstwa
+Każdy z graczy sprawdza, czy nie spełnia warunków zwycięstwa wojskowego. Jeśli nie, rozpoczyna się nowa tura.
+Kiedy gracze wykonają wszystkie czynności wymagane przez
+poszczególne fazy, dana tura dobiega końca i rozpoczyna się
+następna (chyba że jeden z graczy osiągnął swoje warunki zwycięstwa, w takim wypadku gra się kończy).
+
+KOŚCI AKCJI
+
+Gracz Wolnych Ludów może teraz ujawnić miejsce pobytu
+Drużyny Pierścienia.
+
+Kości akcji odgrywają podczas gry główną rolę, bowiem wskazują dostępne dla obu graczy akcje w danej turze.
+
+Jeśli Drużyna Pierścienia zostanie ujawniona w mieście lub
+twierdzy dowolnego z Narodów Wolnych Ludów, Naród ten
+zostaje aktywowany (jeśli jego znacznik polityki na torze polityki był „pasywny”, należy go obrócić na stronę „aktywną”),
+a Powiernicy Pierścienia mogą zostać uleczeni.
+
+Na swoich ściankach kości akcji posiadają specjalne symbole.
+Każdy symbol odpowiada innej grupie akcji, z której gracz może
+skorzystać. Kości Wolnych Ludów i Cienia posiadają inne rodzaje
+ścianek oraz inną liczbę ścianek każdego rodzaju. Ta różnica odzwierciedla podejście obu stron konfliktu do Wojny o Pierścień.
+
+Podczas tej fazy gracz Wolnych Ludów może też zmienić przewodnika Drużyny Pierścienia.
+
+Znajdująca się na następnej stronie tabela kości akcji wyjaśnia
+znaczenie poszczególnych symboli.
+
+Faza 3) Przydzielanie kości do poszukiwań
+Gracz Cienia może teraz umieścić dowolną liczbę kości akcji
+na znajdującym się na planszy polu poszukiwań. Jeśli podczas pierwszej fazy gracz Wolnych Ludów odzyskał przynajmniej 1 kość z pola poszukiwań, gracz Cienia musi tu umieścić co najmniej 1 kość akcji. Gracz może przydzielić tylko
+tyle kości, ilu Towarzyszy pozostało w Drużynie Pierścienia.
+Gracz nie rzuca tymi kośćmi podczas fazy Rzutu akcji.
+
+Faza 4) Rzut akcji
+Gracze rzucają swoimi kośćmi akcji (oprócz tych, które już
+znajdują się w puli poszukiwań). Następnie gracz Cienia
+natychmiast zbiera wszystkie kości, na których uzyskał wynik „Oka” i umieszcza je na polu poszukiwań.
+
+Faza 5) Rozpatrywanie akcji
+Ta faza stanowi sedno rozgrywki w Wojnę o Pierścień.
+Podczas tej fazy gracze wykorzystują wyniki z kości akcji, aby
+przesuwać po planszy postacie i armie oraz podejmować inne
+ważne działania.
+Wyniki uzyskane na kościach akcji wskazują, jakie akcje gracze
+mogą podjąć w danej turze. Rozpoczynając od gracza Wolnych
+Ludów, gracze wykonują akcje naprzemiennie. Każdy gracz
+
+Uwaga: Kości akcji Wolnych Ludów posiadają dwie
+ścianki z wynikiem „Postać”, a wynik „Armia” pojawia się tylko na jednej ściance, wspólnie z wynikiem
+„Mobilizacji”.
+
+PULA KOŚCI AKCJI
+Całkowita liczba kości akcji, jakimi rzuca gracz, jest nazywana
+jego pulą kości.
+Gracz Cienia rozpoczyna grę z siedmioma kośćmi w swojej puli,
+ale w późniejszym etapie gry może zyskać kolejne kości, do maksymalnie dziesięciu. Te dodatkowe kości akcji wchodzą do gry,
+kiedy gracz Cienia wprowadza do gry swoje Sługi (jedna kość za
+Sarumana, jedna za Czarnoksiężnika z Angmaru i jedna za
+Rzecznika Saurona).
+Gracz Wolnych Ludów rozpoczyna grę z czterema kośćmi w
+swojej puli. Podobnie jak gracz Cienia, może w późniejszym
+etapie gry zyskać dodatkowe kości. Gracz Wolnych Ludów
+dodaje do swojej puli jedną kość, kiedy w grze pojawi się
+Aragorn, Dziedzic Isildura i kolejną kość, kiedy do gry
+wejdzie Gandalf Biały.
+
+

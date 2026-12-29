@@ -1,0 +1,81 @@
+Rozdział VI: Armie i bitwy • 31
+
+Uwaga: Bez względu na modyfikatory, wynik
+„1” zawsze uważa się za pudło, a wynik „6”
+zawsze uważa się za trafienie.
+
+Usuwanie strat
+Kiedy obaj gracze wykonają już swoje rzuty bitwy
+i przerzuty dowódców, muszą usunąć poniesione
+straty.
+Liczba trafień, jakie uzyskał gracz, to liczba strat, jakie
+musi ponieść armia jego przeciwnika.
+Najpierw atakujący decyduje, w jaki sposób usunąć swoje
+straty. Straty ustala się w następujący sposób:
+Za każde trafienie uzyskane przez przeciwnika:
+—
+
+usuwa się jedna regularną jednostkę, ALBO
+
+—
+
+zamienia się jedną elitarną jednostkę na jedną
+regularną jednostkę.
+
+Za każde dwa trafienia gracz może więc usunąć dwie
+figurki regularnych jednostek lub po prostu jedną jednostkę
+elitarną.
+Przykład: Gracz otrzymał dwa trafienia. Albo
+może usunąć dwie jednostki regularne, albo
+zamienić dwie jednostki elitarne w dwie jednostki
+regularne, albo usunąć jedną jednostkę elitarną.
+Kiedy gracz zastępuje jednostkę elitarną jednostką
+regularną, figurkę tej jednostki może wziąć ze stosu już
+poniesionych strat (jeśli jakieś poniósł). Jeśli nie może tego
+zrobić, jednostkę tę bierze z dostępnych dla siebie posiłków
+(jeśli jakieś posiada). Zamienione w ten sposób jednostki
+elitarne gracza Wolnych Ludów umieszcza się pośród
+strat. Jeśli gracz nie może jej zastąpić regularną jednostką
+ze stosu strat lub z posiłków (bo takowych nie posiada),
+elitarna jednostka zostaje wyeliminowana bez dodatkowego
+efektu.
+Straty Wolnych Ludów i Cienia
+Tak jak opisano to powyżej, gracz Wolnych Ludów odkłada
+jednostki usunięte w ramach strat na bok – uważa się, że
+znalazły się one poza grą. Z tego względu jest ważne, aby
+gracz Wolnych Ludów nie umieszczał swoich strat w tym
+samym miejscu, w którym znajdują się jego posiłki.
+Gracz Cienia nie ma tego problemu, jego jednostki nigdy
+nie mogą się znaleźć poza grą. Taki gracz może więc
+odkładać swoje straty w tym samym miejscu, w którym
+znajdują się jego posiłki.
+Eliminacja dowódców i postaci
+Jeśli wszystkie jednostki wchodzące w skład armii
+zostały wyeliminowane podczas bitwy, wszyscy
+dowódcy (w tym postacie), którzy byli częścią tej
+armii, również zostają wyeliminowani z gry.
+
+Podobnie jak w przypadku strat w jednostkach, dowódcy
+Wolnych Ludów zostają trwale usunięci poza grę, natomiast
+Nazgûle mogą wrócić do gry jako posiłki.
+Wyeliminowane postacie (w tym wszystkie Sługi Cienia Saruman, Rzecznik Saurona i Czarnoksiężnik z Angmaru)
+zawsze zostają trwale usunięte poza grę, chyba że ich karta
+Postaci stanowi co innego.
+Należy zwrócić uwagę, że postacie znajdujące się w
+regionie, w którym nie ma jednostek przyjaznej armii,
+nigdy nie zostaną wciągnięte w bitwę (mogą przebywać
+w tym regionie nawet, jeśli zawiera on wrogie jednostki).
+Postacie są podatne na eliminację tylko, gdy towarzyszą
+przyjaznej armii w trakcie bitwy, dlatego ich usunięcie
+może okazać się bardzo trudne. Jedyny wyjątek od tej
+zasady stanowią efekty kilku kart Wydarzeń.
+
+Przerywanie ataku lub przeprowadzanie odwrotu
+Pod koniec każdej rundy bitwy atakujący gracz ma
+możliwość przerwania ataku.
+Jeśli atakujący zdecyduje się kontynuować bitwę, obrońca
+otrzymuje możliwość przeprowadzenia odwrotu. Jeśli
+obrońca nie zdecyduje się na odwrót, rozpoczyna się
+kolejna runda bitwy.
+
+

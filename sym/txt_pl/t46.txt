@@ -1,0 +1,137 @@
+46 • Wojna o Pierścień — Druga edycja
+
+Armie Cienia
+—
+
+—
+
+Gracz Czarnoksiężnika z Angmaru kontroluje Naród
+Saurona, Czarnoksiężnika z Angmaru i Rzecznika
+Saurona.
+
+Symbol w prawym dolnym rogu pola wydarzenia karty
+wskazuje, który gracz może z niej skorzystać.
+Z kart, które nie posiadają żadnego symbolu, może
+korzystać każdy gracz.
+
+Gracz Sarumana i sprzymierzeńców Saurona kontroluje
+Isengard oraz Narody Haradrimów i Easterlingów, a
+także samego Sarumana.
+
+—
+
+Każdy z graczy może poszukiwać Drużyny Pierścienia.
+
+—
+
+Każdy z graczy może poruszać Nazgûle, ale tylko gracz
+Czarnoksiężnika z Angmaru może rekrutować nowe
+Nazgûle.
+
+—
+
+Gracz prowadzący decyduje o liczbie kości akcji
+umieszczanej na polu poszukiwań przed wykonaniem
+rzutu akcji.
+
+MIESZANE ARMIE
+Jeśli po zakończeniu akcji jednostki i dowódcy obu graczy znajdą
+się w tym samym regionie, mogą pozostać oddzielnymi armiami
+albo mogą też stworzyć jedną mieszaną armię.
+Jeśli armie pozostają oddzielone, każdy gracz zachowuje kontrolę
+nad swoimi jednostkami i dowódcami. Jeśli całkowita liczba
+jednostek obu armii przekracza ograniczenie wielkości armii,
+każdy gracz musi usuwać po jednej jednostce (rozpoczynając
+od gracza nie będącego prowadzącym), dopóki całkowita liczba
+jednostek nie będzie się mieściła w granicach limitów.
+Jeśli obaj gracze się na to zgodzą, ich wojska mogą stać się
+mieszaną armię. Wojska stają się też mieszaną armią, jeśli dany
+region zostanie zaatakowany.
+Mieszana armia znajduje się pod kontrolą gracza, który
+posiada więcej jednostek w regionie. Jeśli gracze mają tyle
+samo jednostek, armię kontroluje gracz, który posiada więcej
+elitarnych jednostek. Jeśli gracze mają tyle samo elitarnych
+jednostek, armię kontroluje obecny gracz prowadzący.
+
+Symbole graczy
+
+Gracz
+Gondoru
+
+Gracz
+Rohanu
+
+Gracz
+Czarnoksiężnika
+z
+Angmaru
+
+Gracz
+Sarumana
+i sprzymierzeńców
+Saurona
+
+ELITARNE JEDNOSTKI HARADRIMÓW I
+EASTERLINGÓW
+Dopóki w rozgrywce wieloosobowej Saruman znajduje się w
+grze, każdą elitarną jednostkę Haradrimów i Easterlingów, a
+także każdą elitarną jednostkę Isengardu, uważa się zarówno
+za jednostkę, jak i dowódcę (dla celów ruchu i bitew).
+
+GRA TRZYOSOBOWA
+W grze trzyosobowej wykorzystuje się te same zasady, co
+podczas gry czteroosobowej, z tą różnicą, że w rozgrywce
+bierze udział tylko jeden gracz Wolnych Ludów. Gracz ten
+prowadzi rozgrywkę zgodnie z zasadami gry dwuosobowej, z
+poniższym wyjątkiem:
+—
+
+Tylko gracz kontrolujący mieszaną armię może wykorzystywać
+akcje, aby nią poruszać lub atakować. Jeśli liczba jednostek w
+armii ulegnie zmianie, kontrola nad armią może przejść w ręce
+drugiego gracza.
+
+Gracz Wolnych Ludów nie może wykorzystywać
+dwóch akcji pod rząd w stosunku do jednego Narodu
+(np. nie może wykorzystać pod rząd dwóch akcji, aby
+rekrutować, a potem przesuwać wojska Gondoru).
+Taki gracz może wykorzystywać pod rząd dwie akcje
+w stosunku do mieszanych armii, ale nie w stosunku
+do jednej konkretnej armii (np. może przesunąć armię
+Gondoru, a kolejną akcją przesunąć armią Gondoru/
+Rohanu, ale nie może przesunąć dwukrotnie tą samą
+armią Gondoru/Rohanu).
+
+Gracz może odzyskać kontrolę nad swoimi jednostkami
+wchodzącymi w skład mieszanej armii po prostu wykorzystując
+akcję, aby przesunąć te jednostki z regionu, na którym znajduje
+się mieszana armia, do innego regionu.
+
+WARUNKI ZWYCIĘSTWA
+
+Mieszana armia podlega ograniczeniom wynikającym z polityki
+nieagresywnych Narodów, których jednostki wchodzą w skład
+armii (np. nie może przekraczać granic innych Narodów).
+
+Zespoły wygrywają w ten sam sposób, co gracze podczas gry
+dwuosobowej. Indywidualne zwycięstwo w ramach zespołu
+przypada graczowi, który:
+—
+
+Jeśli wygrał zespół Cienia, każdy gracz Cienia podlicza
+punkty zwycięstwa za zdobyte twierdze i miasta i
+odejmuje punkty za miasta i twierdze stracone. Gracz,
+który zdobył więcej punktów, wygrywa.
+
+—
+
+Jeśli wygrał zespół Wolnych Ludów, wygrywa gracz,
+który stracił mniej punktów zwycięstwa (za podbite
+przez Cień miasta i twierdze).
+
+WYDARZENIA
+Normalnie gracz może zagrywać tylko te karty
+Wydarzenia, które dotyczą kontrolowanych przez niego
+Narodów i postaci.
+
+

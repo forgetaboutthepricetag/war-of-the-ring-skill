@@ -1,0 +1,129 @@
+Rozdział VI: Armie i bitwy • 29
+
+Uwaga: Kiedy gracz rozpocznie bitwę, nie
+przesuwa jeszcze jednostek, którymi atakuje,
+do regionu, który jest celem ataku. Zamiast
+tego na czas bitwy jego armia pozostaje w
+regionie, z którego rozpoczęła atak. Dopiero
+jeśli bitwa się zakończy, a atakujący gracz ją
+wygra, będzie mógł przesunąć swoje atakujące
+jednostki do regionu, w którym toczyła się
+bitwa (patrz akapit „Zakończenie bitwy” na
+stronie 31).
+
+Przykład: Armia składająca się z trzech
+regularnych i jednej elitarnej jednostki posiada siłę
+4. Armia złożona z sześciu regularnych i dwóch
+elitarnych jednostek posiada siłę 8, ale nadal może
+rzucać tylko pięcioma kośćmi.
+—
+
+Dzielenie atakującej armii
+Gracz nie musi atakować wszystkimi figurkami wchodzącymi
+w skład armii, która została wybrana, aby wydać
+przeciwnikowi bitwę.
+Kiedy gracz zamierza zaatakować przeciwnika, może
+podzielić swoją armię. W takim wypadku rozdziela figurki w
+danym regionie na dwie armie – atakującą i drugą, nazywaną
+tylną strażą, która nie weźmie udziału w bitwie.
+W każdej z nowo powstałych armii musi się znajdować
+przynajmniej jedna jednostka, zaś dowódcy, Towarzysze i
+Sługi mogą zostać podzieleni pomiędzy armiami wedle woli
+gracza.
+Uwaga: Jeśli gracz atakuje, wykorzystując
+wynik „Postaci” kości akcji, w nowo powstałej
+atakującej armii musi się znaleźć przynajmniej
+jeden dowódca lub jedna postać.
+Armia, która pozostała w regionie jako tylna straż, nie
+ma żadnego wpływu na przebieg bitwy. Nie może stać się
+celem efektów kart Bitwy, wchodzące w jej skład figurki nie
+mogą zostać usunięte jako straty, nie może też wkroczyć do
+spornego regionu, kiedy bitwa zakończy się zwycięstwem
+gracza.
+Jeśli w atakującej armii znajduje się jedna lub więcej figurek
+należących do Narodu, który nie znajduje się w „stanie
+wojny”, gracz musi podzielić armię (i pozostawić takie
+figurki jako tylną straż).
+Należy zwrócić uwagę, że w bitwie będą brać udział wszystkie
+broniące się jednostki, a także dowódcy i postacie.
+
+Siła armii i zdolności przywódcze
+Siłę armii i zdolności przywódcze armii biorących udział
+w bitwie ustala się na podstawie wszystkich atakujących i
+broniących się jednostek, dowódców i postaci.
+—
+
+Siła armii jest równa liczbie jednostek wchodzących
+w skład armii (regularnych i elitarnych). Siła armii
+wskazuje, iloma kośćmi gracz będzie rzucał podczas
+rzutu bitwy. Gracz może rzucać maksymalnie
+pięcioma kośćmi. Oznacza to, że każda jednostka
+w armii powyżej piątej nie zapewnia graczowi
+kolejnej kości podczas rzutu. Jednakże armia, która
+posiada więcej niż pięć jednostek, zazwyczaj potrafi
+utrzymać swoją pełną siłę przez dłuższy czas (patrz
+„Usuwanie strat” na stronie 30).
+
+Zdolności przywódcze armii to suma liczby
+dowódców (lub Nazgûli) i wartości zdolności
+przywódczych postaci (wskazanych na kartach Postaci)
+biorących udział w bitwie. Zdolności przywódcze
+wskazują, iloma kośćmi gracz może wykonać ponowny
+rzut podczas przerzutu dowódców (patrz - Przerzut
+dowódców str. 30). Ponownie, gracz może przerzucić
+maksymalnie pięć kości.
+
+Wiele kart Bitwy i specjalnych zdolności postaci może
+modyfikować siłę armii biorącej udział w bitwie i jej wartość
+zdolności przywódczych. Bez względu na wszystkie
+modyfikatory, podczas każdego rzutu gracz może rzucać
+maksymalnie pięcioma kośćmi.
+
+ROZSTRZYGANIE BITWY
+Bitwę rozstrzyga się w serii rund bitwy. Podczas każdej
+rundy obaj gracze postępują zgodnie z poniższymi
+instrukcjami:
+1)
+
+Zagrywają po karcie Bitwy (opcjonalnie).
+
+2)
+
+Wykonują swoje rzuty bitwy.
+
+3)
+
+Wykonują swoje przerzuty dowódców.
+
+4)
+
+Usuwają straty.
+
+5)
+
+Decydują, czy przerwać atak lub przeprowadzić
+odwrót.
+
+Każdą z tych czynności gracze wykonują jednocześnie
+(razem wykonują pierwsze polecenie, razem wykonują
+drugie polecenie itd.).
+
+Zagranie karty Bitwy
+Na początku każdej rundy bitwy każdy gracz może
+zagrać z ręki jedną kartę Wydarzenia jako kartę
+Bitwy.
+Najpierw atakujący ogłasza, czy zagra kartę Bitwy, a jeśli
+tak, wybiera odpowiednią kartę.
+Następnie swój zamiar zagrania karty ogłasza obrońca i jeśli
+chce to zrobić, wybiera odpowiednią kartę. Obrońca może
+zagrać kartę Bitwy nawet, jeśli atakujący nie zamierza tego
+zrobić.
+Gracze wybierają karty w sekrecie, a następnie jednocześnie
+je odkrywają. Należy pamiętać, że rewers zagrywanej karty
+jest zawsze widoczny dla przeciwnika.
+Gracze powinni dokładnie przeczytać treść karty Bitwy,
+zanim postanowią ją zagrać. Dotyczy to zwłaszcza
+jej warunków zagrania, modyfikatorów i sposobu
+zastosowania.
+
+

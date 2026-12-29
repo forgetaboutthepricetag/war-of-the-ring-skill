@@ -1,0 +1,175 @@
+{
+ "strings": "pl/strings.json",
+ "anchors": "pl/anchors.json",
+ "kartenzeilen": "pl/kartenzeilen.json",
+ "karten": "pl/karten.json",
+ "txt": "/home/claude/sym/txt_pl",
+ "card_src": [
+  "Karta Wydarzenia",
+  "Karta Sługi",
+  "Karta Towarzysza",
+  "Karta Bitwy"
+ ],
+ "faq_quote_only": false,
+ "faq_src": "Oficjalne FAQ v1.2 (Ares Games, 09.09.2014, tylko po angielsku), s. {n}: „{s}”",
+ "ex_repl": [
+  [
+   "Regelheft, Seite ",
+   "Instrukcja, s. "
+  ],
+  [
+   ", S. ",
+   ", s. "
+  ],
+  [
+   "Zusatz: Almanach (Roy & Ivar), Abschnitt",
+   "Uzupełnienie: Almanach kart (Roy & Ivar), rozdział"
+  ],
+  [
+   "Zusatz: Almanach (Roy &amp; Ivar), Abschnitt",
+   "Uzupełnienie: Almanach kart (Roy &amp; Ivar), rozdział"
+  ]
+ ],
+ "ex_sect_re": "rozdział „(.*?)“",
+ "ex_sect_sub": "rozdział „\\1”",
+ "alm_ed": "Almanach kart v98 (Roy & Ivar, po angielsku), zasada dodatkowa, brak w instrukcji",
+ "alm_url": "War of the Ring Card Almanac v98 (plik projektu)",
+ "alm_note": " (karta „Through a Day and a Night” A 12: oblężona armia nie może opuścić twierdzy)",
+ "q_sub": "„\\1”",
+ "official_file": "pl/official_de.json",
+ "reg": {
+  "Erebor": "Erebor",
+  "Ered Luin": "Ered Luin",
+  "Eisenberge": "Żelazne Wzgórza",
+  "Graue Anfurten": "Szara Przystań",
+  "Bruchtal": "Rivendell",
+  "Waldlandreich": "Leśne Królestwo",
+  "Lórien": "Lórien",
+  "Minas Tirith": "Minas Tirith",
+  "Dol Amroth": "Dol Amroth",
+  "Osgiliath": "Osgiliath",
+  "Pelargir": "Pelargir",
+  "Bree": "Bree",
+  "Carrock": "Samotna Skała",
+  "Thal": "Dale",
+  "Nordhöhen": "Północne Wzgórza",
+  "Auenland": "Shire",
+  "Edoras": "Edoras",
+  "Furten des Isen": "Brody na Isenie",
+  "Helms Klamm": "Helmowy Jar",
+  "Orthanc": "Orthank",
+  "Nördliches Dunland": "Północny Dunland",
+  "Südliches Dunland": "Południowy Dunland",
+  "Barad-Dûr": "Barad-Dûr",
+  "Dol Guldur": "Dol Guldur",
+  "Gorgoroth": "Gorgoroth",
+  "Minas Morgul": "Minas Morgul",
+  "Moria": "Moria",
+  "Gundabadberg": "Góra Gundabad",
+  "Nurn": "Nurn",
+  "Morannon": "Morannon",
+  "Weit-Harad": "Daleki Harad",
+  "Nah-Harad": "Bliski Harad",
+  "Nördliches Rhûn": "Północny Rhûn",
+  "Südliches Rhûn": "Południowy Rhûn",
+  "Umbar": "Umbar"
+ },
+ "hilfe": {
+  "typ": {
+   "Charakter": "Postać",
+   "Armee": "Armia",
+   "Rekrutierung": "Mobilizacja"
+  },
+  "sp": {
+   "B": "obaj",
+   "G": "Gondor",
+   "R": "Rohan",
+   "H": "Czarnoksiężnik z Angmaru",
+   "Sa": "Saruman"
+  },
+  "strat": "Karty Strategii",
+  "char": "Karty Postaci",
+  "combat": "Bitwa: ",
+  "mark": " *",
+  "no": "Nr",
+  "title": "Tytuł",
+  "type": "Typ<br><small>Gracz 3/4</small>",
+  "names_src": "Nazwy kart: oficjalne, jeśli występują w polskiej instrukcji; * = nazwa przetłumaczona z niemieckiego, nieoficjalna; typy kart: Instrukcja s. 23",
+  "none": "brak",
+  "fv": "Wolne Ludy",
+  "sh": "Cień",
+  "eff": "Efekt",
+  "cond": "Warunek",
+  "cards": "Karty",
+  "kampf_note": "<p><small>* = nazwa przetłumaczona, nieoficjalna. Warunki przetłumaczone z kart niemieckich, nie jest to oficjalny tekst polski.</small></p>",
+  "kampf_src": "Efekty bitwy kart Wydarzeń; zasady: Instrukcja s. 29",
+  "nat": {
+   "Zwerge": "Krasnoludy",
+   "Elben": "Elfy",
+   "Gondor": "Gondor",
+   "Der Norden": "Północ",
+   "Rohan": "Rohan",
+   "Isengart": "Isengard",
+   "Sauron": "Sauron",
+   "Südländer & Ostlinge": "Haradrimowie i Easterlingowie"
+  },
+  "regular": "Regularne",
+  "elite": "Elitarne",
+  "leader": "Dowódców",
+  "reinf": "Posiłki",
+  "fix_re": [
+   [
+    "\\b1 Reguläre\\b",
+    "1 Regularna"
+   ],
+   [
+    "\\b([234]) Reguläre\\b",
+    "\\1 Regularne"
+   ],
+   [
+    "\\b([5-9]|\\d\\d) Reguläre\\b",
+    "\\1 Regularnych"
+   ],
+   [
+    "\\b1 Elite\\b",
+    "1 Elitarna"
+   ],
+   [
+    "\\b([234]) Elite\\b",
+    "\\1 Elitarne"
+   ],
+   [
+    "\\b([5-9]|\\d\\d) Elite\\b",
+    "\\1 Elitarnych"
+   ],
+   [
+    "\\b1 Anführer\\b",
+    "1 Dowódca"
+   ],
+   [
+    "\\b([234]) Anführer\\b",
+    "\\1 Dowódców"
+   ],
+   [
+    "\\b([5-9]|\\d\\d) Anführer\\b",
+    "\\1 Dowódców"
+   ],
+   [
+    "\\b1 Nazgûl\\b",
+    "1 Nazgûl"
+   ],
+   [
+    "\\b([234]) Nazgûl\\b",
+    "\\1 Nazgûle"
+   ],
+   [
+    "\\b([5-9]|\\d\\d) Nazgûl\\b",
+    "\\1 Nazgûli"
+   ]
+  ],
+  "setup_src": "Instrukcja, Rozdział III, Przygotowanie armii s. 16/17",
+  "source": "Źródło: ",
+  "rulebook": "Instrukcja ",
+  "p": "s. "
+ }
+}

@@ -1,0 +1,97 @@
+38 • Wojna o Pierścień — Druga edycja
+
+Wyjątek: Kiedy gracz Wolnych Ludów przesuwa Drużynę
+Pierścienia za pomocą karty Wydarzenia, kość, która została
+wykorzystana, aby zagrać tę kartę, nie jest umieszczana na polu
+poszukiwań.
+Wszystkie kości akcji, które gracz Wolnych Ludów umieści na
+polu poszukiwań, powrócą do niego na początku następnej tury.
+
+USTALANIE MIEJSCA POBYTU DRUŻYNY
+PIERŚCIENIA
+Ponumerowane pola na torze Drużyny Pierścienia reprezentują dystans (mierzony w regionach), jaki Drużyna przebyła
+od swojego ostatniego znanego miejsca pobytu (regionu, w
+którym znajduje się figurka Powierników Pierścienia).
+Faktyczne miejsce pobytu Drużyny Pierścienia ustala się jedynie w dwóch przypadkach:
+1)
+
+Gracz Wolnych Ludów ujawni miejsce pobytu
+Drużyny, ALBO
+
+2)
+
+Poszukiwania Pierścienia się powiodą i Drużyna zostanie odkryta.
+
+W obu przypadkach figurkę Powierników Pierścienia należy
+przestawić na nowe miejsce pobytu, a znacznik postępów na
+torze Drużyny Pierścienia znów umieścić na polu „0”.
+Kiedy gracz przesuwa figurkę Powierników Pierścienia po
+planszy, nie może przekraczać czarnych granic (oznaczających nieprzekraczalny teren).
+Jeśli znacznik postępów Drużyny Pierścienia znajduje się na
+polu „0” toru Drużyny Pierścienia, gdy Drużyna zostanie
+ujawniona bądź odkryta, musi ona pozostać na w tym samym regionie (w związku z tym wcale się nie porusza).
+Pomiędzy ujawnieniem a odkryciem Drużyny Pierścienia
+istnieją znaczące różnice, które wymagają obszerniejszych
+wyjaśnień (patrz poniżej).
+
+Drużyna Pierścienia ujawnia swoje miejsce pobytu
+Jeśli Drużyna Pierścienia jest ukryta (znacznik postępów
+jest zwrócony „ukrytą” stroną ku górze), podczas fazy
+Drużyny Pierścienia gracz Wolnych Ludów może ujawnić
+jej miejsce pobytu.
+Zazwyczaj gracz Wolnych Ludów ujawnia miejsce pobytu Drużyny Pierścienia, ponieważ chce wyleczyć zepsucie
+Powierników Pierścienia w mieście lub twierdzy, chce aktywować Naród albo zagrać kartę Wydarzenia, która wymaga, aby
+Powiernicy Pierścienia znajdowali się w konkretnym miejscu.
+Kiedy gracz Wolnych Ludów ujawni miejsce pobytu Drużyny
+Pierścienia, może natychmiast przesunąć figurkę Powierników
+Pierścienia o maksymalnie tyle regionów (od ostatniego znanego miejsca pobytu), ile wskazuje liczba na polu toru Drużyny
+Pierścienia, na którym znajduje się znacznik postępów. Jeśli
+gracz chce, może przesunąć figurkę o mniejszą liczbę regionów
+lub pozostawić ją w miejscu, w którym znajduje się obecnie.
+
+Następnie gracz Wolnych Ludów przesuwa znacznik postępów na pole „0” toru Drużyny Pierścienia. Znacznik postępów
+Drużyny Pierścienia pozostaje zwrócony stroną „ukrytą” ku
+górze.
+Przykład: Podczas fazy Drużyny Pierścienia czwartej tury
+gry gracz Wolnych Ludów decyduje się ujawnić miejsce pobytu Drużyny Pierścienia. Ostatnim znanym miejscem pobytu Drużyny, a więc regionem, w którym znajduje się figurka
+Powierników Pierścienia, jest Rivendell. Znacznik postępów
+znajduje się na polu „5” toru Drużyny Pierścienia.
+Gracz przesuwa Powierników Pierścienia przez Brody na
+Bruinen, Hollin, Morię i Dolinę Mrocznej Strugi, kończąc
+ruch w Lórien. Znacznik postępów należy umieścić na polu
+„0” toru Drużyny Pierścienia. Drużyna Pierścienia wciąż
+jest ukryta, bezpieczna wśród złotych koron lasów Lórien.
+Jeśli Powiernicy Pierścienia otrzymali już jakieś punkty zepsucia, gracz mógłby teraz wyleczyć jeden z tych punktów
+(ponieważ Drużyna Pierścienia znajduje się w twierdzy
+Wolnych Ludów).
+Uwaga: Drużyna Pierścienia może swobodnie wkraczać do i opuszczać oblężone twierdze.
+
+Drużyna Pierścienia zostaje odkryta w wyniku poszukiwań Pierścienia
+Jeśli Drużyna Pierścienia jest ukryta, gracz Cienia może
+odkryć jej miejsce pobytu w wyniku udanych poszukiwań lub zagrywając pewne karty Wydarzeń.
+Kiedy Drużyna Pierścienia zostanie odkryta, należy odwrócić
+żeton postępów Drużyny Pierścienia na „odkrytą” stronę.
+Następnie gracz Wolnych Ludów musi przesunąć figurkę
+Powierników Pierścienia (tak jak opisano to w poprzednim
+akapicie), jednak taki ruch nigdy nie może się zakończyć w
+regionie zawierającym miasto lub twierdzę kontrolowaną przez
+Wolne Ludy.
+WAŻNE: Kiedy Drużyna Pierścienia zostanie odkryta, gracz Wolnych Ludów nie będzie mógł jej
+przesuwać, wykorzystując wynik „Postaci” kości
+akcji, dopóki nie zostanie na powrót ukryta.
+Co więcej, odkryta Drużyna Pierścienia jest podatna na niektóre z kart Wydarzeń Cienia, które mają za zadanie osłabić
+Powierników Pierścienia lub utrudnić Drużynie wyprawę.
+Przykład: Podczas drugiej tury gry udane poszukiwania
+ujawniają miejsce pobytu Drużyny Pierścienia. Ostatnim
+znanym miejscem pobytu Drużyny jest Rivendell,
+a znacznik postępów znajduje się na polu „5” toru
+Drużyny Pierścienia.
+Gracz Wolnych Ludów mógłby przesunąć Powierników
+Pierścienia przez Brody na Bruinen i Hollin do Morii,
+ale ruch do regionu Morii (gdzie znajduje się twierdza
+Cienia) zmusiłby gracza do wylosowania dodatkowego żetonu poszukiwań (patrz strona 39). W związku
+z tym gracz Wolnych Ludów decyduje się przesunąć
+Powierników Pierścienia przez Brody na Bruinen i
+Wysoką Przełęcz do Bramy Goblinów. Znacznik postępów należy umieścić na polu „0” toru Drużyny
+
+

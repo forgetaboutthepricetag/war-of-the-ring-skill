@@ -1,0 +1,123 @@
+22 • Wojna o Pierścień — Druga edycja
+
+Przykład: Aby gracz Wolnych Ludów mógł zagrać
+kartę Strategii „Ścieżki Wosów”, musi albo wykorzystać
+kość akcji, na której widnieje symbol Palantira (wynik
+„Wydarzenia”), albo kość akcji, na której widnieje
+symbol chorągwi (wynik „Armii”).
+
+R O Z D Z I A Ł V:
+
+K A RT Y W Y D A R Z E Ń
+arty Wydarzeń przedstawiają wiele szczęśliwych (i
+tragicznych) zdarzeń z Władcy Pierścieni, a także
+specjalne przedmioty, nieoczekiwane zajścia i
+alternatywne biegi wydarzeń.
+
+K
+
+Co więcej, gracze mogą korzystać z kart Wydarzeń podczas
+bitew, aby zapewnić sobie różne specjalne efekty. Kiedy
+karta Wydarzenia zostaje zagrana w celu wykorzystania jej
+zdolności bitwy, nazywa się ją kartą Bitwy.
+
+TALIE WYDARZEŃ
+Każdy gracz otrzymuje po dwie talie kart Wydarzeń:
+talię Strategii (oznaczoną symbolem chorągwi armii) i talię
+Postaci (oznaczoną symbolem miecza).
+
+Większość kart Wydarzeń odrzuca się tuż po rozpatrzeniu ich
+efektów.
+Efekty kart Wydarzeń zostały opisane na samych kartach.
+Często przed zastosowaniem efektu karty gracz musi spełnić
+jakiś warunek. Jeśli gracz nie spełnia w całości tego warunku, nie
+może zagrać danej karty.
+Zazwyczaj karty pozwalają graczom wykonywać akcje, które
+łamią podstawowe zasady gry. To celowy zabieg. Jednakże, gracz
+nadal musi brać pod uwagę wszystkie zasady, których treść karty
+w wyraźny sposób nie zastępuje.
+Niektóre wyjątki od zasad wykorzystują poniższe formuły:
+—
+
+Karty z talii Strategii zazwyczaj zapewniają graczom
+dodatkowe opcje wojskowe i polityczne, natomiast karty z
+talii Spotkań są często powiązane z Drużyną Pierścienia
+oraz działaniami Towarzyszy i Sług na mapie.
+
+DOBIERANIE KART WYDARZEŃ
+
+Przykład: Karta „Szaleństwo Denethora” zostaje
+odrzucona w chwili, kiedy Minas Tirith przestanie być
+oblężone.
+
+Podczas pierwszej fazy każdej tury (w tym podczas
+pierwszej tury) każdy z graczy musi dobrać po jednej
+karcie z każdej ze swoich talii.
+Gracze mogą też dobierać karty ze swoich talii podczas fazy
+Rozpatrywania akcji, wykorzystując jeden z wyników kości
+akcji (patrz strona 21).
+W dowolnym momencie gry każdy gracz może mieć na
+ręce maksymalnie sześć kart. Kiedy tylko przekroczy tę
+liczbę, musi natychmiast odrzucić nadmiarowe karty. Karty
+odrzuca się rewersami ku górze.
+Jeśli podczas gry któraś z talii zostanie wyczerpana,
+nie należy tasować stosu kart odrzuconych. Od tego
+momentu gracz nie będzie już mógł dobierać kart z danej
+talii (i w związku z tym, podczas fazy Odzyskiwania kości
+i dobierania kart Wydarzeń, będzie dobierał tylko jedną
+kartę z drugiej talii).
+
+ZAGRYWANIE KART WYDARZEŃ
+Podczas fazy Rozpatrywania akcji gracze mogą zagrywać karty
+Wydarzeń na dwa sposoby:
+1)
+
+wykorzystując wynik „Wydarzenia” z kości akcji (symbol
+Palantira)
+ALBO
+
+2)
+
+wykorzystując wynik kości akcji odpowiadający
+symbolem symbolowi w prawym górnym rogu karty.
+
+Jeśli na karcie napisano „Zagraj na stół”, nie należy
+jej odrzucać po zagraniu. Zamiast tego jej efekty będą
+trwać, dopóki nie zostaną spełnione szczególne warunki
+lub wymagania (wtedy karta zostanie odrzucona). Jeśli
+odrzucenie karty wymaga wykorzystania kości akcji,
+odrzucenie tej karty uważa się za akcję. Jeśli gracze
+przestaną spełniać warunki zagrania karty, należy ją
+natychmiast odrzucić.
+
+—
+
+Jeśli karta nakazuje graczowi „rekrutować” jednostki
+lub dowódców, odpowiednie jednostki lub dowódców
+pobiera się z dostępnych dla gracza posiłków.
+Szczegółowe zasady dotyczące kart Wydarzeń
+pozwalających na rekrutację znajdują się w akapicie
+„Wykorzystywanie kart Wydarzeń do mobilizacji wojsk”
+na stronie 27.
+
+Akcje nakazane przez kartę Wydarzenia są obowiązkowe.
+Jednakże może się zdarzyć, że efekty danej karty Wydarzenia
+nie mogą zostać w pełni wprowadzone w życie. W takim
+wypadku gracz nadal może zagrać taką kartę, a jej efekty należy
+wprowadzić w życie na tyle, na ile to możliwe.
+Przykład: Karta „Imrahil z Dol Amroth” pozwala
+graczowi Wolnych Ludów zrekrutować jednego dowódcę
+i jedną elitarną (lub regularną) jednostkę w Dol
+Amroth. Jeśli w posiłkach gracza Wolnych Ludów nie
+ma już żadnego dowódcy, gracz zrekrutowałby tylko
+elitarną (lub regularną) jednostkę.
+
+Karty Wydarzeń zmuszające do poniesienia strat
+Kilka kart wywołuje efekty, które mogą zmusić gracza do
+usunięcia z gry pewnych figurek. Jeśli efekt takiej karty
+wyeliminuje wszystkie jednostki danej armii, wszyscy dowódcy
+Wolnych Ludów, którzy towarzyszyli takiej armii, zostają
+natychmiast usunięci. Nazgûle, Towarzysze lub Sługi pozostają
+w danym regionie, chyba że z treści karty wynika co innego.
+
+

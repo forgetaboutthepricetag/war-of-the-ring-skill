@@ -1,0 +1,114 @@
+32 • Wojna o Pierścień — Druga edycja
+
+Jeśli atakująca armia przerwie atak, jednostki, które
+przetrwały, pozostają tam, gdzie znajdowały się w momencie
+rozpoczęcia bitwy.
+Jeśli obrońca zdecyduje się przeprowadzić odwrót, jego
+armia musi się natychmiast wycofać na sąsiedni wolny
+region. Jeśli nie ma takiego regionu, obrońca nie może
+zdecydować się na odwrót.
+Szczególne wyjątki:
+—
+Armia broniąca się w regionie zawierającym
+przyjazną twierdzę może na początku dowolnej
+rundy bitwy wycofać się do samej twierdzy. Taki ruch
+nazywa się „wycofaniem się do obleganej twierdzy”
+(patrz poniżej).
+—
+
+Oblężona armia nie może przeprowadzić odwrotu.
+
+—
+
+Jeśli w skład przeprowadzającej odwrót armii
+wchodzi postać o poziomie 0, postać ta pozostaje na
+tym regionie.
+
+Koniec bitwy
+Bitwa kończy się, kiedy atakujący przerwie atak, obrońca
+przeprowadzi odwrót albo gdy jedna lub obie armie zostaną
+całkowicie zniszczone.
+Jeśli broniąca się armia zostanie wyeliminowana lub
+przeprowadzi odwrót, atakujący może natychmiast
+przesunąć wszystkie lub część z jednostek biorących udział
+w bitwie do regionu, na którym toczyła się bitwa.
+
+ATAKOWANIE TWIERDZY
+Kiedy gracz atakuje wroga broniącego się w regionie, w którym
+znajduje się twierdza, obrońca musi, przed każdą rundą
+bitwy, zdecydować, czy zamierza wydać przeciwnikowi
+bitwę w polu, czy też wycofa się do obleganej twierdzy.
+
+Wydanie bitwy w polu
+Gracze rozgrywają bitwę w polu zgodnie z normalnymi
+zasadami.
+
+Wycofanie się do obleganej twierdzy
+Gdy tylko obrońca wycofa się do obleganej twierdzy,
+region, w którym znajduje się ta twierdza, zostaje oddany
+wrogowi – atakujący może natychmiast przesunąć swoją
+armię do takiego regionu.
+Jeśli atakująca armia wkroczy do takiego regionu, twierdzę
+uważa się za oblężoną, a bitwa się kończy.
+Uważa się, że od tego momentu broniące się jednostki
+znajdują się w samej twierdzy. Jeśli graczowi braknie
+miejsca, powinien przenieść swoje figurki na odpowiednie
+pole twierdzy znajdujące się przy brzegu planszy.
+W oblężonej twierdzy może znajdować się maksymalnie
+pięć jednostek (i dowolna liczba dowódców). Kiedy
+rozpoczyna się oblężenie, gracz musi usunąć wszystkie
+nadmiarowe jednostki (powyżej 5). Jednostki usunięte w
+ten sposób mogą w późniejszym czasie powrócić do gry jako
+posiłki (nie są więc usuwane jako straty).
+
+Jeśli atakująca armia wkroczy do regionu, w którym toczyła
+się bitwa, a w regionie tym znajduje się wroga twierdza, a
+w twierdzy znajdują się wrogie jednostki, twierdza
+ta zostaje oblężona (patrz akapit „Atakowanie twierdzy”
+poniżej).
+
+Oblężenie kończy się, kiedy atakująca armia opuści
+region albo gdy atakująca lub broniąca się armia zostanie
+całkowicie wyeliminowana.
+
+FORTYFIKACJE, MIASTA,
+TWIERDZE I OBLĘŻENIA
+
+Kiedy oblężenie zostanie zakończone, te z figurek obrońcy,
+które je przetrwały, powinny zostać z powrotem przesunięte
+z pola twierdzy do odpowiedniego regionu mapy.
+
+Podczas wielu bitew opisanych we „Władcy Pierścieni”
+armie broniły się w lub próbowały zdobyć fortece, brody,
+miasta i tym podobne miejsca. Dlatego też fortyfikacje,
+miasta i twierdze są jednym z kluczowych elementów
+Wojny o Pierścień. Poniżej znajdują się zasady odnoszące się
+do tego aspektu gry.
+
+ATAKOWANIE MIAST I FORTYFIKACJI
+Kiedy gracz atakuje wroga broniącego się w regionie, w
+którym znajduje się miasto lub fortyfikacja, podczas
+pierwszej rundy bitwy atakujący gracz musi wyrzucić „6”
+lub więcej (zamiast „5” lub więcej), aby uzyskać trafienia.
+Podczas późniejszych rund bitwy gracze stosują się do
+normalnych zasad.
+
+Podczas oblężenia region, w którym znajduje się twierdza,
+uważa się za wolny dla oblegającego gracza, natomiast sama
+twierdza pozostaje pod kontrolą gracza oblężonego.
+
+PRZEPROWADZANIE OBLĘŻENIA
+Kiedy twierdza zostanie oblężona, znajdująca się wewnątrz
+jej murów armia może zostać zaatakowana jedynie przez
+armię, która znajduje się w tym samym regionie co
+twierdza. Aby to zrobić, atakujący gracz musi wykorzystać
+kość akcji podczas fazy Rozpatrywania akcji, wydając im w
+ten sposób bitwę.
+Każdą bitwę wydaną oblężonej armii uważa się za atak na
+mury.
+Podczas ataku na mury atakujący gracz musi wyrzucić „6”
+lub więcej (zamiast „5” lub więcej), aby uzyskać trafienia,
+natomiast obrońca uzyskuje trafienia w normalny sposób,
+wyrzucając „5” lub więcej.
+
+

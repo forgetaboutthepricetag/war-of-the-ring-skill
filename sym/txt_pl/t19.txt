@@ -1,0 +1,118 @@
+Rozdział IV: Przebieg tury • 19
+
+S Y M B O L E KO Ś C I A K C J I
+Wolne Ludy
+
+Wola Zachodu
+
+akcja
+Postaci*
+
+akcja
+Armii*
+
+akcja
+Mobilizacji
+
+akcja
+Wydarzenia
+
+akcja
+Mobilizacji/
+Armii
+
+Specjalne
+akcje
+
+Cień
+
+Oko
+
+akcja
+Postaci
+
+akcja
+Armii
+
+akcja
+Mobilizacji
+
+akcja
+Wydarzenia
+
+akcja
+Mobilizacji/
+Armii
+
+Specjalne
+akcje
+
+* Uwaga: Kości akcji Wolnych Ludów posiadają po dwie ścianki z akcją „Postaci”.
+Na tych kościach akcja Armii pojawia się tylko na jednej ściance razem z akcją „Mobilizacji”.
+
+Zarówno gracz Cienia, jak i gracz Wolnych Ludów, straci
+dodatkową kość, jeśli odpowiadająca jej postać zostanie
+wyeliminowana.
+Kiedy gracz zyskuje lub traci kość akcji, ten zysk lub strata
+stanie się ważna od następnej tury: kość zostanie dodana lub
+usunięta z puli kości podczas fazy Odzyskiwania kości akcji i
+dobierania kart Wydarzeń następnej tury.
+
+PRZYDZIELANIE KOŚCI DO POSZUKIWAŃ I
+RZUT AKCJI
+Podczas fazy Przydzielania kości do poszukiwań gracz Cienia
+umieszcza na polu poszukiwań tyle kości akcji, ile chce
+przeznaczyć na poszukiwania Pierścienia.
+Jeśli pod koniec poprzedniej tury na polu poszukiwań
+znajdowała się jedna lub więcej kości akcji Wolnych
+Ludów, gracz musi umieścić na polu poszukiwań
+przynajmniej 1 kość.
+Gracz może umieścić na polu poszukiwań maksymalnie
+tyle kości, ilu obecnie znajduje się Towarzyszy w
+Drużynie Pierścienia (należy zwrócić uwagę, że
+Powiernicy Pierścienia nie są uważani za Towarzyszy
+i nie bierze się ich pod uwagę, sprawdzając powyższe
+maksimum).
+Gracz Cienia może jednak zawsze umieścić na polu poszukiwań
+co najmniej jedną kość, nawet jeśli wszyscy Towarzysze opuścili
+Drużynę Pierścienia.
+Gracz Cienia nie rzuca kośćmi, które umieścił na polu
+poszukiwań, rzuca natomiast wszystkimi pozostałymi kośćmi
+w swojej puli. Następnie, jeśli uzyskał jakieś wyniki „Oka”,
+umieszcza je natychmiast na polu poszukiwań.
+Gracz Wolnych Ludów rzuca po prostu całą swoją pulą kości akcji.
+
+WYKORZYSTYWANIE KOŚCI AKCJI
+Rozpoczynając od gracza Wolnych Ludów, gracze
+naprzemiennie wybierają po jednej ze swoich kości
+akcji i natychmiast rozpatrują akcję wynikającą z
+uzyskanego na niej wyniku.
+Każda kość akcji posiada pewien zestaw symboli,
+odpowiadający różnym możliwym akcjom. Akcje
+zostały opisane w dalszej części tej instrukcji, a także
+podsumowane w „Tabeli kości akcji” (patrz strona 20; tabela
+znajduje się również na arkuszach pomocy graczy).
+Kiedy gracz wykona odpowiednią akcję, odpowiadającą jej
+kość uważa się za „wykorzystaną” i odkłada na bok – gracz
+będzie mógł z niej skorzystać dopiero podczas następnej
+tury.
+Jedyny wyjątek od tej zasady stanowi sytuacja, w której
+gracz Wolnych Ludów wykorzystuje kość akcji, aby
+przesunąć Drużynę Pierścienia. W takim wypadku, po
+wykonaniu odpowiedniej akcji, zamiast okładać daną
+kość na bok, umieszcza ją na polu poszukiwań (należy
+pamiętać, że kość ta wróci do gracza Wolnych Ludów
+podczas fazy Odzyskiwania kości akcji i dobierania kart
+Wydarzeń następnej tury).
+Jeśli gracz posiada mniej niewykorzystanych kości akcji niż
+jego przeciwnik (zazwyczaj gracz Wolnych Ludów będzie
+posiadał mniej kości akcji od gracza Cienia), może spasować
+swoją kolejkę, pozwalając przeciwnikowi na wykonanie
+kolejnej akcji.
+Gracz może też zdecydować się pominąć swoją akcję. W
+takim wypadku odrzuca jedną ze swoich kości akcji bez
+żadnego efektu (gracz nie wykorzystuje jej wyniku).
+Pominięcie akcji nie jest tożsame z pasowaniem (opisanym
+w innej części tej instrukcji).
+
+

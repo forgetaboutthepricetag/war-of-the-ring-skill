@@ -1,0 +1,124 @@
+Rozdział IX: Poszukiwania Pierścienia • 43
+
+BRZEMIĘ PIERŚCIENIA
+
+—
+
+Kiedy gracz Wolnych Ludów próbuje przesunąć
+Drużynę Pierścienia podczas fazy Rozpatrywania akcji,
+nie należy rzucać kośćmi poszukiwań. Zamiast tego
+gracz Cienia automatycznie losuje jeden żeton z puli
+poszukiwań. Gracze rozpatrują efekty tego żetonu
+tak, jakby poszukiwania zakończyły się sukcesem, z
+poniższymi zmianami:
+
+Zepsucie odzwierciedla fizyczną, duchową i moralną walkę
+Powierników Pierścienia.
+Za każdym razem, kiedy Pierścień zostaje wykorzystany, aby
+zapobiec efektom poszukiwania lub w wyniku zagrania jakiejś
+karty Wydarzenia, wzrasta zepsucie Powierników Pierścienia.
+Jeśli Powiernicy Pierścienia odpoczywają w przyjaznym mieście
+lub twierdzy albo gracz Wolnych Ludów wykorzysta pewne
+specjalne zdolności albo zagra odpowiednie karty Wydarzeń,
+zepsucie Powierników Pierścienia spada.
+Za każdym razem, kiedy zepsucie wzrasta lub spada, gracz
+Wolnych Ludów przesuwa znacznik zepsucia na torze
+Drużyny Pierścienia, aby to odzwierciedlić.
+Jeśli w dowolnym momencie gry znacznik zepsucia dotrze na
+pole „12” toru Drużyny Pierścienia, gracz Wolnych Ludów natychmiast przegrywa grę.
+
+DRUŻYNA PIERŚCIENIA W MORDORZE
+W Mordorze moc Czarnego Władcy jest najpełniejsza, a brzemię
+Pierścienia staje się cięższe z każdym krokiem. Tor Mordoru to
+ostatnia część wyprawy, której celem jest zniszczenie Jedynego
+Pierścienia.
+Tor składa się z pól naniesionych na region Gorgoroth. Należy
+zauważyć, że te pola nie są faktycznym elementem tego regionu.
+Kiedy Drużyna Pierścienia porusza się po torze Mordoru, nie znajduje się w regionie Gorgoroth ani też w żadnym innym regionie.
+Jeśli podczas fazy Drużyny Pierścienia, Drużyna znajduje się w
+Minas Morgul lub Morannon, gracz Wolnych Ludów może
+zdecydować się wejść do Mordoru. W takim wypadku natychmiast stosuje się do następujących poleceń (jeśli to konieczne, po
+całkowitym rozpatrzeniu ujawnienia miejsca pobytu Drużyny
+Pierścienia):
+1)
+
+2)
+
+Specjalne zasady
+Kiedy Drużyna Pierścienia znajduje się na torze Mordoru, graczy obowiązują poniższe specjalne zasady:
+—
+
+Towarzysze znajdujący się w Drużynie Pierścienia nie
+mogą się już od niej odłączyć – ani na skutek wykorzystania kości akcji, ani wyniku efektu specjalnej zdolności lub karty Wydarzenia. Każde działanie, które w
+normalnych okolicznościach odłączyłoby Towarzysza
+od Drużyny, zamiast tego usuwa go z gry.
+
+Jeśli wylosowany żeton posiada symbol „Oka”,
+ciężar brzemienia jest równy liczbie kości
+na polu poszukiwań (w tym kości Wolnych
+Ludów umieszczonych tam wcześniej w wyniku
+wcześniejszych ruchów Drużyny Pierścienia
+podczas tej tury).
+
+—
+
+Kiedy Drużyna Pierścienia porusza się po torze
+Mordoru, przesuwa się zazwyczaj o jedno pole
+do przodu. Jeśli jednak na wylosowanym żetonie
+znajduje się symbol „zatrzymania”, Drużyna
+pozostaje na obecnym polu i nie porusza się do
+przodu.
+
+—
+
+Aby poruszać się po torze Mordoru, Drużyna
+Pierścienia nadal musi być ukryta. Jeśli Drużyna jest
+odkryta, gracz Wolnych Ludów musi wykorzystać
+wynik „Postaci” kości akcji, aby ponownie ją ukryć.
+
+—
+
+Jeśli faza Rozpatrywania akcji dobiega końca, a
+podczas tej tury gracz Wolnych Ludów nie spróbował
+poruszyć się Drużyną Pierścienia lub ukryć jej na torze
+Mordoru, zepsucie Powierników Pierścienia wzrasta
+automatycznie o jeden.
+
+—
+
+Jeśli Drużyna Pierścienia pokona wszystkie pięć pól
+toru Mordoru i dotrze do Szczelin Zagłady, gracz
+Wolnych Ludów wygrywa grę (chyba że zepsucie
+Powierników Pierścienia wynosi 12, patrz strona 44).
+
+Gracz umieszcza figurkę Powierników Pierścienia na pierwszym polu toru Mordoru (oznaczonym elfią cyfrą „0”). Od
+tego momentu uważa się, że Drużyna Pierścienia znajduje
+się „na torze Mordoru”. Gracz nie będzie już przesuwał
+znacznika postępów na torze Drużyny Pierścienia, ale nadal służy on do zaznaczania, czy Drużyna jest ukryta czy
+też została odkryta.
+Gracze tworzą nową pulę poszukiwań – wszystkie wcześniej wylosowane żetony z symbolem „Oka”, a także specjalne żetony wprowadzone do gry za pośrednictwem kart
+Wydarzeń należy umieścić w puli. Do puli nie należy dodawać żetonów, które zostały trwale usunięte z gry.
+
+—
+
+TO R M O R D O R U
+
+—
+
+Toru Mordoru nie uważa się za element
+regionu Gorgoroth.
+
+—
+
+Kiedy Drużyna Pierścienia wkracza do
+Mordoru, figurkę Powierników Pierścienia
+umieszcza się na pierwszym polu toru.
+
+—
+
+Jeśli Drużyna Pierścienia wejdzie do Szczelin
+Zagłady, a zepsucie Powierników Pierścienia
+jest mniejsze od 12, gracz Wolnych Ludów
+wygrywa.
+
+

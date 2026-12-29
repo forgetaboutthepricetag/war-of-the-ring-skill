@@ -1,0 +1,125 @@
+30 • Wojna o Pierścień — Druga edycja
+
+Jeśli z treści karty nie wynika nic innego, jej efekt należy
+zastosować tylko do obecnej rundy bitwy.
+
+—
+
+Gracze zawsze odrzucają karty Bitwy, gdy tylko obecna
+runda walki dobiegnie końca.
+
+Gracz nie bierze pod uwagę modyfikatorów do rzutu
+bitwy, wynikających z karty Bitwy, którą zagrał jego
+przeciwnik.
+
+—
+
+Czas zastosowania efektów kart Bitwy
+Dokładny czas zastosowania efektów karty Bitwy powinien
+dość jasno wynikać z treści karty.
+
+Poniesione straty są usuwane natychmiast, gdyż nie
+ma na nie wpływu efekt karty Bitwy zagranej przez
+przeciwnika.
+
+Rzut bitwy
+
+Jeśli pojawią się co do tego jakiekolwiek wątpliwości, o
+kolejności rozpatrzenia kart decyduje wartość inicjatywy
+znajdująca się w lewym dolnym rogu karty: kartę o niższej
+wartości należy rozpatrzyć wcześniej.
+Przykład: Gracz Cienia jest atakującym i
+zagrywa kartę „Zguba Durina”, która pozwala
+mu wykonać specjalny atak przed rozpoczęciem
+normalnej bitwy (inicjatywa: 2). Gracz Wolnych
+Ludów zagrał kartę „Zwiadowcy”, która pozwala
+mu przeprowadzić odwrót armii, zanim rozpocznie
+się normalna bitwa (inicjatywa: 1). „Zwiadowcy”
+posiadają niższą wartość inicjatywy, dlatego armia
+Wolnych Ludów zdąży przeprowadzić odwrót,
+zanim specjalny atak wynikający z karty „Zguby
+Durina” stanie się możliwy. Następnie gracze
+odrzucą obie karty.
+Jeśli obie karty posiadają tę samą wartość inicjatywy, jako
+pierwszą zawsze rozpatruje się kartę obrońcy.
+Warunki zagrania kart Bitwy
+—
+Niektóre karty Bitwy posiadają konkretne warunki
+(zaznaczone pogrubioną czcionką pod nazwą karty
+Bitwy), które muszą zostać spełnione, aby dana karta
+mogła zostać zagrana. Na przykład, niektóre karty
+można zagrać jedynie, jeśli w bitwie bierze udział
+przyjazna elitarna jednostka.
+—
+
+Wiele kart wymaga od gracza, aby „poświęcił”
+swoje zdolności przywódcze. Zwrot ten oznacza, że
+podczas danej rundy wskazana figurka (lub figurki),
+której zdolności przywódcze są poświęcane, nie jest
+uważana za dowódcę (dla celów ustalenia wartości
+zdolności przywódczych armii). Gracz nie może
+poświęcić zdolności przywódczych figurki, jeśli jej
+zdolności przywódcze zostały już z jakiegoś powodu
+anulowane.
+
+Ataki wynikające z kart Bitwy
+Niektóre karty Bitwy pozwalają graczom wykonać
+dodatkowy atak przed normalnym rzutem bitwy (krok
+drugi) albo po usunięciu strat (krok czwarty). Jeśli z danej
+karty nie wynika nic innego, podczas tego rzutu gracz
+musi uzyskać taki sam wynik trafienia, jak podczas rzutu
+bitwy. Ataki wynikające z kart Bitwy przebiegają w ten sam
+sposób, co rzuty bitwy (patrz poniżej) z uwzględnieniem
+trzech wyjątków:
+—
+
+Gracz nigdy nie wykonuje przerzutu dowódców.
+
+Podczas tego kroku każdy z graczy rzuca
+tyloma kośćmi bitwy, ile wynosi siła jego armii
+(maksymalnie pięcioma kośćmi).
+Każdą kość, na której gracz uzyska wynik „5” lub „6”,
+uważa się za trafienie. Efekty kart Bitwy, twierdze, miasta
+i fortyfikacje mogą podnosić lub obniżać wynik wymagany
+do uzyskania trafienia.
+
+Przerzut dowódców
+Kiedy obaj gracze wykonają swój rzut bitwy, każdy
+z nich może ponownie rzucić tyloma kośćmi, na
+których nie uzyskał trafienia, ile wynoszą zdolności
+przywódcze jego armii (maksymalnie pięcioma
+kośćmi). Takie poprawienie rzutu bitwy nazywa się
+przerzutem dowódców.
+Aby uzyskać trafienie podczas przerzutu dowódców, gracz
+musi uzyskać taki sam wynik, jaki był wymagany podczas
+rzutu bitwy (chyba że w grę wchodzi jakiś efekt karty
+Bitwy).
+Przykład: Gracz posiada w bitwie pięć jednostek i
+trzech dowódców. Siła jego armii wynosi więc 5, a
+zdolności przywódcze 3. Gracz wykonuje rzut bitwy,
+rzucając pięcioma kośćmi. Uzyskuje wyniki „1”,
+„3”, „5”, „5” i „6” (razem trzy trafienia). Jego
+zdolności przywódcze wynoszą 3, ale nie uzyskał
+trafienia jedynie na dwóch kościach, więc tylko te
+kości może przerzucić. Gracz bierze te dwie kości i
+ponownie nimi rzuca. Tym razem uzyskuje jedno
+trafienie. Razem gracz uzyskał cztery trafienia.
+
+Modyfikatory rzutów
+Gracze mogą modyfikować rzuty walki i przerzut
+dowódców zagrywanymi kartami lub specjalnymi
+zdolnościami postaci. Modyfikatory używają zwrotów
+„dodaj 1”, „dodaj 2” itd.
+Gracz dodaje modyfikator do wyników na kościach,
+a następnie porównuje tak zmodyfikowane wyniki
+z wynikiem wymaganym do uzyskania trafienia.
+Modyfikatory mogą być sumowane, więc aby ustalić
+całkowity modyfikator gracz musi je zsumować.
+Przykład: Jeśli gracz doda jeden do wyników kości
+z rzutu bitwy, uzyska trafienie na wynikach „4”,
+„5” i „6”, a nie tylko na „5” i „6”.
+Zazwyczaj efekty kart Bitwy nakazują graczom
+zmodyfikować jedynie rzut bitwy albo przerzut dowódców
+albo oba te rzuty.
+
+

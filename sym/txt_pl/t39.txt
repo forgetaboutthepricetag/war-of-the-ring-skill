@@ -1,0 +1,99 @@
+Rozdział VIII: Drużyna Pierścienia • 39
+
+Pierścienia, stroną „odkrytą” ku górze. Zanim Drużyna
+Pierścienia będzie mogła znów się ruszyć, będzie musiała
+się ukryć.
+
+Drużyna Pierścienia w twierdzy Cienia
+Kiedy Drużyna Pierścienia zostanie odkryta, gracz Wolnych
+Ludów wytycza jej ścieżkę z ostatniego znanego miejsca pobytu. Jeśli podczas tego ruchu Drużyna przesuwa się przez, wychodzi z, wkracza do, lub pozostaje w twierdzy Cienia kontrolowanej
+przez gracza Cienia, gracz ten musi natychmiast wylosować
+żeton poszukiwań, tak jakby poszukiwania zakończyły się
+sukcesem.
+Gracz losuje ten żeton poszukiwań tylko, jeśli Drużyna
+Pierścienia zostanie odkryta przez gracza Cienia. Co więcej, to
+tylko jeden z efektów udanych poszukiwań. Zasady działania
+żetonów poszukiwań opisano szczegółowo na stroni 40.
+
+UKRYWANIE DRUŻYNY PIERŚCIENIA
+Gracz Wolnych Ludów może wykorzystać wynik „Postaci”
+kości akcji podczas fazy Rozpatrywania akcji (lub zagrać odpowiednią kartę Wydarzenia), aby odwrócić żeton postępów
+Drużyny Pierścienia na „ukrytą” stronę.
+
+W trakcie większości gier Drużyna Pierścienia prędzej
+czy później dotrze do regionu Morannon lub Minas
+Morgul, aby rozpocząć ostatni etap wędrówki do Góry
+Przeznaczenia (patrz akapit „Drużyna Pierścienia w
+Mordorze” na stronie 43), Drużyna musi się znajdować w
+jednym z tych regionów podczas fazy Drużyny Pierścienia.
+
+ODŁĄCZANIE TOWARZYSZY OD
+DRUŻYNY PIERŚCIENA
+Uważa się, że Towarzysze znajdujący się na polu Drużyny
+Pierścienia przebywają w tym samym regionie, co Powiernicy
+Pierścienia.
+Gracz Wolnych Ludów może odłączyć od Drużyny
+Pierścienia jednego Towarzysza (lub grupę Towarzyszy)
+podczas fazy Rozpatrywania Akcji, wykorzystując do tego
+celu wynik „Postaci” kości akcji. Gracz nie może tego zrobić tylko wtedy, gdy Drużyna Pierścienia znajduje się w
+Mordorze (tam jest to zakazane, patrz strona 43).
+Kiedy gracz odłącza Towarzysza od Drużyny Pierścienia, jego figurkę należy przesunąć z pola Drużyny Pierścienia na mapę.
+
+Należy zwrócić uwagę, że wykorzystanie wyniku „Postaci” kości akcji, aby ukryć Drużynę Pierścienia, nie pozwala graczowi
+jednocześnie nią poruszyć (wykorzystana kość nie trafia na
+pole poszukiwań). Jeśli gracz Wolnych Ludów chce poruszyć
+ponownie ukrytą Drużynę, musi na ten cel wykorzystać inny
+wynik „Postaci” podczas którejś z kolejnych akcji.
+
+Towarzysz może się przesunąć maksymalnie o tyle regionów, ile
+wynosi suma wartości pola na torze Drużyny Pierścienia, na którym znajduje się znacznik postępów, i poziomu tego Towarzysza.
+
+Gracze powinni pamiętać, że Drużyna Pierścienia może się poruszać tylko, kiedy jest ukryta.
+
+Ruch odłączonych Towarzyszy podlega tym samym zasadom,
+co ruch innych postaci, tak jak opisano to na stronie 24. Jeśli
+Towarzysz zostanie odłączony od Drużyny, kiedy figurka
+Powierników Pierścienia znajduje się w regionie zawierającym
+oblężoną twierdzę kontrolowaną przez Wolne Ludy, Towarzysz ten
+trafi do twierdzy i nie będzie mógł jej opuścić.
+
+LECZENIE POWIERNIKÓW PIERŚCIENIA
+Brzemię Pierścienia jest ciężkie. Powiernicy Pierścienia mogą
+znaleźć odrobinę ukojenia, jeśli wypoczną w odpowiednim
+sanktuarium.
+Podczas fazy Drużyny Pierścienia gracz może ujawnić Drużynę
+w regionie, w którym znajduje się miasto lub twierdza Wolnych
+Ludów nie znajdujące się pod kontrolą wroga, aby natychmiast wyleczyć jeden punkt zepsucia (do minimum 0). Gracz
+Wolnych Ludów cofa znacznik zepsucia na torze Drużyny
+Pierścienia na odpowiednie pole.
+Jeśli Drużyna Pierścienia pozostanie w mieście lub twierdzy
+przez kilka tur, gracz może ją ujawniać podczas każdej kolejnej
+fazy Drużyny Pierścienia, aby za każdym razem wyleczyć jeden
+punkt zepsucia.
+
+WKRACZANIE DO MORDORU
+Mordor to kraina Czarnego Władcy. Jej góry są niemal
+niemożliwe do zdobycia, a przełęcze dobrze strzeżone. W
+związku z tym, wewnątrz Mordoru nie bierze się pod uwagę
+pewnych zasad dotyczących Drużyny Pierścienia.
+
+Jeśli gracz Wolnych Ludów odłączył grupę Towarzyszy, przesuwa
+ich figurki wspólnie do jednego regionu. W takim wypadku bierze
+pod uwagę najwyższy poziom Towarzysza w grupie.
+
+Kiedy gracz Wolnych Ludów odłącza Towarzyszy, z pola Drużyny
+usuwa też ich żetony, a z talii Drużyny Pierścienia karty Postaci.
+Przykład: Ostatnie znane miejsce pobytu Drużyny
+Pierścienia to Rivendell, a znacznik postępów znajduje
+się obecnie na polu „5” toru Drużyny Pierścienia. Gracz
+Wolnych Ludów decyduje się odłączyć od Drużyny
+Legolasa (poziom 2) i Meriadoka (poziom 1) jako grupę.
+Legolas i Meriadok mogą się przesunąć maksymalnie o 7
+(5+2) regionów od Rivendell. Gracz decyduje się przesunąć ich do Leśnego Królestwa.
+Jeśli od Drużyny Pierścienia zostanie odłączony przewodnik
+Drużyny, jeden z pozostałych w Drużynie Towarzyszy o najwyższym poziomie staje się nowym przewodnikiem. Jeśli Drużynę
+opuścili wszyscy Towarzysze, przewodnikiem zostaje Gollum.
+Jeśli Towarzysz opuści Drużynę Pierścienia, nigdy nie
+może już do niej powrócić.
+
+

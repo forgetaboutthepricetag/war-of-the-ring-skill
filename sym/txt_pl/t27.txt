@@ -1,0 +1,123 @@
+Rozdział VI: Armie i bitwy • 27
+
+OGRANICZENIA REKRUTACJI
+—
+
+Kiedy gracz rekrutuje dwie figurki (jednostki i/lub
+dowódców), wykorzystując wynik „Mobilizacji”
+kości akcji, te dwie figurki muszą zostać umieszczone
+w dwóch różnych osadach.
+
+—
+
+Gracz nie może rekrutować jednostek w osadzie,
+która została przejęta przez wroga (tj. obecnie
+znajdują się w niej jednostki wroga lub w jej regionie
+spoczywa wrogi znacznik kontroli).
+
+—
+
+Gracz nie może rekrutować jednostek w oblężonej
+przez wroga twierdzy (patrz strony 31-32), chyba że
+rekrutuje je kartą Wydarzenia.
+
+—
+
+Posiłki są ograniczone liczbą dostępnych figurek.
+Oznacza to, że jeśli w grze znajdują się już
+wszystkie figurki danego rodzaju, gracz nie może
+już rekrutować kolejnych takich figurek. Jednostki
+Cienia i Nazgûle, które zostaną usunięte z gry
+jako straty, wracają do puli dostępnych posiłków
+(co pozwala na niemal nieustanne rekrutowanie
+nowych wojsk). Wszystkie wyeliminowane postacie
+(w tym Sługi Cienia), a także jednostki i dowódcy
+Wolnych Ludów zostają trwale usunięte z gry –
+gracze powinni je odkładać na specjalnie wydzielone
+miejsce dla figurek poniesionych w ramach strat
+(na przykład do pudełka). Gracze nie mogą już
+rekrutować tych figurek.
+
+WYKORZYSTYWANIE KART WYDARZEŃ DO
+REKRUTACJI WOJSK
+Kiedy gracz rekrutuje jednostki za pośrednictwem efektu
+karty Wydarzenia, musi się stosować do wszystkich
+normalnych ograniczeń, z poniższymi wyjątkami:
+—
+
+—
+
+Jeśli karta pozwala graczowi rekrutować wojska
+danego Narodu, to może on je rekrutować nawet,
+jeśli Naród ten nie znajduje się jeszcze w „stanie
+wojny”.
+Jeśli karta pozwala graczowi rekrutować wojska
+w regionie zawierającym twierdzę, to może on je
+rekrutować nawet, jeśli twierdza ta jest oblężona. To
+jedyny taki wyjątek – w pozostałych przypadkach,
+jeśli karta Wydarzenia pozwala graczowi rekrutować
+jednostki w konkretnym regionie (lub regionach),
+gracz podlega normalnym ograniczeniom i nie może
+dokonać rekrutacji, jeśli dany region nie jest wolny.
+Przykład: Karta „Jeźdźcy Theodena” pozwala
+graczowi rekrutować wojska w regionie Rohanu,
+w którym znajduje się dowolny Towarzysz. Jeśli
+we Wschodnim Emnet znajduje się Towarzysz, ale
+przebywają tam też jednostki wroga, gracz nie
+mógłby dokonać tej rekrutacji.
+
+RUCH AMRII
+PORUSZANIE ARMII
+Podczas fazy Rozpatrywania akcji gracze mogą
+przesuwać armie na planszy. Mogą to robi na jeden
+z trzech sposobów: wykorzystując wynik „Armii”
+kości akcji, wykorzystując wynik „Postaci” kości akcji
+(jeśli w poruszającej się armii znajduje się dowódca
+lub postać) albo zagrywając kartę Wydarzenia, która
+pozwala na poruszanie armiami.
+Gracz wykorzystujący wynik „Armii” kości akcji, może
+przesunąć dwie różne armie, nie może jednak przesunąć
+dwa razy tej samej armii.
+Gracz wykorzystujący wynik „Postaci” kości akcji, może
+przesunąć jedną armię zawierającą przynajmniej
+jednego dowódcę lub postać.
+Aby poruszyć się armią, gracz przesuwa po prostu wybrane
+jednostki do sąsiedniego regionu.
+
+Dzielenie armii
+Gracz nie musi przesuwać wszystkich jednostek
+wchodzących w skład danej armii. Jeśli gracz przesunie do
+sąsiedniego regionu tylko część jednostek, podzieli ją na
+dwie różne armie.
+Dowódcy Wolnych Ludów nigdy nie mogą się znajdować w
+regionie, w którym nie ma też przyjaznych jednostek, więc
+jeśli poruszająca się armia całkowicie opuści dany region,
+wszyscy znajdujący się tam dowódcy muszą za nią podążyć.
+Jeśli armia zostanie podzielona, dowódcy mogą pozostać w
+danym regionie lub poruszyć się wraz z maszerującą armią.
+Jeśli gracz wykorzystuje wynik „Postaci” kości akcji, aby
+wykonać swój ruch, a następnie dzieli armię, przynajmniej
+jeden z dowódców musi towarzyszyć poruszającym się
+jednostkom.
+Należy pamiętać, że postacie (Towarzysze i Sługi) oraz
+Nazgûle nie muszą przesuwać się z armią, której do tej
+pory były częścią, i mogą pozostawać w danym regionie
+same – chyba że gracz wykorzystał je do wykonania ruchu
+wynikiem „Postaci” kości akcji.
+
+Ograniczenia ruchu
+—
+
+Gracz wybiera, którymi jednostkami (a także
+dowódcami i postaciami) zamierza się poruszyć. W
+ramach jednej akcji każda figurka może się poruszyć
+tylko raz (dotyczy to również ruchu wynikającego
+z karty Wydarzenia, chyba że treść karty wskazuje
+na co innego). Gracz nie może więc jedną akcją
+przesunąć armii do regionu, w którym znajduje się
+już przyjazna armia (łącząc obie armie w jedną),
+a następnie poruszyć tę armię drugim ruchem
+wynikającym z tej akcji, gdyż w ten sposób figurki
+z pierwszej armii zostałyby poruszone dwukrotnie.
+
+
