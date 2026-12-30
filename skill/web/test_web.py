@@ -10,8 +10,8 @@ PAGE = ('<!doctype html><meta charset="utf-8"><body><div id="wotr" data-lang="%s
 class H(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *a): pass
     def do_GET(self):
-        if self.path == "/test.html":
-            b = (PAGE % LANG).encode(); self.send_response(200); self.send_header("Content-Type", "text/html; charset=utf-8")
+        if self.path.startswith("/test.html"):
+            v = self.path.partition("?")[2]; b = (PAGE.replace(' data-lang="%s"', "") if v == "auto" else PAGE % (v or LANG)).encode(); self.send_response(200); self.send_header("Content-Type", "text/html; charset=utf-8")
             self.send_header("Content-Length", str(len(b))); self.end_headers(); self.wfile.write(b); return
         super().do_GET()
 
@@ -82,10 +82,24 @@ def main(n_rand):
                     stats["symbol_bilder"] += 1
                     if not all(imgs): errs.append(f"Bild nicht geladen: {t[:80]}")
                 bs = pg.evaluate("[...document.querySelectorAll('#wotr button')].map(b=>b.textContent)")
-                pref = [b for b in bs if b not in X["nav"]]
+                pref = [b for b in bs if b not in X["nav"] and "Language: " not in b]
                 pick = random.choice(pref or bs)
                 pg.locator("#wotr button").nth(bs.index(pick)).click(); pg.wait_for_timeout(15)
             ok += 1
+        # 5 Sprachauswahl: Umschalten in jede Sprache, danach Daten der Zielsprache
+        names = dict(de="Deutsch", en="English", it="Italiano", es="Español", pt="Português (Brasil)", pl="Polski")
+        load()
+        for c, n in names.items():
+            pg.locator("#wotr button", has_text="Language: ").click(); pg.wait_for_timeout(30)
+            check(pg.locator("#wotr button:not(.nav)").count() == 6, "Sprachliste unvollständig")
+            click(n); pg.wait_for_selector("#wotr button:has-text('Language: ')")
+            check(f"Language: {n}" in q() and L[c]["setup"] in q(), "Umschalten " + c)
+            click(L[c]["setup"]); click("2" + L[c]["pl"]); check(L[c]["done"] in q(), "Aufbau nach Umschalten " + c)
+            load() if c == LANG else (click(L[c]["nav"][0]), click(L[c]["nav"][0]))
+        # 6 Startsprache: data-lang vor Browsersprache, unbekannt = Englisch
+        for loc, v, want in (("pl-PL", "auto", "pl"), ("pt-BR", "auto", "pt"), ("fr-FR", "auto", "en"), ("de-DE", "it", "it"), ("de-DE", "fr", "en"), ("de-DE", "pt-BR", "pt")):
+            cx = br.new_context(locale=loc); g = cx.new_page(); g.goto(url + "?" + v); g.wait_for_selector("#wotr button")
+            check(f"Language: {names[want]}" in g.inner_text("#wotr"), f"Startsprache {loc}/{v}"); cx.close()
         br.close()
     s.shutdown()
     print(f"Web-Test {LANG}:", ok, "ok |", stats, "| Fehler:", len(errs))

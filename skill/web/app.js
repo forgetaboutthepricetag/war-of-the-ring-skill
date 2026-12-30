@@ -2,7 +2,7 @@
 const SCRIPT = document.currentScript || [...document.querySelectorAll('script[src]')].find(x => /\/web\/app\.js/.test(x.src));
 const BASE = SCRIPT.src.replace(/app\.js(\?.*)?$/, '');
 const ROOT = document.getElementById('wotr') || SCRIPT.parentElement;
-const LANG = (ROOT.dataset && ROOT.dataset.lang) || SCRIPT.dataset.lang || 'de';
+const LANGS = [['de', 'Deutsch', 'Sprache / Language'], ['en', 'English', 'Language'], ['it', 'Italiano', 'Lingua / Language'], ['es', 'Español', 'Idioma / Language'], ['pt', 'Português (Brasil)', 'Idioma / Language'], ['pl', 'Polski', 'Język / Language']];
 const UI = {
   de: { back: 'Zurück', restart: 'Neu starten', ok: 'Möglich.', no: '⛔ Nicht möglich.', next: 'Weiter', prev: 'Vorherige Antwort ändern', other: 'Andere Aktion desselben Würfels', end: 'Beenden', topic: 'Anderes Thema', loading: 'Lädt …', fail: 'Daten konnten nicht geladen werden.', done: 'Erledigt', setupDone: 'Spielaufbau abgeschlossen · ', players: ' Spieler', setup: 'Spielaufbau · ', step: ' Spieler · Schritt ', of: ' von ', rules: 'Regelfragen', tr: '' },
   en: { back: 'Back', restart: 'Start over', ok: 'Possible.', no: '⛔ Not possible.', next: 'Continue', prev: 'Change previous answer', other: 'Other action with the same die', end: 'End', topic: 'Other topic', loading: 'Loading …', fail: 'Data could not be loaded.', done: 'Done', setupDone: 'Game setup complete · ', players: ' players', setup: 'Game setup · ', step: ' players · Step ', of: ' of ', rules: 'Rules questions', tr: 'Card text translated from the German edition, not the official English wording.' },
@@ -10,13 +10,16 @@ const UI = {
   es: { back: 'Atrás', restart: 'Empezar de nuevo', ok: 'Posible.', no: '⛔ No es posible.', next: 'Continuar', prev: 'Cambiar la respuesta anterior', other: 'Otra acción con el mismo dado', end: 'Terminar', topic: 'Otro tema', loading: 'Cargando …', fail: 'No se pudieron cargar los datos.', done: 'Hecho', setupDone: 'Preparativos completados · ', players: ' jugadores', setup: 'Preparativos · ', step: ' jugadores · Paso ', of: ' de ', rules: 'Preguntas de reglas', tr: 'Texto de la carta traducido de la edición alemana, no es el texto oficial en español.' },
   pt: { back: 'Voltar', restart: 'Recomeçar', ok: 'Possível.', no: '⛔ Não é possível.', next: 'Continuar', prev: 'Alterar a resposta anterior', other: 'Outra ação com o mesmo dado', end: 'Encerrar', topic: 'Outro tema', loading: 'Carregando …', fail: 'Não foi possível carregar os dados.', done: 'Feito', setupDone: 'Preparação concluída · ', players: ' jogadores', setup: 'Preparação do Jogo · ', step: ' jogadores · Passo ', of: ' de ', rules: 'Perguntas sobre regras', tr: 'Texto da carta traduzido da edição alemã, não é o texto oficial em português.' },
   pl: { back: 'Wstecz', restart: 'Od nowa', ok: 'Możliwe.', no: '⛔ Niemożliwe.', next: 'Dalej', prev: 'Zmień poprzednią odpowiedź', other: 'Inna akcja tą samą kością', end: 'Zakończ', topic: 'Inny temat', loading: 'Ładowanie …', fail: 'Nie udało się załadować danych.', done: 'Gotowe', setupDone: 'Przygotowanie zakończone · ', players: ' graczy', setup: 'Przygotowanie gry · ', step: ' graczy · KROK ', of: ' z ', rules: 'Pytania o zasady', tr: 'Tekst karty przetłumaczony z wydania niemieckiego, nie jest to oficjalny tekst polski.' }
-}[LANG] || null;
-const U = UI || { };
+};
+// Reihenfolge: data-lang (Eingabesprache), sonst Browsersprache; nicht unterstützt = Englisch
+const pickLang = v => { const c = String(v || '').toLowerCase().split(/[-_]/)[0]; return UI[c] ? c : 'en'; };
+let LANG = pickLang((ROOT.dataset && ROOT.dataset.lang) || SCRIPT.dataset.lang || navigator.language);
+let U = UI[LANG];
 const COL = { F: '#185FA5', S: '#A32D2D', N: '#888780' };
 const SYMNODES = new Set(['SYMBOL', 'WD_0', 'SYM:Rekrutierung/Armee']);
-const C = {};
-const DATA = BASE + 'data/' + (LANG === 'de' ? '' : LANG + '/');
-const get = (p, t) => C[p] || (C[p] = fetch(DATA + p).then(r => { if (!r.ok) throw new Error(p + ' ' + r.status); return t ? r.text() : r.json(); }));
+let C = {};
+const dataPath = () => BASE + 'data/' + (LANG === 'de' ? '' : LANG + '/');
+const get = (p, t) => C[p] || (C[p] = fetch(dataPath() + p).then(r => { if (!r.ok) throw new Error(p + ' ' + r.status); return t ? r.text() : r.json(); }));
 const css = document.createElement('style');
 css.textContent = '#wotr{padding-top:40px;font-size:15px;color:var(--text-primary)}#wotr .q{font-size:16px;font-weight:500;margin:0 0 14px}#wotr .who{font-size:12px;color:var(--text-secondary);margin:0 0 4px}#wotr .note{font-size:13px;color:var(--text-secondary);margin:0 0 12px}#wotr button{display:flex;align-items:center;gap:14px;width:100%;min-height:56px;text-align:left;margin:0 0 14px;padding:10px 16px;font-size:15px;border-radius:8px;background:var(--surface-2);color:var(--text-primary);border-width:2px;border-style:solid}#wotr button.nav{min-height:44px;border-width:1px;border-color:var(--border-strong)}#wotr .sym{background:#fff;padding:2px 4px;border-radius:4px;display:flex}#wotr .sym img{height:32px}#wotr .res{font-size:17px;font-weight:500;margin:0 0 10px}#wotr .ax>div,#wotr .card{font-size:14px;line-height:1.6;padding:14px 16px;border:1px solid var(--border);border-radius:8px;background:var(--surface-2);margin:0 0 10px}#wotr .ax h4,#wotr .card h4{margin:0 0 8px;font-size:12px;font-weight:500;color:var(--text-secondary)}#wotr .x{font-size:14px;line-height:1.6;padding:14px 16px;border:1px solid var(--border);border-radius:8px;background:var(--surface-2);margin:0 0 18px}#wotr .x h3{margin:0 0 10px;font-size:16px;font-weight:500}#wotr .x h4{margin:14px 0 6px;font-size:12px;font-weight:500;color:var(--text-secondary)}#wotr .x ul{margin:0 0 8px;padding-left:20px}#wotr .x table{border-collapse:collapse;width:100%;font-size:13px}#wotr .x td,#wotr .x th{border-bottom:1px solid var(--border);padding:4px 6px;text-align:left;vertical-align:top}#wotr .x .q{font-size:12px;color:var(--text-secondary);margin-top:10px}#wotr .x small{color:var(--text-secondary)}#wotr .x th{font-weight:500;color:var(--text-secondary)}#wotr .fq{margin:8px 0 0;padding:0 0 0 10px;border-left:3px solid var(--border-strong);font-style:italic}#wotr .fq mark{background:#ffe600;color:#000}#wotr .bar{height:6px;background:var(--border);border-radius:3px;margin:0 0 14px}#wotr .bar>i{display:block;height:6px;background:#888780;border-radius:3px}';
 document.head.appendChild(css);
@@ -25,7 +28,7 @@ const H = [];
 function el(t, c, txt) { const e = document.createElement(t); if (c) e.className = c; if (txt != null) e.textContent = txt; return e; }
 function screen(fn) { H.push(fn); fn(); }
 function back() { if (H.length > 1) { H.pop(); H[H.length - 1](); } }
-function restart() { H.length = 0; screen(startScreen); }
+function restart() { if (!M) return load(LANG); H.length = 0; screen(startScreen); }
 function render(parts) {
   ROOT.replaceChildren();
   if (parts.who) ROOT.append(el('p', 'who', parts.who));
@@ -49,7 +52,13 @@ function startScreen() {
     if (l === M.modus.o[0]) return sendPrompt(U.rules);
     if (l === M.modus.o[1]) return screen(hilfeList);
     screen(() => spielerScreen(l));
-  } })) });
+  } })).concat({ l: LANGS.find(x => x[0] === LANG)[2] + ': ' + LANGS.find(x => x[0] === LANG)[1], nav: 1, fn: () => screen(langScreen) }) });
+}
+function langScreen() { render({ q: LANGS.find(x => x[0] === LANG)[2], opts: LANGS.map(([c, n]) => ({ l: n, fn: () => load(c) })) }); }
+function load(c) {
+  LANG = c; U = UI[c]; C = {}; H.length = 0;
+  ROOT.replaceChildren(el('p', 'note', U.loading));
+  get('manifest.json').then(m => { M = m; screen(startScreen); }).catch(fail);
 }
 function spielerScreen(mode) {
   render({ q: M.spieler.q, opts: M.spieler.o.map(l => ({ l, fn: () => {
@@ -143,7 +152,6 @@ function rundeScreen(key, id) {
     } })) });
   }).catch(fail);
 }
-ROOT.replaceChildren(el('p', 'note', U.loading));
-get('manifest.json').then(m => { M = m; screen(startScreen); }).catch(fail);
+load(LANG);
 window.__wotr = { BASE, H };
 })();
