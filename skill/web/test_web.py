@@ -81,11 +81,27 @@ def main(n_rand):
                 if imgs:
                     stats["symbol_bilder"] += 1
                     if not all(imgs): errs.append(f"Bild nicht geladen: {t[:80]}")
+                if pg.locator("#wotr-find").count():
+                    stats["suche"] = stats.get("suche", 0) + 1
+                    pg.fill("#wotr-find", random.choice("abcdefghiklmnoprstuvwz")); pg.wait_for_timeout(10)
+                    if pg.locator("#wotr .hit").count(): pg.locator("#wotr .hit").first.click(); pg.wait_for_timeout(15); stats["treffer"] = stats.get("treffer", 0) + 1; continue
                 bs = pg.evaluate("[...document.querySelectorAll('#wotr button')].map(b=>b.textContent)")
                 pref = [b for b in bs if b not in X["nav"] and "Language: " not in b]
                 pick = random.choice(pref or bs)
                 pg.locator("#wotr button").nth(bs.index(pick)).click(); pg.wait_for_timeout(15)
             ok += 1
+        # 4b Kartensuche: jeder Name in jeder Liste (exakt = erster Treffer; ein Buchstabe fehlt = gefunden)
+        load()
+        R = pg.evaluate('''async lang => { const W = window.__wotr, bad = []; let lists = 0, names = 0;
+          for (const c of ['F2','F3','F4Gondor','F4Rohan','S2','S3Hexenkoenig','S3Saruman','S4Hexenkoenig','S4Saruman']) for (const k of ['katalog','karten','kampf']) {
+            const d = await (await fetch(W.BASE + 'data/' + (lang === 'de' ? '' : lang + '/') + k + '_' + c + '.json')).json();
+            for (const [id, n] of Object.entries(d.nodes)) {
+              const s = W.SEARCH.test(id); if (!s) { if (n.o.length > 8) bad.push('lange Liste ohne Suche ' + c + ' ' + id); continue; }
+              lists++; const a = n.o.map(o => o[0]).slice(id.startsWith('K_LIST_') ? 0 : 1, -1);
+              a.forEach((x, i) => { names++; if (a[W.find(a, x)[0]] !== x) bad.push('exakt ' + id + ' ' + x);
+                const m = Math.floor(x.length / 2); if (x.length > 5 && !W.find(a, x.slice(0, m) + x.slice(m + 1)).includes(i)) bad.push('Tippfehler ' + id + ' ' + x); });
+            } } return { lists, names, bad }; }''', LANG)
+        errs.extend(R["bad"]); check(R["lists"] > 0, "keine Suchlisten"); print("Kartensuche:", R["lists"], "Listen,", R["names"], "Namen")
         # 5 Sprachauswahl: Umschalten in jede Sprache, danach Daten der Zielsprache
         names = dict(de="Deutsch", en="English", it="Italiano", es="Español", pt="Português (Brasil)", pl="Polski")
         load()
